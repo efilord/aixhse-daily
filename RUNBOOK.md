@@ -19,6 +19,7 @@ cd /home/claude/aixhse-daily && git pull -q --depth 20 origin main || true
 python3 -c "import PIL.features as f; assert f.check('raqm')" && ffmpeg -version | head -1
 python3 tools/plan_today.py am     # or pm
 ```
+If `plan_today.py` prints `"already_published": true`, stop and just report it (someone already filled this slot).
 `plan_today.py` prints the key (`YYYY-MM-DD-am|pm`, Tehran date), the type, and for reels the theme and the
 next unused expert topic with the sources to check. Follow it. Use the Tehran date for everything.
 

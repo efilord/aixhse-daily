@@ -21,6 +21,9 @@ def plan(slot, d):
     cfg = json.load(open(os.path.join(ROOT, 'config', 'topics.json'), encoding='utf-8'))
     wd = d.weekday(); hist = history(); used = [h.get('topic_id') for h in hist]
     out = {'key': slot_key(d, slot), 'date': d.isoformat(), 'date_fa': fa_date(d), 'slot': slot}
+    if any(h.get('key') == out['key'] for h in hist):
+        out.update(already_published=True, rule='This key is already published. Stop here and report; do not rebuild it.')
+        return out
     if slot == 'am':
         recent = [u for h in hist[-40:] for u in h.get('sources', [])]
         out.update(type='news', recent_source_urls=recent,
