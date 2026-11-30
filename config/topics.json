@@ -1,0 +1,75 @@
+{
+  "_note": "Evening reel topics, expert level. Pick the first subtopic of today's theme whose id is not in content/history.jsonl (cycle when all are used). 'check' names WHERE to verify; every number must still be verified live in the session against that primary text. Weekday keys follow Python date.weekday() on the Tehran date (0=Monday ... 4=Friday, 5=Saturday, 6=Sunday).",
+  "management_rule": "On Wednesdays of even ISO weeks use the 'management' pool instead of lifting.",
+  "days": {
+    "5": {"theme": "کار در ارتفاع", "series": "شنبه‌های ارتفاع", "color": "warning", "topics": [
+      {"id": "h-swing-fall", "title": "سقوط پاندولی (Swing fall) و جای درست نقطهٔ اتصال", "check": "OSHA 29 CFR 1926 Subpart M (Appendix C); ANSI/ASSP Z359 series; manufacturer instructions"},
+      {"id": "h-clearance", "title": "محاسبهٔ فاصلهٔ آزاد زیر پا (Fall clearance) — اجزای فاصله", "check": "ANSI/ASSP Z359 (clearance components); manufacturer SRL/lanyard manuals; OSHA 1926.502(d)"},
+      {"id": "h-suspension", "title": "عدم‌تحمل آویزان‌ماندن پس از سقوط و نجات سریع", "check": "OSHA Safety & Health Information Bulletin on suspension trauma; UK HSE research report RR708; OSHA 1926.502(d)(20)"},
+      {"id": "h-anchor", "title": "مقاومت نقطهٔ مهار و ضریب اطمینان", "check": "OSHA 1926.502(d)(15); ANSI/ASSP Z359.18"},
+      {"id": "h-arrest-force", "title": "حداکثر نیروی متوقف‌کننده و طول سقوط آزاد مجاز", "check": "OSHA 1926.502(d)(16)"},
+      {"id": "h-leading-edge", "title": "طناب ایمنی خودجمع‌شو روی لبهٔ تیز (SRL-LE)", "check": "ANSI/ASSP Z359.14; manufacturer leading-edge instructions"},
+      {"id": "h-ladder", "title": "زاویه و امتداد نردبان؛ قاعدهٔ ۱ به ۴", "check": "OSHA 1926.1053(b)"},
+      {"id": "h-scaffold-inspection", "title": "بازرسی داربست توسط شخص ذی‌صلاح پیش از هر شیفت", "check": "OSHA 1926.451(f)(3); 1926.451 general"}
+    ]},
+    "6": {"theme": "ایمنی برق", "series": "یکشنبه‌های برق", "color": "warning", "topics": [
+      {"id": "e-boundaries", "title": "مرز قوس الکتریکی در برابر مرزهای نزدیک‌شدن شوک", "check": "NFPA 70E 130.4 and 130.5 (current edition)"},
+      {"id": "e-livedeadlive", "title": "آزمون نبود ولتاژ؛ روش زنده-مرده-زنده", "check": "NFPA 70E 120.6 (absence of voltage test procedure)"},
+      {"id": "e-loto-verify", "title": "LOTO: مرحلهٔ تأیید جداسازی (Try-step) پیش از کار", "check": "OSHA 29 CFR 1910.147(d)(6)"},
+      {"id": "e-ppe-cat", "title": "دسته‌های PPE قوس الکتریکی و حداقل رتبهٔ قوس", "check": "NFPA 70E Table 130.7(C)(15)(c)"},
+      {"id": "e-step-touch", "title": "ولتاژ گام و تماس کنار کابل افتاده", "check": "OSHA electrical safety guidance; IEEE 80 definitions; utility guidance"},
+      {"id": "e-gfci", "title": "حفاظت جان (RCD/GFCI) در کارگاه موقت", "check": "OSHA 1926.404(b)(1); UL 943 trip classes; IEC 61008 for RCD"},
+      {"id": "e-stored-energy", "title": "انرژی ذخیره‌شده: خازن‌ها و باتری‌های صنعتی", "check": "NFPA 70E Article 320 and 120 (stored energy); OSHA 1910.147(d)(5)"},
+      {"id": "e-overhead-lines", "title": "فاصلهٔ ایمن تجهیزات از خطوط هوایی", "check": "OSHA 1926.1408 Table A; local utility rules"}
+    ]},
+    "0": {"theme": "آتش و انفجار", "series": "دوشنبه‌های آتش و انفجار", "color": "prohibition", "topics": [
+      {"id": "f-lel-hotwork", "title": "حد پایین اشتعال (LEL) و آستانهٔ مجاز کار گرم", "check": "OSHA 1910.146(b) hazardous atmosphere; NFPA 51B; gas detector manuals"},
+      {"id": "f-fire-watch", "title": "نگهبان آتش پس از کار گرم: چقدر و چرا", "check": "NFPA 51B (current edition) fire watch duration; OSHA 1910.252(a)(2)(iii)"},
+      {"id": "f-dust-pentagon", "title": "پنج‌ضلعی انفجار گرد و غبار", "check": "OSHA Combustible Dust NEP / fact sheet; US CSB dust reports; NFPA 652"},
+      {"id": "f-bleve", "title": "BLEVE: چرا مخزن تحت فشار در آتش منفجر می‌شود", "check": "CCPS / AIChE process safety beacon; US CSB; NFPA 58 guidance"},
+      {"id": "f-bonding", "title": "اتصال هم‌پتانسیل و زمین هنگام انتقال مایعات قابل اشتعال", "check": "OSHA 1910.106(e)(6)(ii); NFPA 77"},
+      {"id": "f-flashpoint", "title": "نقطهٔ اشتعال و طبقه‌بندی مایعات قابل اشتعال", "check": "OSHA 1910.106(a)(19) categories; GHS"},
+      {"id": "f-o2-enriched", "title": "هوای غنی از اکسیژن و آتش‌سوزی‌های غافلگیرکننده", "check": "OSHA 1910.146(b) definition; CSB / UK HSE oxygen guidance"},
+      {"id": "f-extinguisher", "title": "انتخاب کپسول و فاصلهٔ دسترسی", "check": "NFPA 10 (current edition); OSHA 1910.157"}
+    ]},
+    "1": {"theme": "فضای بسته", "series": "سه‌شنبه‌های فضای بسته", "color": "warning", "topics": [
+      {"id": "c-test-order", "title": "ترتیب درست سنجش هوا: اکسیژن، قابل اشتعال، سمی", "check": "OSHA 1910.146 Appendix B; OSHA confined space guidance"},
+      {"id": "c-bump-test", "title": "تست عملکرد (Bump test) در برابر کالیبراسیون", "check": "ISEA position statement on gas detector verification; manufacturer manuals"},
+      {"id": "c-o2-range", "title": "محدودهٔ مجاز اکسیژن و معنای کاهش آن", "check": "OSHA 1910.146(b) oxygen deficient / enriched definitions"},
+      {"id": "c-h2s", "title": "H2S و خستگی بویایی", "check": "OSHA Hydrogen Sulfide safety and health topic page; NIOSH pocket guide"},
+      {"id": "c-stratification", "title": "لایه‌بندی گازها و سنجش در چند ارتفاع", "check": "OSHA 1910.146 Appendix B; NIOSH confined space publications"},
+      {"id": "c-rescue", "title": "نجات بدون ورود؛ سه‌پایه و وینچ", "check": "OSHA 1910.146(k)(3)"},
+      {"id": "c-engulfment", "title": "مدفون‌شدن در سیلو و مخزن مواد فله", "check": "OSHA grain handling 1910.272; OSHA/NIOSH engulfment guidance"},
+      {"id": "c-reclass", "title": "بازطبقه‌بندی فضای نیازمند مجوز", "check": "OSHA 1910.146(c)(7)"}
+    ]},
+    "2": {"theme": "بالابری و جرثقیل", "series": "چهارشنبه‌های بالابری", "color": "warning", "topics": [
+      {"id": "l-sling-angle", "title": "ضریب زاویهٔ اسلینگ؛ چرا زاویهٔ کم خطرناک است", "check": "ASME B30.9; OSHA 1910.184 / 1926.251 tables; rigging manufacturer charts"},
+      {"id": "l-load-chart", "title": "خواندن جدول بار جرثقیل: شعاع، نه وزن", "check": "OSHA 1926.1417; crane manufacturer load chart notes"},
+      {"id": "l-ground", "title": "فشار زیر جک‌ها و پد زیر پایه", "check": "UK CPA Good Practice Guide on ground conditions; OSHA 1926.1402"},
+      {"id": "l-powerlines", "title": "فاصلهٔ جرثقیل از خطوط برق", "check": "OSHA 1926.1408 and Table A"},
+      {"id": "l-critical-lift", "title": "طرح بالابری بحرانی (Critical lift plan)", "check": "ASME P30.1; company lift planning guidance"},
+      {"id": "l-wire-rope", "title": "معیار کنارگذاشتن سیم‌بکسل", "check": "ASME B30.9 / B30.5 removal criteria; OSHA 1926.251(c)"},
+      {"id": "l-swing-radius", "title": "حریم چرخش جرثقیل و حصارکشی", "check": "OSHA 1926.1424"},
+      {"id": "l-wind", "title": "باد و بارهای سطح‌وسیع", "check": "crane manufacturer manual; ASME B30.5; UK HSE lifting guidance"}
+    ]},
+    "3": {"theme": "بهداشت حرفه‌ای و ارگونومی", "series": "پنجشنبه‌های بهداشت حرفه‌ای", "color": "mandatory", "topics": [
+      {"id": "o-noise-exchange", "title": "نرخ مبادلهٔ ۳ و ۵ دسی‌بل؛ چرا مهم است", "check": "NIOSH REL for noise (Criteria Document 98-126); OSHA 1910.95"},
+      {"id": "o-wbgt", "title": "WBGT و چرخهٔ کار-استراحت در گرما", "check": "NIOSH Criteria for Heat Stress (2016-106); ACGIH TLV (cite only if accessible)"},
+      {"id": "o-niosh-lift", "title": "معادلهٔ بلند کردن NIOSH و حد وزن توصیه‌شده", "check": "NIOSH Applications Manual for the Revised Lifting Equation (94-110)"},
+      {"id": "o-silica", "title": "سیلیس قابل استنشاق در برش بتن و سنگ", "check": "OSHA 1926.1153 (PEL, Table 1); IARC"},
+      {"id": "o-hand-arm", "title": "ارتعاش دست و بازو: مقدار اقدام و حد مواجهه", "check": "EU Directive 2002/44/EC Article 3; UK HSE HAV guidance"},
+      {"id": "o-welding-fume", "title": "دود جوشکاری و طبقه‌بندی سرطان‌زایی", "check": "IARC Monographs volume 118; UK HSE welding fume guidance"},
+      {"id": "o-hierarchy", "title": "سلسله‌مراتب کنترل‌ها در عمل", "check": "NIOSH Hierarchy of Controls page; ISO 45001 clause 8.1.2"},
+      {"id": "o-respirator-fit", "title": "آزمون تطابق ماسک و APF", "check": "OSHA 1910.134 (fit testing, Table 1 APF)"}
+    ]},
+    "management": {"theme": "مدیریت ایمنی پیشرفته", "series": "چهارشنبه‌های مدیریت ایمنی", "color": "mandatory", "topics": [
+      {"id": "m-leading-ind", "title": "شاخص‌های پیشرو در ISO 45001", "check": "ISO 45001 clause 9.1; OSHA Using Leading Indicators guide"},
+      {"id": "m-bowtie", "title": "تحلیل Bow-tie: موانع پیشگیری و کاهش", "check": "CCPS Bow Ties in Risk Management; Energy Institute / UK HSE guidance"},
+      {"id": "m-hazop", "title": "HAZOP: کلمات راهنما و گره‌ها", "check": "IEC 61882"},
+      {"id": "m-moc", "title": "مدیریت تغییر (MOC)", "check": "OSHA 1910.119(l); CCPS MOC guidance"},
+      {"id": "m-human-factors", "title": "خطای انسانی: لغزش، اشتباه، تخلف", "check": "UK HSE HSG48 Reducing error and influencing behaviour"},
+      {"id": "m-ptw", "title": "مجوز کار و تداخل کارها (SIMOPS)", "check": "UK HSE HSG250 Guidance on permit-to-work systems"}
+    ]},
+    "4": {"theme": "آزمونک جمعه", "series": "آزمونک جمعه", "color": "mandatory", "topics": []}
+  }
+}

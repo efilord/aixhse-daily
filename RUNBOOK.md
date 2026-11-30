@@ -1,0 +1,113 @@
+# aiXhse daily — runbook for the scheduled sessions
+
+Two scheduled runs a day produce one package each. n8n (owner's server) fetches the package
+50 minutes before send time, previews it to the admin, and broadcasts it in Bale at 08:00 / 20:00 Tehran.
+
+| Slot | Produced at (Tehran) | Sent at | Type |
+|---|---|---|---|
+| `am` | ~05:45 | 08:00 | `news` — verified HSE news card + 3-line summary |
+| `pm` | ~16:50 | 20:00 | `reel` — 30–40 s expert reel (Saturday–Thursday) · `quiz` on Friday |
+
+If no package exists for a slot, n8n sends a text tip from its built-in fallback bank, so **never publish
+something unverified just to fill the slot** — skipping is always allowed.
+
+## 0. Setup (every run, ~1 min)
+
+```bash
+# repo: attach efilord/aixhse-daily with push access if it is not already cloned at /home/claude/aixhse-daily
+cd /home/claude/aixhse-daily && git pull -q --depth 20 origin main || true
+python3 -c "import PIL.features as f; assert f.check('raqm')" && ffmpeg -version | head -1
+python3 tools/plan_today.py am     # or pm
+```
+`plan_today.py` prints the key (`YYYY-MM-DD-am|pm`, Tehran date), the type, and for reels the theme and the
+next unused expert topic with the sources to check. Follow it. Use the Tehran date for everything.
+
+## 1. Fact rules (non-negotiable)
+
+1. Every number, threshold, legal requirement, date, name and quote is verified **in this run** by opening the
+   primary source with WebFetch (regulator, standard body, ILO/WHO, official report). Two independent reputable
+   sources agreeing is the minimum when no primary source exists.
+2. Only `verify.status: "verified"` can be built (`build_package.py` refuses anything else). Each source gets
+   `"ok": true` only after you opened it and checked that it says what you wrote.
+3. Label jurisdiction: an OSHA value is "OSHA (آمریکا)", not Iranian law. Iranian rules only from the official text.
+4. If a claim cannot be verified, drop it or say it as general practice without a number. If nothing verifiable
+   is left, **do not publish** (n8n will use the fallback). Never invent incidents, numbers, quotes or dates.
+5. Expert level: no basics ("wear a helmet"). Teach what a senior HSE specialist knows: mechanisms, thresholds,
+   clause numbers, common expert mistakes, the why behind a rule.
+6. Never name the hosting or AI providers behind the bot/site. No API keys or tokens in any file.
+7. Tone: calm, respectful, practical. No gore, no real people's faces/names, no company blame.
+
+## 2. Morning (`am`) — news card
+
+1. Search the aixhse-news-live-kit domains (load that skill for the domain list and the verify rules):
+   HSE statistics & reports, standards & regulations, AI/tech in HSE, construction safety & incident lessons,
+   training & certification. Window: last 30 days. Use `WebSearch` (standard first, extended when thin).
+2. Pick **one** item: most useful to HSE professionals in Iran, primary source available, not in
+   `recent_source_urls`. Open the source with WebFetch and check date, numbers, names.
+3. If no fresh verified news exists, make an expert tip card instead (`"kicker": "نکتهٔ تخصصی روز"`) from a
+   verified standard clause — still a `news` draft.
+4. Write `drafts/<key>.json` (schema below), then build, look at the card, publish (section 5).
+
+```json
+{"type": "news", "date": "2026-11-30", "slot": "am",
+ "category": "stat|incident|regulation|standard|enforcement|technology|training|health|construction",
+ "chip": "آمار · ILO",                      "title": "≤110 chars, formal Persian, the news itself",
+ "stat": {"value": "۲٫۹۳ میلیون", "label": "what the number counts (≤ 8 words)"},
+ "points": ["what happened / key finding", "why it matters for HSE professionals", "what to do or watch"],
+ "source_label": "ILO · گزارش ۲۰۲۶",
+ "sources": [{"t": "title of the page", "u": "https://primary-source", "date": "2026-11-20", "ok": true}],
+ "verify": {"status": "verified", "notes": "how it was checked"},
+ "tags": ["#ILO"]}
+```
+`stat` is optional — include it only with a verified number. Points ≤ 130 chars each, 2–3 points.
+
+## 3. Evening (`pm`, Saturday–Thursday) — expert reel
+
+1. Take `topic` from `plan_today.py`. Open each source in `topic.check` (WebFetch) and collect the exact
+   verified facts. Load the `hse-reel-maker` skill for script craft (hook, one idea per scene, reading speed).
+2. Script: 6–8 content scenes, 30–40 s, Persian. Scene types: `hook` (scene 1), `stat` (with on-screen
+   `source`), `point`, `dodont`, `checklist`, `cta`. Colours follow ISO 3864: hazard → `warning` (yellow),
+   never-do → `prohibition` (red), must-do/PPE → `mandatory` (blue), safe condition/first aid → `safe` (green).
+   The builder appends the branded end scene (bot handle + site) automatically — do not add it yourself.
+3. Draft `drafts/<key>.json`:
+
+```json
+{"type": "reel", "date": "2026-11-30", "slot": "pm", "topic_id": "f-lel-hotwork",
+ "topic": "short Persian topic title", "series": "دوشنبه‌های آتش و انفجار",
+ "spec": {"sfx": true, "scenes": [ {"type": "hook", "...": "..."} ]},
+ "caption": {"hook": "first line", "lines": ["value line", "value line", "value line"], "cta": "behaviour line"},
+ "sources": [{"t": "OSHA 1910.146", "u": "https://www.osha.gov/...", "ok": true}],
+ "verify": {"status": "verified", "notes": "..."}, "tags": ["#کار_گرم"]}
+```
+4. Build. Fix every renderer warning (too many words / too tall) by cutting words or raising `dur`.
+
+## 4. Friday evening — quiz
+
+1. `plan_today.py pm` lists this week's reel topics. Write one expert multiple-choice question on a fact that was
+   verified this week (re-open the source to be sure) — not a trick question, one clearly correct option.
+2. Draft:
+```json
+{"type": "quiz", "date": "2026-12-04", "slot": "pm", "qid": "20261204", "topic_id": "quiz-20261204",
+ "question": "≤170 chars", "options": ["≤70 chars", "...", "..."], "correct": 1,
+ "explain": "≤600 chars: why the right one is right and why the tempting wrong one is wrong",
+ "source_label": "NFPA 70E 130.5", "sources": [{"t": "...", "u": "https://...", "ok": true}],
+ "verify": {"status": "verified", "notes": "..."}}
+```
+`correct` is 0-based. Users answer with inline buttons; the bot replies with `explain`.
+
+## 5. Build, QA, publish
+
+```bash
+python3 tools/build_package.py drafts/<key>.json      # renders into out/<key>/
+```
+- **Look at the result before publishing** (Read the image): `out/<key>/card.png`, or for reels a contact sheet
+  of `out/<key>/qa/*.jpg` (`python3 tools/contact_sheet.py out/<key>/qa out/<key>/sheet.jpg`). Check Persian
+  letters joined, nothing clipped, numbers identical to the source, colours match meaning, footer visible.
+- Read `out/<key>/package.json` → `caption`: correct facts, both addresses present, no typos.
+- Publish: `python3 tools/publish.py <key>` → pushes tag `p-<key>`, updates `content/history.jsonl` on main,
+  prunes tags older than 10 days, and confirms the raw URL serves the package.
+- If anything fails twice, stop and leave the slot empty (fallback covers it). Report what failed in the final reply.
+
+## 6. Final reply of the run (Persian, short)
+
+Key, type, title/topic, sources (links), what was dropped as unverifiable, publish URL.
