@@ -1,7 +1,7 @@
 # On-demand content order from the Bale bot (/make).
-# n8n calls the GitHub API "workflow dispatch" for this file; this job only forwards the order to the
-# on-demand Claude task. Only accounts with write access to this repo can start it (workflow_dispatch).
-# Needs one repository secret: ROUTINE_TOKEN (the API token of the Claude task "aiXhse سفارشی").
+# n8n calls the GitHub API "workflow dispatch" for this file; this job only writes the order into the
+# `outbox` branch as <key>/order.json. The scheduled Claude task "aiXhse صف سفارش" (every 3 h) picks it up.
+# Only accounts with write access to this repo can start it (workflow_dispatch). No secrets needed.
 name: on-demand order
 
 on:
@@ -45,31 +45,25 @@ jobs:
           [[ "$KEY" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}-r[0-9]{6}$ ]] || { echo "bad key"; exit 1; }
           [ "${#TOPIC}" -le 200 ] || { echo "topic too long"; exit 1; }
 
-      - name: Start the Claude on-demand task
+      - name: Queue the order for the Claude queue task
         env:
           TYPE: ${{ inputs.type }}
           KEY: ${{ inputs.key }}
           TOPIC: ${{ inputs.topic }}
-          ROUTINE_TOKEN: ${{ secrets.ROUTINE_TOKEN }}
-          FIRE_URL: https://api.anthropic.com/v1/claude_code/routines/trig_01JYPG4DEAYosxNv7UYYWpju/fire
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          [ -n "$ROUTINE_TOKEN" ] || { echo "secret ROUTINE_TOKEN is missing"; exit 1; }
           TOPIC_ONE_LINE=$(printf '%s' "$TOPIC" | tr '\r\n\t' '   ')
-          ORDER=$(jq -cn --arg type "$TYPE" --arg key "$KEY" --arg topic "$TOPIC_ONE_LINE" '{type:$type, key:$key, topic:$topic}')
-          BODY=$(jq -cn --arg text "$ORDER" '{text:$text}')
-          CODE=$(curl -sS -o resp.json -w '%{http_code}' -X POST "$FIRE_URL" \
-            -H "Authorization: Bearer $ROUTINE_TOKEN" \
-            -H "anthropic-version: 2023-06-01" \
-            -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
-            -H "Content-Type: application/json" \
-            -d "$BODY")
-          jq '{type, claude_code_session_url, error}' resp.json || true
-          if [ "$CODE" != "200" ]; then
-            MSG=$(jq -r '.error.message // empty' resp.json 2>/dev/null | head -c 160)
-            echo "HTTP $CODE ${MSG}" > fire_error.txt
-            echo "fire failed with HTTP $CODE"; exit 1
+          ORDER=$(jq -cn --arg type "$TYPE" --arg key "$KEY" --arg topic "$TOPIC_ONE_LINE" --arg at "$(date -u +%FT%TZ)" '{type:$type, key:$key, topic:$topic, at:$at}')
+          BODY=$(jq -cn --arg m "order $KEY queued" --arg c "$(printf '%s' "$ORDER" | base64 -w0)" '{message:$m, content:$c, branch:"outbox"}')
+          CODE=$(curl -sS -o resp.json -w '%{http_code}' -X PUT "https://api.github.com/repos/$REPO/contents/$KEY/order.json" \
+            -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" -d "$BODY")
+          if [ "$CODE" != "201" ] && [ "$CODE" != "200" ]; then
+            echo "HTTP $CODE $(jq -r '.message // empty' resp.json | head -c 160)" > fire_error.txt
+            echo "queue failed with HTTP $CODE"; exit 1
           fi
+          echo "queued $KEY"
 
       - name: Tell the bot the order failed
         if: failure()
@@ -80,8 +74,8 @@ jobs:
         run: |
           set -uo pipefail
           [[ "$KEY" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}-r[0-9]{6}$ ]] || exit 0
-          DETAIL=$(cat fire_error.txt 2>/dev/null || echo "invalid order or missing secret")
-          REASON="شروع ساخت در GitHub Action ناموفق بود (${DETAIL}). توکن ROUTINE_TOKEN در Secrets مخزن و سهمیهٔ Claude را بررسی کنید."
+          DETAIL=$(cat fire_error.txt 2>/dev/null || echo "invalid order")
+          REASON="ثبت سفارش در GitHub Action ناموفق بود (${DETAIL}). دسترسی نوشتن Actions و وجود شاخهٔ outbox را بررسی کنید."
           JSON=$(jq -cn --arg key "$KEY" --arg reason "$REASON" --arg at "$(date -u +%FT%TZ)" '{ok:false, key:$key, reason:$reason, at:$at}')
           BODY=$(jq -cn --arg m "order $KEY failed to start" --arg c "$(printf '%s' "$JSON" | base64 -w0)" '{message:$m, content:$c, branch:"outbox"}')
           curl -sS -X PUT "https://api.github.com/repos/$REPO/contents/$KEY/status.json" \
