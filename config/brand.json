@@ -1,0 +1,49 @@
+{
+  "bot_handle": "@HSEAssistantbot",
+  "bot_username": "HSEAssistantbot",
+  "bot_link": "https://ble.ir/HSEAssistantbot",
+  "site": "aiXhse.ir",
+  "site_url": "https://aixhse.ir/",
+  "utm": "utm_source=bale&utm_medium=bot&utm_campaign=daily_{ymd}_{slot}&utm_content={type}",
+  "start_param": "{type}_{ymd}{slot}",
+  "colors": {
+    "warning": "#F6C000",
+    "prohibition": "#C8102E",
+    "mandatory": "#005EB8",
+    "safe": "#008C46",
+    "black": "#141414",
+    "bg": "#0E1116"
+  },
+  "category_colors": {
+    "stat": "warning",
+    "incident": "warning",
+    "regulation": "mandatory",
+    "standard": "mandatory",
+    "enforcement": "prohibition",
+    "technology": "safe",
+    "training": "safe",
+    "health": "safe",
+    "construction": "warning"
+  },
+  "buttons": {
+    "bot": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "site": "🌐 اخبار و ابزارهای بیشتر در aiXhse.ir"
+  },
+  "caption_footer": [
+    "━━━━━━━━━━━━",
+    "🤖 دستیار هوشمند HSE در بله: @HSEAssistantbot",
+    "🌐 اخبار، ابزارها و آموزش‌های بیشتر: aiXhse.ir",
+    "📤 این پیام را برای همکار ایمنی‌ات بفرست"
+  ],
+  "on_image": {
+    "cta_line": "سؤال ایمنی داری؟ همین الان از دستیار HSE بپرس",
+    "reel_end_title": "سؤال ایمنی داری؟",
+    "reel_end_sub": "همین الان از دستیار هوشمند HSE در بله بپرس"
+  },
+  "hashtags": {
+    "base": ["#HSE", "#ایمنی_کار", "#بهداشت_حرفه_ای", "#aiXhse"],
+    "news": ["#خبر_HSE"],
+    "reel": ["#آموزش_ایمنی"],
+    "quiz": ["#آزمونک_HSE"]
+  }
+}
