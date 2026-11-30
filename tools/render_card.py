@@ -126,7 +126,7 @@ def render_quiz(draft, out):
     acc = COLORS['mandatory']
     d = dt.date.fromisoformat(draft['date'])
     im = base(acc)
-    im.paste(hd := header(ty, 'آزمونک جمعه', COLORS['mandatory'], FG, fa_date(d)), (M, 46), hd)
+    im.paste(hd := header(ty, draft.get('kicker') or ('آزمونک جمعه' if d.weekday() == 4 else 'آزمونک HSE'), COLORS['mandatory'], FG, fa_date(d)), (M, 46), hd)
     foot = footer(ty, b); fy = H - 22 - 26 - foot.height
     im.paste(foot, (M, fy), foot)
     top, bottom = 160, fy - 26

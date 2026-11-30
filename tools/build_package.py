@@ -30,8 +30,11 @@ def need(cond, msg):
 
 def check_common(dr):
     need(dr.get('type') in ('news', 'reel', 'quiz'), 'type must be news | reel | quiz')
-    need(dr.get('slot') in ('am', 'pm'), 'slot must be am | pm')
+    need(dr.get('slot') in ('am', 'pm', 'od'), 'slot must be am | pm | od (on-demand)')
     dt.date.fromisoformat(dr.get('date', ''))
+    if dr['slot'] == 'od':
+        need(re.fullmatch(r'\d{4}-\d{2}-\d{2}-r\d{6}', str(dr.get('key', ''))) and dr['key'][:10] == dr['date'],
+             'on-demand drafts need "key": "<date>-rHHMMSS" exactly as given in the request')
     v = dr.get('verify') or {}
     need(v.get('status') == 'verified', 'only verify.status == "verified" may be published (rule: no unverified facts)')
     srcs = dr.get('sources') or []
@@ -130,10 +133,11 @@ def build_quiz(dr, d, out):
         lim('option', o)
     need(isinstance(dr.get('correct'), int) and 0 <= dr['correct'] < len(ops), 'correct must be the 0-based index of the right option')
     lim('explain', dr.get('explain')); lim('source_label', dr.get('source_label'))
-    qid = dr.get('qid') or d.strftime('%Y%m%d')
+    qid = dr.get('qid') or (dr['key'].replace('-', '') if dr.get('slot') == 'od' else d.strftime('%Y%m%d'))
     need(re.fullmatch(r'[a-z0-9]{4,16}', qid), 'qid must be 4-16 lowercase letters/digits')
     render_quiz(dr, os.path.join(out, 'card.png'))
-    parts = [(f'🧠 آزمونک جمعه | {fa_date(d)}', False), ('', False), (fa(dr['question']), False), ('', False)]
+    kicker = dr.get('kicker') or ('آزمونک جمعه' if d.weekday() == 4 else 'آزمونک HSE')
+    parts = [(f'🧠 {kicker} | {fa_date(d)}', False), ('', False), (fa(dr['question']), False), ('', False)]
     parts += [(f'{LETTERS[i]}) {fa(o)}', False) for i, o in enumerate(ops)]
     parts += [('', False), ('👇 گزینهٔ درست را با دکمه‌های زیر انتخاب کن؛ پاسخ و توضیح کامل همان لحظه برایت می‌آید.', False)]
     cap = fit_caption(parts, caption_footer('quiz', dr.get('tags', [])))
@@ -150,7 +154,7 @@ def build_quiz(dr, d, out):
 def build(path, check_only=False):
     dr = json.load(open(path, encoding='utf-8'))
     check_common(dr)
-    d = dt.date.fromisoformat(dr['date']); key = slot_key(d, dr['slot'])
+    d = dt.date.fromisoformat(dr['date']); key = dr['key'] if dr['slot'] == 'od' else slot_key(d, dr['slot'])
     out = os.path.join(ROOT, 'out', key)
     if os.path.isdir(out):
         shutil.rmtree(out)
