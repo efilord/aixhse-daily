@@ -22,7 +22,8 @@ on:
         default: ''
         type: string
 
-permissions: {}
+permissions:
+  contents: write   # only to write a failure marker (outbox/<key>/status.json) so the bot can tell the owner
 
 concurrency:
   group: ondemand-${{ inputs.key }}
@@ -64,4 +65,24 @@ jobs:
             -H "Content-Type: application/json" \
             -d "$BODY")
           jq '{type, claude_code_session_url, error}' resp.json || true
-          [ "$CODE" = "200" ] || { echo "fire failed with HTTP $CODE"; exit 1; }
+          if [ "$CODE" != "200" ]; then
+            MSG=$(jq -r '.error.message // empty' resp.json 2>/dev/null | head -c 160)
+            echo "HTTP $CODE ${MSG}" > fire_error.txt
+            echo "fire failed with HTTP $CODE"; exit 1
+          fi
+
+      - name: Tell the bot the order failed
+        if: failure()
+        env:
+          KEY: ${{ inputs.key }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -uo pipefail
+          [[ "$KEY" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}-r[0-9]{6}$ ]] || exit 0
+          DETAIL=$(cat fire_error.txt 2>/dev/null || echo "invalid order or missing secret")
+          REASON="شروع ساخت در GitHub Action ناموفق بود (${DETAIL}). توکن ROUTINE_TOKEN در Secrets مخزن و سهمیهٔ Claude را بررسی کنید."
+          JSON=$(jq -cn --arg key "$KEY" --arg reason "$REASON" --arg at "$(date -u +%FT%TZ)" '{ok:false, key:$key, reason:$reason, at:$at}')
+          BODY=$(jq -cn --arg m "order $KEY failed to start" --arg c "$(printf '%s' "$JSON" | base64 -w0)" '{message:$m, content:$c, branch:"outbox"}')
+          curl -sS -X PUT "https://api.github.com/repos/$REPO/contents/$KEY/status.json" \
+            -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" -d "$BODY" | jq '{commit: .commit.sha, message}'
