@@ -25,7 +25,8 @@ next unused expert topic with the sources to check. Follow it. Use the Tehran da
 ## 1. Fact rules (non-negotiable)
 
 1. Every number, threshold, legal requirement, date, name and quote is verified **in this run** by opening the
-   primary source with WebFetch (regulator, standard body, ILO/WHO, official report). Two independent reputable
+   primary source with WebFetch (WebFetch only opens links that appeared in a WebSearch result — search first,
+   then fetch the result link) (regulator, standard body, ILO/WHO, official report). Two independent reputable
    sources agreeing is the minimum when no primary source exists.
 2. Only `verify.status: "verified"` can be built (`build_package.py` refuses anything else). Each source gets
    `"ok": true` only after you opened it and checked that it says what you wrote.
@@ -104,8 +105,8 @@ python3 tools/build_package.py drafts/<key>.json      # renders into out/<key>/
   of `out/<key>/qa/*.jpg` (`python3 tools/contact_sheet.py out/<key>/qa out/<key>/sheet.jpg`). Check Persian
   letters joined, nothing clipped, numbers identical to the source, colours match meaning, footer visible.
 - Read `out/<key>/package.json` → `caption`: correct facts, both addresses present, no typos.
-- Publish: `python3 tools/publish.py <key>` → pushes tag `p-<key>`, updates `content/history.jsonl` on main,
-  prunes tags older than 10 days, and confirms the raw URL serves the package.
+- Publish: `python3 tools/publish.py <key>` → adds the package to the rolling `outbox` branch (last 3 days only),
+  logs it in `content/history.jsonl` on main, and confirms the raw URL serves it.
 - If anything fails twice, stop and leave the slot empty (fallback covers it). Report what failed in the final reply.
 
 ## 6. Final reply of the run (Persian, short)

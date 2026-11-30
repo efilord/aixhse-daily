@@ -8,6 +8,7 @@ Content factory for the Bale bot @HSEAssistantbot and the site aiXhse.ir: twice-
 - Never publish a fact you did not verify in this run against a primary source. Skipping a slot is fine.
 - Never name the hosting or AI providers behind the bot/site; never write tokens or API keys into any file
   (this repo is public).
-- Media never goes into `main`: packages are pushed as orphan tags `p-<key>` by `tools/publish.py`.
+- Media never goes into `main`: `tools/publish.py` force-pushes a rolling orphan `outbox` branch (last 3 days).
+  The git proxy refuses tags and branch deletion — do not try them.
 - `tools/render_reel.py` is a fork of the hse-reel-maker renderer (branded footer, `brand` end scene).
 - Fonts: Vazirmatn (SIL OFL 1.1) in `fonts/`.

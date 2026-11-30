@@ -4,8 +4,8 @@
   python3 tools/build_package.py drafts/2026-11-30-am.json            -> out/2026-11-30-am/
   python3 tools/build_package.py drafts/2026-11-30-am.json --check     (validate only)
 
-The package folder holds package.json + media; tools/publish.py pushes it as tag p-<key>.
-The n8n broadcast workflow reads  <mirror>/p-<key>/package.json  50 minutes before send time.
+The package folder holds package.json + media; tools/publish.py adds it to the rolling `outbox` branch.
+The n8n broadcast workflow reads  <mirror>/outbox/<key>/package.json  50 minutes before send time.
 """
 import argparse, datetime as dt, json, os, re, shutil, subprocess, sys
 
