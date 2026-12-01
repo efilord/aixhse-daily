@@ -1,0 +1,33 @@
+{
+ "type": "reel", "date": "2026-12-01", "slot": "pm", "topic_id": "c-test-order",
+ "topic": "ترتیب درست سنجش هوا: اکسیژن، قابل اشتعال، سمی",
+ "series": "سه‌شنبه‌های فضای بسته",
+ "spec": {"sfx": true, "scenes": [
+  {"type": "hook", "kicker": "سنجش هوای فضای بسته", "title": "اول کدام گاز را می‌سنجی؟ ترتیب مهم است", "icon": "warning", "dur": 4.6},
+  {"type": "point", "index": 1, "title": "اول اکسیژن", "body": "بیشتر سنسورهای گاز قابل اشتعال به اکسیژن وابسته‌اند", "color": "mandatory", "dur": 5.0},
+  {"type": "stat", "value": "19.5٪ تا 23.5٪", "label": "بیرون از این بازهٔ اکسیژن، اتمسفر «خطرناک» است", "source": "OSHA 29 CFR 1910.146(b) · آمریکا", "color": "warning", "dur": 4.8},
+  {"type": "point", "index": 2, "title": "بعد گاز قابل اشتعال", "body": "آتش و انفجار معمولاً از مسمومیت فوری‌ترند", "color": "warning", "dur": 4.8},
+  {"type": "point", "index": 3, "title": "در آخر گازهای سمی", "body": "همهٔ آلاینده‌هایی که ارزیابی اولیه پیدا کرده", "color": "warning", "dur": 4.8},
+  {"type": "stat", "value": "حدود 1.2 متر", "label": "در هوای لایه‌لایه، جلو و دو طرف مسیر را بسنج", "source": "OSHA 1910.146 پیوست B · آمریکا", "color": "mandatory", "dur": 5.0},
+  {"type": "dodont", "dont": "عددِ لحظهٔ اول را بخوانی و بروی", "do": "دست‌کم به‌اندازهٔ زمان پاسخِ اعلامیِ سازنده صبر کن", "dur": 5.8},
+  {"type": "cta", "title": "اکسیژن، قابل اشتعال، سمی؛ همین ترتیب", "subtitle": "برای صادرکنندهٔ مجوز ورود بفرست", "icon": "mandatory", "color": "mandatory", "dur": 4.6}
+ ]},
+ "caption": {
+  "hook": "سنجش هوای فضای بسته ترتیب دارد و این ترتیب دلیل دارد.",
+  "lines": [
+   "۱) اکسیژن اول: بیشتر سنج‌های گاز قابل اشتعال به اکسیژن وابسته‌اند و در کمبود اکسیژن عدد نامعتبر می‌دهند (OSHA 1910.146 پیوست B، آمریکا).",
+   "۲) بعد گاز قابل اشتعال، چون خطر آتش و انفجار در بیشتر موارد فوری‌تر از مسمومیت است؛ ۳) در آخر گازهای سمی که ارزیابی اولیه شناسایی کرده.",
+   "اکسیژن زیر ۱۹٫۵٪ یا بالای ۲۳٫۵٪ و گاز قابل اشتعال بالای ۱۰٪ LFL یعنی اتمسفر خطرناک (OSHA 1910.146(b)).",
+   "در اتمسفر لایه‌ای، حدود ۱٫۲۲ متر جلو و دو طرف مسیر را بسنج و هر پارامتر را دست‌کم به‌اندازهٔ زمان پاسخ اعلامی سازنده اندازه بگیر."
+  ],
+  "cta": "نتایج واقعی را کنار شرایط مجاز ورود روی مجوز ثبت کن."
+ },
+ "sources": [
+  {"t": "OSHA 29 CFR 1910.146 Appendix B — Procedures for Atmospheric Testing", "u": "https://osha.gov/laws-regs/regulations/standardnumber/1910/1910.146AppB", "ok": true,
+   "note": "order O2 -> combustible -> toxic with rationale; stratified: approx 4 ft (1.22 m) ahead and each side; duration >= manufacturer minimum response time; record actual concentrations on permit"},
+  {"t": "OSHA 29 CFR 1910.146 — Permit-required confined spaces", "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146", "ok": true,
+   "note": "(b) hazardous atmosphere: >10% LFL, O2 <19.5% or >23.5%; (c)(5)(ii)(C) and (d)(5)(iii) test order oxygen, combustible, toxic"}
+ ],
+ "verify": {"status": "verified", "notes": "Both OSHA pages opened in this session (search then fetch); thresholds, order, rationale, 4 ft/1.22 m and response-time rule match the text. Jurisdiction labelled OSHA (US); App B is a non-mandatory appendix, presented as guidance."},
+ "tags": ["#فضای_بسته", "#سنجش_گاز", "#مجوز_ورود", "#ایمنی_کار", "#HSE"]
+}
