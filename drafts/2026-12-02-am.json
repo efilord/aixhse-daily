@@ -1,0 +1,42 @@
+{
+ "type": "news",
+ "date": "2026-12-02",
+ "slot": "am",
+ "category": "enforcement",
+ "chip": "اجرای قانون · OSHA آمریکا",
+ "title": "OSHA (آمریکا): ۴۰ تخلف و جریمهٔ پیشنهادی ۱٫۶۴ میلیون دلاری برای یک کارگاه رنگ پودری؛ محور اصلی مواجهه با TGIC",
+ "stat": {
+  "value": "۱٬۶۴۰٬۸۸۸ دلار",
+  "label": "جریمهٔ پیشنهادی برای ۴۰ تخلف"
+ },
+ "points": [
+  "۱۶ نوامبر ۲۰۲۶، هیوستون: ۳ تخلف عمدی برای سطح خطرناک TGIC و گرد و غبار کل؛ ۱۸ تخلف تکراری از بازرسی‌های پیشین.",
+  "TGIC در فهرست HSE بریتانیا جهش‌زای ردهٔ 1B است؛ حد مواجهه (WEL) آن ۰٫۱ میلی‌گرم بر مترمکعب، میانگین ۸ ساعته.",
+  "HSE: اول پودر بدون TGIC؛ بعد محصورسازی و پایش هوا (MDHS85)؛ ماسک آخرین لایه و با APF دست‌کم ۴۰."
+ ],
+ "source_label": "OSHA · ۱۶ نوامبر ۲۰۲۶ · HSE بریتانیا",
+ "sources": [
+  {
+   "t": "OSHA national news release 26-1580-NAT — powder coating company cited for toxic exposures and repeat violations",
+   "u": "https://www.osha.gov/news/newsreleases/osha-national-news-release/20261116",
+   "date": "2026-11-16",
+   "ok": true,
+   "note": "Houston; 3 inspections 10 Apr 2026; 40 violations: 3 willful (hazardous levels of 1,3,5-triglycidyl isocyanurate and total dust), 18 serious, 18 repeat, 1 other-than-serious; proposed penalties $1,640,888."
+  },
+  {
+   "t": "HSE — Specialist powders (surface engineering)",
+   "u": "https://www.hse.gov.uk/surfaceengineering/specialist-powders.htm",
+   "ok": true,
+   "note": "TGIC listed as Category 1B mutagen; WEL 0.1 mg/m3 8-h TWA; avoid/substitute first; enclose; RPE APF at least 40 as last resort; air monitoring method MDHS85."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "OSHA release and HSE specialist-powders page opened in this run; all numbers checked. Company name left out on purpose (no company blame). Dropped: ACGIH TLV 0.05 mg/m3 and asthma/sensitiser claims (only from a garbled OSHA chemical-data table and literature refs, not verified as primary statements)."
+ },
+ "tags": [
+  "#رنگ_پودری",
+  "#TGIC",
+  "#OSHA"
+ ]
+}
