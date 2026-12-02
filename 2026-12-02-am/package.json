@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "key": "2026-12-02-am",
+ "date": "2026-12-02",
+ "slot": "am",
+ "type": "news",
+ "media": {
+  "kind": "photo",
+  "file": "card.png"
+ },
+ "caption": "📰 خبر روز HSE | چهارشنبه ۱۱ آذر ۱۴۰۵\n\nOSHA (آمریکا): ۴۰ تخلف و جریمهٔ پیشنهادی ۱٫۶۴ میلیون دلاری برای یک کارگاه رنگ پودری؛ محور اصلی مواجهه با TGIC\n\n▫️ ۱۶ نوامبر ۲۰۲۶، هیوستون: ۳ تخلف عمدی برای سطح خطرناک TGIC و گرد و غبار کل؛ ۱۸ تخلف تکراری از بازرسی‌های پیشین.\n▫️ TGIC در فهرست HSE بریتانیا جهش‌زای ردهٔ ۱B است؛ حد مواجهه (WEL) آن ۰٫۱ میلی‌گرم بر مترمکعب، میانگین ۸ ساعته.\n▫️ HSE: اول پودر بدون TGIC؛ بعد محصورسازی و پایش هوا (MDHS85)؛ ماسک آخرین لایه و با APF دست‌کم ۴۰.\n\n🔎 منبع: OSHA · ۱۶ نوامبر ۲۰۲۶ · HSE بریتانیا\nhttps://www.osha.gov/news/newsreleases/osha-national-news-release/20261116\n━━━━━━━━━━━━\n🤖 دستیار هوشمند HSE در بله: @HSEAssistantbot\n🌐 اخبار، ابزارها و آموزش‌های بیشتر: aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n🔕 توقف ارسال روزانه: /stop_news\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #خبر_HSE #رنگ_پودری #TGIC #OSHA",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/HSEAssistantbot?start=news_20261202am"
+   }
+  ],
+  [
+   {
+    "text": "🌐 اخبار و ابزارهای بیشتر در aiXhse.ir",
+    "url": "https://aixhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261202_am&utm_content=news"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aixhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261202_am&utm_content=news",
+  "bot": "https://ble.ir/HSEAssistantbot?start=news_20261202am",
+  "start_param": "news_20261202am"
+ },
+ "admin_summary": "OSHA (آمریکا): ۴۰ تخلف و جریمهٔ پیشنهادی ۱٫۶۴ میلیون دلاری برای یک کارگاه رنگ پودری؛ محور اصلی مواجهه با TGIC",
+ "sources": [
+  {
+   "t": "OSHA national news release 26-1580-NAT — powder coating company cited for toxic exposures and repeat violations",
+   "u": "https://www.osha.gov/news/newsreleases/osha-national-news-release/20261116"
+  },
+  {
+   "t": "HSE — Specialist powders (surface engineering)",
+   "u": "https://www.hse.gov.uk/surfaceengineering/specialist-powders.htm"
+  }
+ ],
+ "generated_at": "2026-12-02T02:20:14+00:00"
+}

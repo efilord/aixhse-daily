@@ -1,0 +1,42 @@
+{
+ "type": "news",
+ "date": "2026-12-01",
+ "slot": "am",
+ "category": "regulation",
+ "chip": "مقررات · HSE بریتانیا",
+ "title": "HSE بریتانیا: استقلال آنالیست در پاک‌سازی چهارمرحله‌ای آزبست الزام قانونی می‌شود",
+ "stat": {
+  "value": "۱۲ ماه",
+  "label": "فرصت آمادگی کسب‌وکارها پیش از اجرای تغییر"
+ },
+ "points": [
+  "پاسخ HSE به نظرخواهی مقررات آزبست ۲۰۱۲: آنالیست پس از جمع‌آوری دارای مجوز باید مستقل و بی‌طرف باشد.",
+  "راهنماهای L143 و HSG248 به‌روز و راهنمای کار NNLW روشن‌تر می‌شود.",
+  "آنالیستی که پیمانکار جمع‌آوری انتخاب کند، تعارض منافع دارد؛ قراردادها را بازبینی کنید."
+ ],
+ "source_label": "HSE بریتانیا · ۴ نوامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE ebulletin — HSE takes action to strengthen asbestos safety standards",
+   "u": "https://content.govdelivery.com/accounts/UKHSE/bulletins/430e808",
+   "date": "2026-11-04",
+   "ok": true,
+   "note": "Official HSE bulletin: legal requirement for analyst independence/impartiality in 4-stage clearance after licensed removal; promote accredited survey organisations; clearer NNLW guidance; update L143 and HSG248; '12 months to prepare before the regulatory change comes into force'."
+  },
+  {
+   "t": "Brodies — Regulatory change to the UK's asbestos safety framework",
+   "u": "https://brodies.com/insights/health-and-safety/regulatory-change-to-the-uks-asbestos-safety-framework/",
+   "date": "2026-11-19",
+   "ok": true,
+   "note": "Independent legal analysis confirming the same three decisions (Reg 20 analyst appointed independently of the LARC; accreditation recommended not mandatory; NNLW retained with guidance)."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "HSE's own e-bulletin (issued 4 Nov 2026) opened in this run; Brodies (19 Nov 2026) independently corroborates. In-force date dropped: Brodies says 24 Nov 2026 with 12-month enforcement transition, HSE says 12 months to prepare before coming into force — conflict, so no date given. Brodies' 14,000 inspections / 3,500 cancers dropped (unsourced). Point 3 is practice advice."
+ },
+ "tags": [
+  "#آزبست",
+  "#مقررات_ایمنی"
+ ]
+}

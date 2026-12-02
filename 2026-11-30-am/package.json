@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "key": "2026-11-30-am",
+ "date": "2026-11-30",
+ "slot": "am",
+ "type": "news",
+ "media": {
+  "kind": "photo",
+  "file": "card.png"
+ },
+ "caption": "📰 خبر روز HSE | دوشنبه ۹ آذر ۱۴۰۵\n\nآمار ۲۰۲۵/۲۶ بریتانیا: ۱٫۸ میلیون کارگر از بیماری ناشی از کار رنج بردند؛ ۱۲۶ کارگر جان باختند\n\n▫️ بیماری ناشی از کار بیش از دو برابر آسیب غیرکشنده است (۱٫۸ میلیون در برابر ۶۸۸ هزار)؛ ۴۷۷ هزار نفر اختلال اسکلتی‌عضلانی داشتند.\n▫️ ۳۹٫۶ میلیون روز کاری از دست رفت و هزینهٔ برآوردی آسیب‌ها و بیماری‌ها ۲۴٫۶ میلیارد پوند است (قیمت‌های ۲۰۲۴/۲۵).\n▫️ پیام برای متخصص HSE: ریسک‌های روانی‌اجتماعی و ارگونومی را هم‌وزن حوادث در ارزیابی ریسک و شاخص‌های عملکرد بیاورید.\n\n🔎 منبع: HSE بریتانیا · انتشار ۱۹ نوامبر ۲۰۲۶\nhttps://www.hse.gov.uk/statistics/overview.htm\n━━━━━━━━━━━━\n🤖 دستیار هوشمند HSE در بله: @HSEAssistantbot\n🌐 اخبار، ابزارها و آموزش‌های بیشتر: aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n🔕 توقف ارسال روزانه: /stop_news\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #خبر_HSE #آمار_ایمنی #ریسک_روانی_اجتماعی",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/HSEAssistantbot?start=news_20261130am"
+   }
+  ],
+  [
+   {
+    "text": "🌐 اخبار و ابزارهای بیشتر در aiXhse.ir",
+    "url": "https://aixhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261130_am&utm_content=news"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aixhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261130_am&utm_content=news",
+  "bot": "https://ble.ir/HSEAssistantbot?start=news_20261130am",
+  "start_param": "news_20261130am"
+ },
+ "admin_summary": "آمار ۲۰۲۵/۲۶ بریتانیا: ۱٫۸ میلیون کارگر از بیماری ناشی از کار رنج بردند؛ ۱۲۶ کارگر جان باختند",
+ "sources": [
+  {
+   "t": "HSE — Health and safety statistics: key figures for Great Britain 2025/26",
+   "u": "https://www.hse.gov.uk/statistics/overview.htm"
+  },
+  {
+   "t": "GOV.UK — Health and safety statistics 2025 to 2026 annual release",
+   "u": "https://www.gov.uk/government/statistics/announcements/health-and-safety-statistics-2025-to-2026-annual-release"
+  }
+ ],
+ "generated_at": "2026-11-30T00:18:45+00:00"
+}

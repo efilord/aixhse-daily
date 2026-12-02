@@ -1,0 +1,78 @@
+{
+ "sfx": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "سنجش هوای فضای بسته",
+   "title": "اول کدام گاز را می‌سنجی؟ ترتیب مهم است",
+   "icon": "warning",
+   "dur": 4.6
+  },
+  {
+   "type": "point",
+   "index": 1,
+   "title": "اول اکسیژن",
+   "body": "بیشتر سنسورهای گاز قابل اشتعال به اکسیژن وابسته‌اند",
+   "color": "mandatory",
+   "dur": 5.0
+  },
+  {
+   "type": "stat",
+   "value": "19.5٪ تا 23.5٪",
+   "label": "بیرون از این بازهٔ اکسیژن، اتمسفر «خطرناک» است",
+   "source": "OSHA 29 CFR 1910.146(b) · آمریکا",
+   "color": "warning",
+   "dur": 4.8
+  },
+  {
+   "type": "point",
+   "index": 2,
+   "title": "بعد گاز قابل اشتعال",
+   "body": "آتش و انفجار معمولاً از مسمومیت فوری‌ترند",
+   "color": "warning",
+   "dur": 4.8
+  },
+  {
+   "type": "point",
+   "index": 3,
+   "title": "در آخر گازهای سمی",
+   "body": "همهٔ آلاینده‌هایی که ارزیابی اولیه پیدا کرده",
+   "color": "warning",
+   "dur": 4.8
+  },
+  {
+   "type": "stat",
+   "value": "حدود 1.2 متر",
+   "label": "در هوای لایه‌لایه، جلو و دو طرف مسیر را بسنج",
+   "source": "OSHA 1910.146 پیوست B · آمریکا",
+   "color": "mandatory",
+   "dur": 5.0
+  },
+  {
+   "type": "dodont",
+   "dont": "عددِ لحظهٔ اول را بخوانی و بروی",
+   "do": "دست‌کم به‌اندازهٔ زمان پاسخِ اعلامیِ سازنده صبر کن",
+   "dur": 5.8
+  },
+  {
+   "type": "cta",
+   "title": "اکسیژن، قابل اشتعال، سمی؛ همین ترتیب",
+   "subtitle": "برای صادرکنندهٔ مجوز ورود بفرست",
+   "icon": "mandatory",
+   "color": "mandatory",
+   "dur": 4.6
+  },
+  {
+   "type": "brand",
+   "title": "سؤال ایمنی داری؟",
+   "subtitle": "همین الان از دستیار هوشمند HSE در بله بپرس",
+   "handle": "@HSEAssistantbot",
+   "site": "aiXhse.ir",
+   "dur": 4.6
+  }
+ ],
+ "lang": "fa",
+ "persian_digits": true,
+ "handle": "@HSEAssistantbot",
+ "brand": "aiXhse.ir"
+}

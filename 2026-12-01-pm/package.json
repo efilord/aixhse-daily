@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "key": "2026-12-01-pm",
+ "date": "2026-12-01",
+ "slot": "pm",
+ "type": "reel",
+ "media": {
+  "kind": "video",
+  "file": "reel.mp4",
+  "cover": "cover.png",
+  "thumb": "thumb.jpg",
+  "duration": 44,
+  "width": 1080,
+  "height": 1920
+ },
+ "caption": "🎬 آموزش تخصصی HSE | سه‌شنبه‌های فضای بسته\n\nسنجش هوای فضای بسته ترتیب دارد و این ترتیب دلیل دارد.\n\n✅ ۱) اکسیژن اول: بیشتر سنج‌های گاز قابل اشتعال به اکسیژن وابسته‌اند و در کمبود اکسیژن عدد نامعتبر می‌دهند (OSHA 1910.146 پیوست B، آمریکا).\n✅ ۲) بعد گاز قابل اشتعال، چون خطر آتش و انفجار در بیشتر موارد فوری‌تر از مسمومیت است؛ ۳) در آخر گازهای سمی که ارزیابی اولیه شناسایی کرده.\n✅ اکسیژن زیر ۱۹٫۵٪ یا بالای ۲۳٫۵٪ و گاز قابل اشتعال بالای ۱۰٪ LFL یعنی اتمسفر خطرناک (OSHA 1910.146(b)).\n✅ در اتمسفر لایه‌ای، حدود ۱٫۲۲ متر جلو و دو طرف مسیر را بسنج و هر پارامتر را دست‌کم به‌اندازهٔ زمان پاسخ اعلامی سازنده اندازه بگیر.\n\nنتایج واقعی را کنار شرایط مجاز ورود روی مجوز ثبت کن.\n\n━━━━━━━━━━━━\n🤖 دستیار هوشمند HSE در بله: @HSEAssistantbot\n🌐 اخبار، ابزارها و آموزش‌های بیشتر: aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n🔕 توقف ارسال روزانه: /stop_news\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #آموزش_ایمنی #فضای_بسته #سنجش_گاز #مجوز_ورود",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/HSEAssistantbot?start=reel_20261201pm"
+   }
+  ],
+  [
+   {
+    "text": "🌐 اخبار و ابزارهای بیشتر در aiXhse.ir",
+    "url": "https://aixhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261201_pm&utm_content=reel"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aixhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261201_pm&utm_content=reel",
+  "bot": "https://ble.ir/HSEAssistantbot?start=reel_20261201pm",
+  "start_param": "reel_20261201pm"
+ },
+ "admin_summary": "ترتیب درست سنجش هوا: اکسیژن، قابل اشتعال، سمی",
+ "sources": [
+  {
+   "t": "OSHA 29 CFR 1910.146 Appendix B — Procedures for Atmospheric Testing",
+   "u": "https://osha.gov/laws-regs/regulations/standardnumber/1910/1910.146AppB"
+  },
+  {
+   "t": "OSHA 29 CFR 1910.146 — Permit-required confined spaces",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146"
+  }
+ ],
+ "generated_at": "2026-12-01T13:20:35+00:00"
+}

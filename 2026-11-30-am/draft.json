@@ -1,0 +1,42 @@
+{
+ "type": "news",
+ "date": "2026-11-30",
+ "slot": "am",
+ "category": "stat",
+ "chip": "آمار رسمی · HSE بریتانیا",
+ "title": "آمار ۲۰۲۵/۲۶ بریتانیا: ۱٫۸ میلیون کارگر از بیماری ناشی از کار رنج بردند؛ ۱۲۶ کارگر جان باختند",
+ "stat": {
+  "value": "891 هزار",
+  "label": "کارگر دچار استرس، افسردگی یا اضطراب ناشی از کار"
+ },
+ "points": [
+  "بیماری ناشی از کار بیش از دو برابر آسیب غیرکشنده است (۱٫۸ میلیون در برابر ۶۸۸ هزار)؛ ۴۷۷ هزار نفر اختلال اسکلتی‌عضلانی داشتند.",
+  "۳۹٫۶ میلیون روز کاری از دست رفت و هزینهٔ برآوردی آسیب‌ها و بیماری‌ها ۲۴٫۶ میلیارد پوند است (قیمت‌های ۲۰۲۴/۲۵).",
+  "پیام برای متخصص HSE: ریسک‌های روانی‌اجتماعی و ارگونومی را هم‌وزن حوادث در ارزیابی ریسک و شاخص‌های عملکرد بیاورید."
+ ],
+ "source_label": "HSE بریتانیا · انتشار ۱۹ نوامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE — Health and safety statistics: key figures for Great Britain 2025/26",
+   "u": "https://www.hse.gov.uk/statistics/overview.htm",
+   "date": "2026-11-18",
+   "ok": true,
+   "note": "1.8m ill health, 891k SDA, 477k MSD, 688k non-fatal injuries (LFS), 126 fatal, 39.6m days, £24.6bn (2024/25 prices)"
+  },
+  {
+   "t": "GOV.UK — Health and safety statistics 2025 to 2026 annual release",
+   "u": "https://www.gov.uk/government/statistics/announcements/health-and-safety-statistics-2025-to-2026-annual-release",
+   "date": "2026-11-19",
+   "ok": true,
+   "note": "publication date 19 Nov 2026, publisher HSE"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Figures read on the HSE key-figures page (updated 2026-11-18); release date confirmed on GOV.UK. Ratio 1.8m/688k = 2.6 (computed). Point 3 is practice advice, not a claim."
+ },
+ "tags": [
+  "#آمار_ایمنی",
+  "#ریسک_روانی_اجتماعی"
+ ]
+}

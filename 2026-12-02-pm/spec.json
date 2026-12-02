@@ -1,0 +1,75 @@
+{
+ "sfx": false,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "برق موقت کارگاه",
+   "title": "کلید محافظ جان داری؛ یعنی امنی؟",
+   "icon": "warning",
+   "dur": 4.0
+  },
+  {
+   "type": "stat",
+   "value": "۵ میلی‌آمپر",
+   "label": "حدود این اختلافِ جریان رفت و برگشت، GFCI را قطع می‌کند",
+   "source": "OSHA Construction eTool · آمریکا",
+   "color": "mandatory",
+   "dur": 4.7
+  },
+  {
+   "type": "stat",
+   "value": "یک‌چهلم ثانیه",
+   "label": "سرعت قطع، در کمترین حالت",
+   "source": "OSHA Construction eTool · آمریکا",
+   "color": "mandatory",
+   "dur": 4.0
+  },
+  {
+   "type": "point",
+   "index": 1,
+   "title": "تماس بین دو سیم برق‌دار را نمی‌فهمد",
+   "body": "مثل تماس با خط برق هوایی",
+   "color": "prohibition",
+   "dur": 5.3
+  },
+  {
+   "type": "point",
+   "index": 2,
+   "title": "یا GFCI، یا برنامهٔ تضمین ارت",
+   "body": "الزام OSHA آمریکا برای پریزهای موقت کارگاه",
+   "color": "mandatory",
+   "dur": 5.3
+  },
+  {
+   "type": "checklist",
+   "title": "آزمون هادی ارت:",
+   "items": [
+    "پیوستگی هادی ارت",
+    "اتصال درست ارت در پریز و دوشاخه",
+    "قبل از اولین استفاده و بعد از تعمیر",
+    "دست‌کم هر ۳ ماه"
+   ],
+   "dur": 9.3
+  },
+  {
+   "type": "cta",
+   "title": "کلید محافظ جان لازم است، کافی نیست",
+   "subtitle": "برای برق‌کار کارگاهت بفرست",
+   "icon": "mandatory",
+   "color": "mandatory",
+   "dur": 4.7
+  },
+  {
+   "type": "brand",
+   "title": "سؤال ایمنی داری؟",
+   "subtitle": "همین الان از دستیار هوشمند HSE در بله بپرس",
+   "handle": "@HSEAssistantbot",
+   "site": "aiXhse.ir",
+   "dur": 4.6
+  }
+ ],
+ "lang": "fa",
+ "persian_digits": true,
+ "handle": "@HSEAssistantbot",
+ "brand": "aiXhse.ir"
+}

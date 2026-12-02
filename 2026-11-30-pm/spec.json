@@ -1,0 +1,72 @@
+{
+ "sfx": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "کار گرم",
+   "title": "دتکتورت ۱۰٪ LEL نشان می‌دهد؛ واقعاً همین است؟",
+   "icon": "warning",
+   "dur": 4.4
+  },
+  {
+   "type": "stat",
+   "value": "۱۰٪ LFL",
+   "label": "بیش از این، اتمسفر فضای بسته «خطرناک» است",
+   "source": "OSHA 29 CFR 1910.146(b) · آمریکا",
+   "color": "warning",
+   "dur": 4.6
+  },
+  {
+   "type": "stat",
+   "value": "۲۱۰۰ ppm",
+   "label": "یعنی ۱۰٪ LEL پروپان؛ LEL پروپان ۲٫۱٪ حجمی است",
+   "source": "NIOSH Pocket Guide · Propane",
+   "color": "warning",
+   "dur": 4.8
+  },
+  {
+   "type": "point",
+   "index": 1,
+   "title": "سنسور کاتالیستی هر گاز را متفاوت می‌بیند",
+   "body": "عدد صفحه به گاز کالیبراسیون بستگی دارد",
+   "color": "warning",
+   "dur": 5.2
+  },
+  {
+   "type": "stat",
+   "value": "۱۶٫۲٪ LEL",
+   "label": "پروپان واقعی، وقتی دتکتورِ کالیبره با متان ۱۰٪ نشان می‌دهد",
+   "source": "Industrial Scientific · مثال سازنده",
+   "color": "prohibition",
+   "dur": 5.0
+  },
+  {
+   "type": "point",
+   "index": 2,
+   "title": "پروپان از هوا سنگین‌تر است",
+   "body": "چگالی نسبی ۱٫۵۵؛ نقاط پایین را هم بسنج",
+   "color": "mandatory",
+   "dur": 5.0
+  },
+  {
+   "type": "cta",
+   "title": "در اتمسفر قابل انفجار، کار گرم ممنوع است",
+   "subtitle": "برای ناظر کار گرم بفرست",
+   "icon": "prohibition",
+   "color": "prohibition",
+   "dur": 5.2
+  },
+  {
+   "type": "brand",
+   "title": "سؤال ایمنی داری؟",
+   "subtitle": "همین الان از دستیار هوشمند HSE در بله بپرس",
+   "handle": "@HSEAssistantbot",
+   "site": "aiXhse.ir",
+   "dur": 4.6
+  }
+ ],
+ "lang": "fa",
+ "persian_digits": true,
+ "handle": "@HSEAssistantbot",
+ "brand": "aiXhse.ir"
+}

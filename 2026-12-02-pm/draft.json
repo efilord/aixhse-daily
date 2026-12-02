@@ -1,0 +1,105 @@
+{
+ "type": "reel",
+ "date": "2026-12-02",
+ "slot": "pm",
+ "topic_id": "e-gfci",
+ "topic": "GFCI روی برق موقت کارگاه: لازم است، کافی نیست",
+ "series": "ایمنی برق در کارگاه",
+ "spec": {
+  "sfx": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "برق موقت کارگاه",
+    "title": "کلید محافظ جان داری؛ یعنی امنی؟",
+    "icon": "warning",
+    "dur": 4.0
+   },
+   {
+    "type": "stat",
+    "value": "۵ میلی‌آمپر",
+    "label": "حدود این اختلافِ جریان رفت و برگشت، GFCI را قطع می‌کند",
+    "source": "OSHA Construction eTool · آمریکا",
+    "color": "mandatory",
+    "dur": 4.7
+   },
+   {
+    "type": "stat",
+    "value": "یک‌چهلم ثانیه",
+    "label": "سرعت قطع، در کمترین حالت",
+    "source": "OSHA Construction eTool · آمریکا",
+    "color": "mandatory",
+    "dur": 4.0
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "تماس بین دو سیم برق‌دار را نمی‌فهمد",
+    "body": "مثل تماس با خط برق هوایی",
+    "color": "prohibition",
+    "dur": 5.3
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "یا GFCI، یا برنامهٔ تضمین ارت",
+    "body": "الزام OSHA آمریکا برای پریزهای موقت کارگاه",
+    "color": "mandatory",
+    "dur": 5.3
+   },
+   {
+    "type": "checklist",
+    "title": "آزمون هادی ارت:",
+    "items": [
+     "پیوستگی هادی ارت",
+     "اتصال درست ارت در پریز و دوشاخه",
+     "قبل از اولین استفاده و بعد از تعمیر",
+     "دست‌کم هر ۳ ماه"
+    ],
+    "dur": 9.3
+   },
+   {
+    "type": "cta",
+    "title": "کلید محافظ جان لازم است، کافی نیست",
+    "subtitle": "برای برق‌کار کارگاهت بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.7
+   }
+  ]
+ },
+ "caption": {
+  "hook": "کلید محافظ جان روی تابلوی برق موقت کارگاه داری؟ لازم است، اما کافی نیست.",
+  "lines": [
+   "GFCI جریان رفت و برگشت را مقایسه می‌کند و با اختلافی حدود ۵ میلی‌آمپر، در حد یک‌چهلم ثانیه مدار را قطع می‌کند (OSHA، آمریکا).",
+   "اما اگر بدن بین دو سیم برق‌دار قرار بگیرد یا به خط برق هوایی برسد، GFCI محافظت نمی‌کند؛ فاصله، عایق و قطع برق جایگزین ندارند.",
+   "OSHA 1926.404(b)(1) (آمریکا): پریزهای موقت کارگاه یا GFCI دارند، یا کارفرما «برنامهٔ تضمین هادی ارت» (AEGCP) را اجرا می‌کند.",
+   "در این برنامه پیوستگی ارت و اتصال درست آن در پریز و دوشاخه آزمون می‌شود: پیش از اولین استفاده، بعد از تعمیر یا آسیب، و دست‌کم هر ۳ ماه."
+  ],
+  "cta": "دکمهٔ تست کلید محافظ جان را جدی بگیر و پیش از کار با ابزار برقی، کابل و دوشاخه را بازدید کن."
+ },
+ "sources": [
+  {
+   "t": "OSHA 29 CFR 1926.404 — Wiring design and protection",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.404",
+   "ok": true,
+   "note": "(b)(1)(i) GFCI or AEGCP; (b)(1)(ii) 120-V 15/20-A temporary receptacles need GFCI; (b)(1)(iii) AEGCP tests: continuity, correct attachment; before first use, after repair, after damage, <=3 months"
+  },
+  {
+   "t": "OSHA Construction eTool — Ground-Fault Circuit Interrupters",
+   "u": "https://osha.gov/etools/construction/electrical-incidents/ground-fault-circuit-interrupters",
+   "ok": true,
+   "note": "trips at ~5 mA difference; within as little as 1/40 s; does not protect from line contact (two hot wires, overhead line)"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Both OSHA pages opened in this session; numbers match the text. Jurisdiction labelled OSHA (US, 120 V). Iranian rules not claimed."
+ },
+ "tags": [
+  "#برق_موقت",
+  "#GFCI",
+  "#ایمنی_برق",
+  "#کارگاه_ساختمانی"
+ ]
+}
