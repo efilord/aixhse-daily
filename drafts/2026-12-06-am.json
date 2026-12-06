@@ -1,0 +1,36 @@
+{
+ "type": "news",
+ "date": "2026-12-06",
+ "slot": "am",
+ "category": "stat",
+ "chip": "آمار · BLS آمریکا",
+ "title": "BLS آمریکا: آسیب و بیماری شغلی ثبت‌شده در بخش خصوصی ۲۰۲۵، ۳٫۰٪ کم شد؛ نرخ کل ۲٫۳ ماند",
+ "stat": {
+  "value": "۲٫۴ میلیون مورد",
+  "label": "آسیب و بیماری شغلی، ۲۰۲۵"
+ },
+ "points": [
+  "گزارش ۱۸ نوامبر ۲۰۲۶؛ ۸۴۲٬۵۰۰ مورد غیبت از کار (نرخ ۰٫۸ در ۱۰۰ تمام‌وقت).",
+  "بیماری‌های شغلی ۲۶٫۱٪ و بیماری تنفسی ۶۷٫۶٪ کم شد؛ آسیب‌ها فقط ۱٫۵٪.",
+  "پیک و پیام‌رسان‌ها ۱۱٫۴٪ بیشتر. مقایسهٔ نرخ را با همان صنعت انجام دهید."
+ ],
+ "source_label": "BLS · گزارش ۱۸ نوامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "BLS news release — Employer-Reported Workplace Injuries and Illnesses — 2025",
+   "u": "https://www.bls.gov/news.release/archives/osh_11182026.htm",
+   "date": "2026-11-18",
+   "ok": true,
+   "note": "Private industry 2025: 2.4 million cases, down 3.0%; TRC rate 2.3 per 100 FTE (2.3 in 2024); DAFW 842,500 (0.8); DJTR 558,300 (0.5); illnesses down 26.1% to 109,400; respiratory illness down 67.6%; injuries down 1.5% to 2.3 million; couriers and messengers 75,200, up 11.4%, DJTR up 47.5% to 29,500."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Primary BLS release opened in this run; every number checked against it. US data, labelled as such. Dropped: any cause for the respiratory-illness drop (not stated in the release); 'third consecutive year' claim (not checked in the release itself)."
+ },
+ "tags": [
+  "#آمار_HSE",
+  "#BLS",
+  "#TRIR"
+ ]
+}
