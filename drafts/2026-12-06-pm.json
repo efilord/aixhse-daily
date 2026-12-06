@@ -1,0 +1,119 @@
+{
+ "type": "reel",
+ "date": "2026-12-06",
+ "slot": "pm",
+ "topic_id": "e-boundaries",
+ "topic": "مرز قوس با مرزهای شوک فرق دارد",
+ "series": "یکشنبه‌های برق",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "ایمنی برق",
+    "title": "سه مرز دور تابلوی برق؛ کدام دورتر است؟",
+    "icon": "warning",
+    "dur": 4.8
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "مرزهای شوک از جدول ولتاژ می‌آیند",
+    "body": "مرز قوس از انرژی تابشی؛ دو منطق جدا",
+    "color": "warning",
+    "dur": 5.0
+   },
+   {
+    "type": "stat",
+    "value": "۱٫۰ متر",
+    "label": "مرز محدود، قطعهٔ ثابت، ۱۵۱ تا ۷۵۰ ولت AC؛ هادی متحرک: ۳٫۱ متر",
+    "source": "NFPA 70E 130.4 · آمریکا",
+    "color": "warning",
+    "dur": 5.4
+   },
+   {
+    "type": "stat",
+    "value": "۰٫۳۱ متر",
+    "label": "مرز محدودشده در ۱۵۱ تا ۷۵۰ ولت؛ فقط فرد ذی‌صلاح",
+    "source": "NFPA 70E 130.4 · آمریکا",
+    "color": "prohibition",
+    "dur": 4.6
+   },
+   {
+    "type": "stat",
+    "value": "۱٫۲ cal/cm²",
+    "label": "مرز قوس: جایی که انرژی تابشی به آستانهٔ سوختگی درجه ۲ می‌رسد",
+    "source": "NFPA 70E 130.5 · OSHA FS-4474",
+    "color": "warning",
+    "dur": 5.4
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "مرز قوس رابطهٔ ثابتی با مرز شوک ندارد",
+    "body": "ممکن است داخل یا بیرون مرز محدود باشد",
+    "color": "warning",
+    "dur": 5.8
+   },
+   {
+    "type": "cta",
+    "title": "هر سه مرز را جدا تعیین و علامت‌گذاری کن",
+    "subtitle": "برای سرپرست برق بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.7
+   }
+  ]
+ },
+ "caption": {
+  "hook": "دور تابلوی برقدار سه مرز داری؛ و دورترین‌شان همیشه مرز شوک نیست.",
+  "lines": [
+   "طبق NFPA 70E (آمریکا) جدول 130.4(E)(a)، برای ۱۵۱ تا ۷۵۰ ولت AC: مرز نزدیک‌شدن محدود ۱٫۰ متر (قطعهٔ ثابت) یا ۳٫۱ متر (هادی متحرک) و مرز محدودشده ۰٫۳۱ متر است.",
+   "مرز قوس (NFPA 70E 130.5) فاصله‌ای است که انرژی تابشی در آن به ۱٫۲ cal/cm² می‌رسد؛ آستانهٔ سوختگی درجه ۲ برای فرد بدون PPE مناسب.",
+   "طبق برگهٔ اطلاعات OSHA FS-4474، مرز قوس رابطهٔ مستقیمی با مرزهای شوک ندارد و ممکن است داخل یا بیرون آن‌ها باشد؛ هر سه مرز باید به‌کار گرفته شوند."
+  ],
+  "cta": "پیش از باز کردن درِ تابلو، مرزهای شوک را از جدول و مرز قوس را از مطالعهٔ قوس یا روش جدولی تعیین و علامت‌گذاری کن."
+ },
+ "sources": [
+  {
+   "t": "OSHA Fact Sheet FS-4474: Establishing Boundaries Around Arc Flash Hazards (11/2024)",
+   "u": "https://www.osha.gov/sites/default/files/publications/OSHA4474.pdf",
+   "ok": true,
+   "note": "AFB per NFPA 70E = incident energy 1.2 cal/cm2 (5.02 J/cm2), second-degree burn; AFB has no direct relationship to shock boundaries, can be inside or outside; restricted always inside limited; unqualified may cross LAB only escorted by qualified"
+  },
+  {
+   "t": "UConn EHS: Approach boundaries table (NFPA 70E 2024)",
+   "u": "https://ehs.media.uconn.edu/wp-content/uploads/sites/3238/2025/04/ApproachBound2024Access.pdf",
+   "ok": true,
+   "note": "151-750 V AC: LAB movable 3.1 m (10 ft), fixed 1.0 m (3 ft 6 in), RAB 0.31 m (1 ft); 50-150 V RAB avoid contact; AFB see 130.5(E)"
+  },
+  {
+   "t": "Notre Dame Risk Management: AC shock protection boundaries (NFPA 70E table)",
+   "u": "https://riskmanagement.conductor.nd.edu/assets/445151/ac_current_shock_protection_boundaries.pdf",
+   "ok": true,
+   "note": "independent confirmation: 151-750 V LAB 3 ft 6 in, RAB 1 ft"
+  },
+  {
+   "t": "EC&M: Changes to Article 130, 2027 NFPA 70E update part 2 (Jim Phillips, 2026-07-15)",
+   "u": "https://www.ecmag.com/magazine/articles/article-detail/changes-to-article-130--2027-nfpa-70e-update--part-2",
+   "ok": true,
+   "note": "2027 edition: Table 130.4(E) changes only to notes; 130.5 section kept; values unchanged"
+  },
+  {
+   "t": "Fluke: Understanding the arc flash boundary",
+   "u": "https://www.fluke.com/en-us/learn/blog/safety/understanding-arc-flash-boundary",
+   "ok": true,
+   "note": "AFB at 1.2 cal/cm2; sometimes AFB is farthest, other times LAB is farthest"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All sources opened in this run. Table values agree across two independent sources (UConn 2024 table, Notre Dame table); EC&M 2027-update article shows only note changes to Table 130.4(E) in the current 2027 edition. AFB 1.2 cal/cm2 and the independence from shock boundaries from OSHA FS-4474 (primary) plus Fluke. Jurisdiction labelled US (NFPA/OSHA)."
+ },
+ "tags": [
+  "#ایمنی_برق",
+  "#آرک_فلش",
+  "#NFPA70E",
+  "#HSE"
+ ]
+}
