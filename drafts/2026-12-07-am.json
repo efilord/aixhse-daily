@@ -1,0 +1,50 @@
+{
+ "type": "news",
+ "date": "2026-12-07",
+ "slot": "am",
+ "category": "health",
+ "chip": "پژوهش · HSE بریتانیا",
+ "title": "HSE بریتانیا یافته‌های پروژهٔ OSCAR را منتشر کرد: پاسخ سازمان‌ها به استرس شغلی بیشتر واکنشی است تا پیشگیرانه",
+ "stat": {
+  "value": "۱۸٫۲ میلیون روز",
+  "label": "روز کاری ازدست‌رفته از استرس، ۲۰۲۵/۲۶"
+ },
+ "points": [
+  "گزارش RR1232: تعریف مشترکی از استرس شغلی نیست و اقدام سازمان‌ها اغلب پس از بروز مشکل است.",
+  "استرس، افسردگی و اضطراب: ۴۹٪ بیماری‌های ناشی از کار و ۴۶٪ روزهای ازدست‌رفته در بریتانیا.",
+  "پیشگیری مؤثر: مداخله را به ریسک روانی‌اجتماعیِ شناسایی‌شده وصل کنید و کارکنان را درگیر کنید."
+ ],
+ "source_label": "HSE · گزارش RR1232",
+ "sources": [
+  {
+   "t": "HSE RR1232: Occupational Stress Consultation and Research - Project OSCAR",
+   "u": "https://www.hse.gov.uk/research/rrhtm/rr1232.htm",
+   "date": "2026-11-26",
+   "ok": true,
+   "note": "Key findings: no shared understanding of how work-related stress is defined; responses often reactive rather than preventative; effective prevention links interventions to identified psychosocial risks and involves workers. Page 'Updated 2026-11-26'."
+  },
+  {
+   "t": "HSE Media Centre — HSE publishes new research to help employers tackle work-related stress",
+   "u": "https://press.hse.gov.uk/tag/stress-at-work",
+   "date": "2026-11-24",
+   "ok": true,
+   "note": "OSCAR findings published; LFS 2025/26: 891,000 workers with work-related stress, depression or anxiety; 18.2 million working days lost; 49% of work-related ill health and 46% of days lost. Release text says 'today' without a date; date from LexisNexis item of 24 Nov 2026."
+  },
+  {
+   "t": "LexisNexis LNB News 24/11/2026 — HSE publishes research on preventing and managing work-related stress",
+   "u": "https://www.lexisnexis.co.uk/legal/news/hse-publishes-research-on-preventing-managing-work-related-stress",
+   "date": "2026-11-24",
+   "ok": true,
+   "note": "Independent confirmation that HSE published OSCAR findings; dated 24 November 2026."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "HSE press release and RR1232 report page opened in this run; figures (18.2m days, 49%, 46%) taken from the HSE release; 891,000 also matches HSE annual statistics release of 19 Nov 2026. Publication date confirmed by an independent LexisNexis item (24 Nov 2026). UK data, labelled as such. Dropped: names of quoted officials (not needed), contractor names, future guidance timeline (not stated)."
+ },
+ "tags": [
+  "#استرس_شغلی",
+  "#ریسک_روانی_اجتماعی",
+  "#HSE_UK"
+ ]
+}
