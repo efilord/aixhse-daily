@@ -1,0 +1,132 @@
+{
+ "type": "reel",
+ "date": "2026-12-07",
+ "slot": "pm",
+ "topic_id": "f-fire-watch",
+ "topic": "نگهبان آتش پس از کار گرم: چقدر و چرا",
+ "series": "دوشنبه‌های آتش و انفجار",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "کار گرم",
+    "title": "جوشکاری تمام شد؛ نگهبان آتش کی برود؟",
+    "icon": "warning",
+    "dur": 4.6
+   },
+   {
+    "type": "stat",
+    "value": "۱۰٫۷ متر",
+    "label": "مواد قابل‌اشتعال نزدیک‌تر از این؟ نگهبان آتش لازم است",
+    "source": "OSHA 1910.252(a)(2)(iii) · آمریکا",
+    "color": "warning",
+    "dur": 5.0
+   },
+   {
+    "type": "stat",
+    "value": "۳۰ دقیقه",
+    "label": "حداقل قانونی نگهبانی پس از پایان کار گرم",
+    "source": "OSHA 1910.252(a)(2)(iii)(B) · آمریکا",
+    "color": "warning",
+    "dur": 4.6
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "چرا بعد از کار؟",
+    "body": "برای کشف و خاموش کردن آتش‌های زیرسوز و پنهان",
+    "color": "warning",
+    "dur": 5.0
+   },
+   {
+    "type": "stat",
+    "value": "۱ ساعت",
+    "label": "پایهٔ NFPA 51B؛ کاهش تا ۳۰ دقیقه فقط با ارزیابی PAI",
+    "source": "NFPA 51B-2024 · آمریکا",
+    "color": "mandatory",
+    "dur": 5.2
+   },
+   {
+    "type": "stat",
+    "value": "تا ۳ ساعت",
+    "label": "پایش آتش اضافه پس از نگهبانی، به تشخیص PAI",
+    "source": "NFPA 51B · OSHA FS-4188",
+    "color": "mandatory",
+    "dur": 4.8
+   },
+   {
+    "type": "dodont",
+    "dont": "نگهبان آتش هم‌زمان کار دیگری بکند",
+    "do": "تنها وظیفه‌اش پاییدن و واکنش به آتش باشد",
+    "dur": 5.6
+   },
+   {
+    "type": "cta",
+    "title": "مدت نگهبانی را در مجوز کار گرم ثبت کن",
+    "subtitle": "برای ناظر کار گرم بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 5.2
+   }
+  ]
+ },
+ "caption": {
+  "hook": "خطر کار گرم با خاموش شدن مشعل تمام نمی‌شود؛ آتش زیرسوز دیرتر شعله می‌کشد.",
+  "lines": [
+   "OSHA 1910.252 (آمریکا): با مواد قابل‌اشتعال نزدیک‌تر از ۳۵ فوت (۱۰٫۷ متر) نگهبان آتش لازم است و دست‌کم نیم ساعت پس از پایان کار برای کشف آتش‌های زیرسوز می‌ماند.",
+   "NFPA 51B-2024 (آمریکا): نگهبانی پایه ۱ ساعت است؛ PAI فقط با ارزیابی خطر می‌تواند آن را تا ۳۰ دقیقه کم کند. پایش آتش تا ۳ ساعت دیگر به تشخیص PAI.",
+   "طبق OSHA FS-4188، تنها وظیفهٔ نگهبان آتش پاییدن و واکنش به آتش است؛ آتش فراتر از توان خاموش‌کننده = اعلام خطر و تماس با امداد."
+  ],
+  "cta": "پیش از امضای مجوز کار گرم، مدت نگهبانی و پایش بعد از کار را مشخص و در مجوز ثبت کن."
+ },
+ "sources": [
+  {
+   "t": "eCFR 29 CFR 1910.252 Welding, cutting and brazing — general requirements",
+   "u": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-Q/section-1910.252",
+   "ok": true,
+   "note": "(a)(2)(iii)(A) combustibles closer than 35 ft (10.7 m) trigger fire watch; (B) fire watch maintained at least a half hour after completion to detect and extinguish possible smoldering fires; (vii) relocate combustibles 35 ft where practicable"
+  },
+  {
+   "t": "OSHA Fact Sheet FS-4188 (09/2022): Fire Watch Duties during Hot Work",
+   "u": "https://www.osha.gov/sites/default/files/publications/OSHA4188.pdf",
+   "ok": true,
+   "note": "OSHA at least 30 min after completion; NFPA 51B fire monitoring up to an additional 3 hours as determined by PAI; fire watch's only duty is to watch for and respond to fires; alert and call emergency responders if beyond capability"
+  },
+  {
+   "t": "NFPA 51B A2023 cycle First Revision statements (FR-15, Section 5.6.1.2)",
+   "u": "https://docinfofiles.nfpa.org/files/AboutTheCodes/51B/51B_A2023_HWO_AAA_FD_FRStatements.pdf",
+   "ok": true,
+   "note": "recognized need for 1 hr fire watch; PAI may reduce to at least 30 min when absence of fire hazards warrants; second revisions (SR statements) did not change it"
+  },
+  {
+   "t": "The Standards Navigator: Hot Work Requirements, OSHA 1910.252 & NFPA 51B (2026-09-29)",
+   "u": "https://thestandardsnavigator.com/2026/09/29/hot-work-requirements/",
+   "ok": true,
+   "note": "NFPA 51B-2024: 1 hour reducible to no less than 30 min, PAI evaluates hazard; fire monitoring up to 3 more hours as PAI determines"
+  },
+  {
+   "t": "Fire-Police-EMS: NFPA 51B 2024 edition changes",
+   "u": "https://www.fire-police-ems.com/NFPA51B-2024.shtml",
+   "ok": true,
+   "note": "2024 edition: added requirement on reduced fire watch duration"
+  },
+  {
+   "t": "Code Red Consultants: Updated Fire Watch Requirements (NFPA 51B 2019)",
+   "u": "https://coderedconsultants.com/?p=3328",
+   "ok": true,
+   "note": "2019 edition raised minimum fire watch to 1 hour (from 1/2 hour in 2014); 5.6.3 fire monitoring after fire watch as determined by PAI"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All sources opened in this run. OSHA 35 ft / 30 min / smoldering-fires purpose verified on eCFR (primary). Fire-watch sole duty and NFPA 3 h monitoring from OSHA FS-4188 (primary). NFPA 51B-2024 1 h baseline with PAI reduction to >=30 min: NFPA FR-15 committee record (primary, proposal) + SR record shows no change + two independent secondary summaries of the 2024 edition; full NFPA text is paywalled. Jurisdiction labelled US (OSHA/NFPA)."
+ },
+ "tags": [
+  "#کار_گرم",
+  "#نگهبان_آتش",
+  "#NFPA51B",
+  "#ایمنی_آتش",
+  "#HSE"
+ ]
+}
