@@ -1,0 +1,116 @@
+{
+ "type": "reel",
+ "date": "2026-12-08",
+ "slot": "pm",
+ "topic_id": "c-bump-test",
+ "topic": "بامپ تست در برابر کالیبراسیون دتکتور گاز",
+ "series": "سه شنبه های فضای بسته",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "دتکتور گاز",
+    "title": "بامپ تست پاس شد؛ یعنی دستگاه دقیق است؟",
+    "icon": "warning",
+    "dur": 4.4
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "بامپ تست یعنی آزمون عملکرد",
+    "body": "رسیدن گاز و فعال شدن آلارم؛ نه سنجش دقت",
+    "color": "warning",
+    "dur": 5.2
+   },
+   {
+    "type": "stat",
+    "value": "±۱۰ تا ۲۰٪",
+    "label": "حد پذیرش معمول کالیبراسیون چک با گاز مرجع",
+    "source": "ISEA 2010 · OSHA SHIB · آمریکا",
+    "color": "mandatory",
+    "dur": 4.8
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "هر روز، پیش از استفاده",
+    "body": "بامپ تست یا کالیبراسیون چک، طبق دستورالعمل سازنده",
+    "color": "mandatory",
+    "dur": 4.8
+   },
+   {
+    "type": "dodont",
+    "dont": "ورود به فضای بسته با دستگاه مردود",
+    "do": "کالیبراسیون کامل؛ باز مردود شد، کنار بگذار",
+    "dur": 5.4
+   },
+   {
+    "type": "checklist",
+    "title": "اعتبارسنجی دوباره بعد از:",
+    "items": [
+     "گاز بیش از محدوده",
+     "سیلیکون روی سنسور LEL",
+     "افتادن یا غوطه وری"
+    ],
+    "dur": 6.2
+   },
+   {
+    "type": "point",
+    "index": 3,
+    "title": "گاز مرجع را هم چک کن",
+    "body": "گواهی دار، ردیابی پذیر، تاریخ معتبر",
+    "color": "mandatory",
+    "dur": 4.6
+   },
+   {
+    "type": "cta",
+    "title": "بامپ تست امروز را ثبت کن",
+    "subtitle": "برای مسئول فضای بسته بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.4
+   }
+  ]
+ },
+ "caption": {
+  "hook": "سبز شدن بامپ تست یعنی دستگاه گاز را حس می کند، نه این که درست اندازه می گیرد.",
+  "lines": [
+   "OSHA SHIB (آمریکا): بامپ تست آزمون کیفی عملکرد است و دقت دستگاه را نمی سنجد؛ کالیبراسیون چک کمی است و معمولا ±۱۰ تا ۲۰٪ غلظت گاز مرجع پذیرفته می شود (بازه دقیق را سازنده تعیین می کند).",
+   "بیانیه ISEA ۲۰۱۰ (آمریکا): بامپ تست یا کالیبراسیون چک پیش از استفاده هر روز، طبق دستورالعمل سازنده؛ دستگاه مردود پیش از استفاده کالیبراسیون کامل می شود یا از سرویس خارج می شود.",
+   "اعتبارسنجی دوباره پس از گاز بیش از محدوده، تماس سنسور کاتالیستی LEL با سموم مثل سیلیکون فرار، یا افتادن و غوطه وری؛ گاز کالیبراسیون گواهی دار و ردیابی پذیر با تاریخ انقضای معتبر."
+  ],
+  "cta": "پیش از صدور مجوز ورود به فضای بسته، نتیجه بامپ تست همان روز را ببین و ثبت کن."
+ },
+ "sources": [
+  {
+   "t": "OSHA SHIB: Verification of Calibration for Direct-Reading Portable Gas Monitors",
+   "u": "https://www.osha.gov/publications/shib093013",
+   "ok": true,
+   "note": "bump test = qualitative function check, does not measure accuracy; calibration check within manufacturer limits, typically ±10-20% of test gas; full calibration with certified NIST-traceable gas; quotes ISEA: before each day's use per manufacturer; fail -> full calibration before use, else remove from service; drift causes incl. silicones/hydrides on catalytic LEL sensors"
+  },
+  {
+   "t": "ISEA Statement on Validation of Operation for Direct Reading Portable Gas Monitors (2010-03-05)",
+   "u": "https://afcintl.com/wp-content/uploads/docs/calstate2009.pdf",
+   "ok": true,
+   "note": "1 definitions (bump test qualitative, calibration check quantitative, full calibration adjustment); 2a before each day's use per manufacturer, fail -> full calibration or removed from service; 2b full calibration at regular intervals; 2c revalidate after over-range exposure, poisons/inhibitors on catalytic LEL sensors, drop or submersion; tolerance typically ±10-20%"
+  },
+  {
+   "t": "MSA Safety blog: difference between a bump test and calibration",
+   "u": "https://blog.msasafety.com/whats-the-difference-between-a-bump-test-and-calibration-and-why-should-you-care/",
+   "ok": true,
+   "note": "manufacturer: bump test assesses function not accuracy; daily before use; full calibration if bump/cal check fails; check calibration gas expiration date"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All three sources opened in this run with WebFetch after WebSearch. Definitions, daily frequency, failure action, ±10-20% typical tolerance and revalidation triggers verified on OSHA SHIB (primary, US regulator) and the ISEA 2010 statement text (primary, US industry standard body). Traceable gas from OSHA SHIB; gas expiry check from manufacturer (MSA). Jurisdiction labelled US. Dropped: MSA 'two failed calibrations then pull' and '80% response' criteria (single manufacturer, not general)."
+ },
+ "tags": [
+  "#فضای_بسته",
+  "#بامپ_تست",
+  "#دتکتور_گاز",
+  "#کالیبراسیون",
+  "#HSE"
+ ]
+}
