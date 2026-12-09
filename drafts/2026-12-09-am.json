@@ -1,0 +1,43 @@
+{
+ "type": "news",
+ "date": "2026-12-09",
+ "slot": "am",
+ "category": "regulation",
+ "chip": "مقررات · HSE بریتانیا",
+ "title": "HSE بریتانیا نظر نهایی را منتشر کرد: محدودیت PFAS در فوم آتش نشانی با گذار ۶ ماه تا ۱۰ سال",
+ "stat": {
+  "value": "۱ mg/L",
+  "label": "سقف فلوئور آلی کل از PFAS در فوم"
+ },
+ "points": [
+  "پیشنهاد: فروش و کاربرد فوم با ۱ mg/L یا بیشتر فلوئور آلی کل از PFAS ممنوع و گذار به فوم بدون فلوئور.",
+  "گذار ۱۰ ساله برای سایت های COMAH، سکوهای دریایی نفت و گاز و شناورها؛ انتشار فعلی حدود ۵۰ تن PFAS در سال.",
+  "سیستم های AFFF را فهرست کنید و طرح تعویض، پاکسازی تجهیزات و دفع پسماند فوم را از حالا بنویسید."
+ ],
+ "source_label": "HSE بریتانیا · ۸ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE press release — HSE publishes final Opinion on restricting PFAS in firefighting foams",
+   "u": "https://press.hse.gov.uk/2026/12/08/hse-publishes-final-opinion-on-restricting-pfas-in-firefighting-foams/",
+   "date": "2026-12-08",
+   "ok": true,
+   "note": "Published 8 Dec 2026; restrict use and sale of foams with >=1 mg/L total organic fluorine from PFAS; transition 6 months to 10 years by sector; management plans for longer transitions; ~50 tonnes PFAS/year released in GB without regulation; Defra with Scotland and Wales consent makes final decision (no date)."
+  },
+  {
+   "t": "UK REACH Agency Opinion on the Annex 15 restriction proposal — PFAS in firefighting foams (PDF)",
+   "u": "https://consultations.hse.gov.uk/crd-reach/uk-reach-restriction-on-pfas-in-firefighting-foam/supporting_documents/pfas-in-fff-agency-opinionpdf-1",
+   "ok": true,
+   "note": "Confirms limit 'equal to or greater than 1mg/L for total organic fluorine from PFAS', '~50 tonnes' per year, Table 1 transitions: 6 months (placing portable extinguishers on market) up to 10 years for COMAH sites, civilian vessels with foam on board, offshore oil and gas installations, military vessels."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Both HSE primary documents opened in this run. Limit, 50 t/yr, 6 months to 10 years and the 10-year sectors checked against both. Labelled as UK (Great Britain) proposal, final decision still with Defra. Point 3 is general good practice, no number. Not used: legacy contamination details, costs (not given)."
+ },
+ "tags": [
+  "#PFAS",
+  "#فوم_آتش_نشانی",
+  "#UK_REACH",
+  "#HSE_UK"
+ ]
+}
