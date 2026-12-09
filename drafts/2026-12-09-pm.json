@@ -1,0 +1,111 @@
+{
+ "type": "reel",
+ "date": "2026-12-09",
+ "slot": "pm",
+ "topic_id": "m-leading-ind",
+ "topic": "شاخص های پیشرو در ISO 45001",
+ "series": "چهارشنبه های مدیریت ایمنی",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "ISO 45001 · پایش",
+    "title": "نرخ حادثه پایین؛ یعنی سیستم سالم است؟",
+    "icon": "warning",
+    "dur": 4.4
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "شاخص پسرو فقط گذشته را می شمارد",
+    "body": "شاخص پیشرو: پیشگیرانه و پیش بینی کننده",
+    "color": "warning",
+    "dur": 5.0
+   },
+   {
+    "type": "checklist",
+    "title": "ISO 45001 پایش می خواهد از:",
+    "items": [
+     "انطباق با الزامات قانونی",
+     "پیشرفت اهداف OH&S",
+     "اثربخشی کنترل های عملیاتی"
+    ],
+    "color": "mandatory",
+    "dur": 6.0
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "نمونه شاخص پیشرو",
+    "body": "درصد خطرهای رفع شده در همان روز، هفته یا ماه",
+    "color": "mandatory",
+    "dur": 5.0
+   },
+   {
+    "type": "point",
+    "index": 3,
+    "title": "SMART در راهنمای OSHA",
+    "body": "مشخص، قابل اندازه گیری، دارای مسئول، معقول، به موقع",
+    "color": "mandatory",
+    "dur": 5.0
+   },
+   {
+    "type": "dodont",
+    "dont": "جلسه ایمنی ماهانه برگزار می شود",
+    "do": "هر کارگر ماهی یک بار در جلسه ایمنی شرکت می کند",
+    "dur": 6.0
+   },
+   {
+    "type": "point",
+    "index": 4,
+    "title": "گزارش خطر بی پاسخ ماند؟",
+    "body": "کارگران کم کم گزارش دادن را کنار می گذارند",
+    "color": "prohibition",
+    "dur": 5.2
+   },
+   {
+    "type": "cta",
+    "title": "این ماه یک شاخص پیشرو تعریف کن",
+    "subtitle": "برای مدیر HSE بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.4
+   }
+  ]
+ },
+ "caption": {
+  "hook": "نرخ حادثه پایین فقط گذشته را نشان می دهد؛ شاخص پیشرو آینده را.",
+  "lines": [
+   "ISO 45001 (بند پایش و اندازه گیری): پایش انطباق قانونی، پیشرفت اهداف OH&S و اثربخشی کنترل های عملیاتی الزامی است.",
+   "OSHA 3970 (آمریکا): شاخص پیشرو تغییر می سازد، پسرو اثربخشی را می سنجد. SMART یعنی مشخص، قابل اندازه گیری، دارای مسئول، معقول، به موقع.",
+   "نمونه: درصد خطرهای رفع شده در همان روز یا هفته. بی پاسخی مدیریت، ممکن است گزارش خطر را متوقف کند."
+  ],
+  "cta": "این ماه کنار نرخ حادثه، یک شاخص پیشرو با مسئول و زمان مشخص بگذار."
+ },
+ "sources": [
+  {
+   "t": "OSHA 3970: Using Leading Indicators to Improve Safety and Health Outcomes (June 2019)",
+   "u": "https://www.osha.gov/sites/default/files/OSHA_Leading_Indicators.pdf",
+   "ok": true,
+   "note": "1.1 definitions (leading = proactive, preventive, predictive; lagging = events in the past); 'A good program uses leading indicators to drive change and lagging indicators to measure effectiveness'; workers may discontinue reporting if management not responsive; 1.3 SMART = Specific, Measurable, Accountable, Reasonable, Timely; good/weak example 'Workers will attend a safety meeting every month' vs 'Safety meetings will be held monthly'; 2.3.1 time report->acknowledgement; 2.3.4 % hazards abated same day/week/month; 2.3.5 post- vs pre-training scores"
+  },
+  {
+   "t": "ISO 45001:2018 text, monitoring and measurement clause (copy hosted by IHMM)",
+   "u": "https://ihmm.org/wp-content/uploads/2023/05/ISO-45001-2018-PDF.pdf",
+   "ok": true,
+   "note": "9.1.1 a) 1-4 what to monitor (legal requirements, activities re hazards/risks/opportunities, progress to OH&S objectives, effectiveness of operational and other controls); b) methods; c) criteria; d) when monitor; e) when analysed, evaluated, communicated; retain documented information incl. calibration of measuring equipment"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Both sources opened in this run with WebFetch after WebSearch. OSHA 3970 (US regulator guide, labelled آمریکا): definitions, SMART wording, example indicators, meeting good/weak example and the reporting warning verified verbatim. ISO 45001 clause 9.1.1 list verified on the full-text copy. Not claimed: that ISO 45001 itself uses the term 'leading indicator' (Annex A.9.1 not readable in the fetched copy), so the reel only links leading indicators to 9.1.1 monitoring of control effectiveness. Dropped: operations/systems/behavior-based typology (not in OSHA 3970)."
+ },
+ "tags": [
+  "#شاخص_پیشرو",
+  "#ISO45001",
+  "#مدیریت_ایمنی",
+  "#ارزیابی_عملکرد",
+  "#HSE"
+ ]
+}
