@@ -1,0 +1,43 @@
+{
+ "type": "news",
+ "date": "2026-12-10",
+ "slot": "am",
+ "category": "health",
+ "chip": "درس حادثه · HSE بریتانیا",
+ "title": "سرطان نادر بینی در کارگر ۲۳ ساله؛ جریمهٔ ۲۴۰ هزار پوندی برای مواجهه با گرد چوب سخت",
+ "stat": {
+  "value": "۳ mg/m³",
+  "label": "حد مواجهه گرد چوب سخت، ۸ ساعته (بریتانیا)"
+ },
+ "points": [
+  "کارآموزی که از ۱۶ سالگی آنجا کار می کرد در ۲۳ سالگی به سرطان نادر سینونازال مبتلا شد؛ پس از مورد دوم هم ارزیابی ریسک بازبینی نشد.",
+  "گرد چوب سخت سرطان بینی می دهد. حد HSE: چوب سخت ۳ و چوب نرم ۵ mg/m³؛ در گرد مخلوط، حد ۳ برای کل گرد اعمال می شود.",
+  "LEV را دست کم هر ۱۴ ماه آزمون کنید؛ جاروی خشک و هوای فشرده ممنوع، جاروبرقی کلاس M و پایش سلامت با اسپیرومتری."
+ ],
+ "source_label": "HSE بریتانیا · ۸ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE press release — company fined after young coach builder's cancer diagnosis",
+   "u": "https://press.hse.gov.uk/2026/12/08/my-job-was-my-passion-morgan-motor-company-fined-after-young-coach-builders-cancer-diagnosis/",
+   "date": "2026-12-08",
+   "ok": true,
+   "note": "Published 8 Dec 2026; apprentice from 16, diagnosed at 23 with rare sinonasal cancer; hardwood and plywood dust; no review after a second employee diagnosed; fined £240,000 plus £18,494.96 costs, Birmingham Magistrates' Court 8 Dec 2026; HSWA s.2(1)."
+  },
+  {
+   "t": "HSE — Wood dust: what you need to know",
+   "u": "https://hse.gov.uk/woodworking/wooddust.htm",
+   "ok": true,
+   "note": "WEL hardwood 3 mg/m3, softwood 5 mg/m3 (8-h TWA); mixed dust: 3 mg/m3 applies; hardwood dust causes cancer particularly of the nose; LEV thorough examination at least every 14 months; no sweeping or compressed air; Class M vacuum; health surveillance questionnaire + spirometry."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Both HSE primary pages opened in this run. Age 16/23, second case, £240,000 fine and court date checked on the press release; WEL 3/5 mg/m3, mixed-dust rule, 14-month LEV examination, cleaning and spirometry checked on the HSE wood dust page. Company and worker not named on the card (no blame). Values labelled as UK (HSE). Not used: costs, inspector quote."
+ },
+ "tags": [
+  "#گرد_چوب",
+  "#سرطان_شغلی",
+  "#COSHH",
+  "#HSE_UK"
+ ]
+}
