@@ -1,0 +1,77 @@
+{
+ "sfx": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "نرخ مبادله صدا",
+   "title": "۳ یا ۵ دسی بل؟",
+   "subtitle": "در ۱۰۰ دسی بل، ۸ برابر تفاوت",
+   "icon": "warning",
+   "dur": 5.3
+  },
+  {
+   "type": "point",
+   "index": 1,
+   "title": "هر ۳ دسی بل = دو برابر انرژی صوت",
+   "body": "قاعده انرژی برابر",
+   "color": "warning",
+   "dur": 4.4
+  },
+  {
+   "type": "checklist",
+   "title": "OSHA (آمریکا)، نرخ ۵ دسی بل",
+   "items": [
+    "۸ ساعت در ۹۰",
+    "۴ ساعت در ۹۵",
+    "۲ ساعت در ۱۰۰"
+   ],
+   "color": "mandatory",
+   "dur": 6.4
+  },
+  {
+   "type": "checklist",
+   "title": "NIOSH (آمریکا)، نرخ ۳ دسی بل",
+   "items": [
+    "۸ ساعت در ۸۵",
+    "۴ ساعت در ۸۸",
+    "۱۵ دقیقه در ۱۰۰"
+   ],
+   "color": "mandatory",
+   "dur": 6.4
+  },
+  {
+   "type": "stat",
+   "value": "۸٪ و ۲۵٪",
+   "label": "خطر اضافه افت شنوایی در ۴۰ سال کار، در ۸۵ و ۹۰ دسی بل",
+   "source": "NIOSH 98-126",
+   "color": "prohibition",
+   "dur": 5.8
+  },
+  {
+   "type": "dodont",
+   "dont": "گزارش دوز بدون ذکر نرخ مبادله",
+   "do": "نرخ مبادله و حد معیار را کنار دوز بنویس",
+   "dur": 5.4
+  },
+  {
+   "type": "cta",
+   "title": "تنظیم دوزیمترت را امروز چک کن",
+   "subtitle": "برای همکار بهداشت حرفه ای بفرست",
+   "icon": "mandatory",
+   "color": "mandatory",
+   "dur": 4.6
+  },
+  {
+   "type": "brand",
+   "title": "سؤال ایمنی داری؟",
+   "subtitle": "همین الان از دستیار هوشمند HSE در بله بپرس",
+   "handle": "@HSEAssistantbot",
+   "site": "aiXhse.ir",
+   "dur": 4.6
+  }
+ ],
+ "lang": "fa",
+ "persian_digits": true,
+ "handle": "@HSEAssistantbot",
+ "brand": "aiXhse.ir"
+}

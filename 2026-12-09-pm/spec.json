@@ -1,0 +1,81 @@
+{
+ "sfx": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "ISO 45001 · پایش",
+   "title": "نرخ حادثه پایین؛ یعنی سیستم سالم است؟",
+   "icon": "warning",
+   "dur": 4.4
+  },
+  {
+   "type": "point",
+   "index": 1,
+   "title": "شاخص پسرو فقط گذشته را می شمارد",
+   "body": "شاخص پیشرو: پیشگیرانه و پیش بینی کننده",
+   "color": "warning",
+   "dur": 5.0
+  },
+  {
+   "type": "checklist",
+   "title": "ISO 45001 پایش می خواهد از:",
+   "items": [
+    "انطباق با الزامات قانونی",
+    "پیشرفت اهداف OH&S",
+    "اثربخشی کنترل های عملیاتی"
+   ],
+   "color": "mandatory",
+   "dur": 6.0
+  },
+  {
+   "type": "point",
+   "index": 2,
+   "title": "نمونه شاخص پیشرو",
+   "body": "درصد خطرهای رفع شده در همان روز، هفته یا ماه",
+   "color": "mandatory",
+   "dur": 5.0
+  },
+  {
+   "type": "point",
+   "index": 3,
+   "title": "SMART در راهنمای OSHA",
+   "body": "مشخص، قابل اندازه گیری، دارای مسئول، معقول، به موقع",
+   "color": "mandatory",
+   "dur": 5.0
+  },
+  {
+   "type": "dodont",
+   "dont": "جلسه ایمنی ماهانه برگزار می شود",
+   "do": "هر کارگر ماهی یک بار در جلسه ایمنی شرکت می کند",
+   "dur": 6.0
+  },
+  {
+   "type": "point",
+   "index": 4,
+   "title": "گزارش خطر بی پاسخ ماند؟",
+   "body": "کارگران کم کم گزارش دادن را کنار می گذارند",
+   "color": "prohibition",
+   "dur": 5.2
+  },
+  {
+   "type": "cta",
+   "title": "این ماه یک شاخص پیشرو تعریف کن",
+   "subtitle": "برای مدیر HSE بفرست",
+   "icon": "mandatory",
+   "color": "mandatory",
+   "dur": 4.4
+  },
+  {
+   "type": "brand",
+   "title": "سؤال ایمنی داری؟",
+   "subtitle": "همین الان از دستیار هوشمند HSE در بله بپرس",
+   "handle": "@HSEAssistantbot",
+   "site": "aiXhse.ir",
+   "dur": 4.6
+  }
+ ],
+ "lang": "fa",
+ "persian_digits": true,
+ "handle": "@HSEAssistantbot",
+ "brand": "aiXhse.ir"
+}

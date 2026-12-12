@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "key": "2026-12-09-pm",
+ "date": "2026-12-09",
+ "slot": "pm",
+ "type": "reel",
+ "media": {
+  "kind": "video",
+  "file": "reel.mp4",
+  "cover": "cover.png",
+  "thumb": "thumb.jpg",
+  "duration": 46,
+  "width": 1080,
+  "height": 1920
+ },
+ "caption": "🎬 آموزش تخصصی HSE | چهارشنبه های مدیریت ایمنی\n\nنرخ حادثه پایین فقط گذشته را نشان می دهد؛ شاخص پیشرو آینده را.\n\n✅ ISO 45001 (بند پایش و اندازه گیری): پایش انطباق قانونی، پیشرفت اهداف OH&S و اثربخشی کنترل های عملیاتی الزامی است.\n✅ OSHA 3970 (آمریکا): شاخص پیشرو تغییر می سازد، پسرو اثربخشی را می سنجد. SMART یعنی مشخص، قابل اندازه گیری، دارای مسئول، معقول، به موقع.\n✅ نمونه: درصد خطرهای رفع شده در همان روز یا هفته. بی پاسخی مدیریت، ممکن است گزارش خطر را متوقف کند.\n\nاین ماه کنار نرخ حادثه، یک شاخص پیشرو با مسئول و زمان مشخص بگذار.\n\n📚 منبع: OSHA 3970: Using Leading Indicators to Improve Safety and Health Outcomes (June ۲۰۱۹)؛ ISO 45001:2018 text, monitoring and measurement clause (copy hosted by IHMM)\n━━━━━━━━━━━━\n🤖 دستیار هوشمند HSE در بله: @HSEAssistantbot\n🌐 اخبار، ابزارها و آموزش‌های بیشتر: aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n🔕 توقف ارسال روزانه: /stop_news\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #آموزش_ایمنی #شاخص_پیشرو #ISO45001 #مدیریت_ایمنی",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/HSEAssistantbot?start=reel_20261209pm"
+   }
+  ],
+  [
+   {
+    "text": "🌐 اخبار و ابزارهای بیشتر در aiXhse.ir",
+    "url": "https://aixhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261209_pm&utm_content=reel"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aixhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261209_pm&utm_content=reel",
+  "bot": "https://ble.ir/HSEAssistantbot?start=reel_20261209pm",
+  "start_param": "reel_20261209pm"
+ },
+ "admin_summary": "شاخص های پیشرو در ISO 45001",
+ "sources": [
+  {
+   "t": "OSHA 3970: Using Leading Indicators to Improve Safety and Health Outcomes (June 2019)",
+   "u": "https://www.osha.gov/sites/default/files/OSHA_Leading_Indicators.pdf"
+  },
+  {
+   "t": "ISO 45001:2018 text, monitoring and measurement clause (copy hosted by IHMM)",
+   "u": "https://ihmm.org/wp-content/uploads/2023/05/ISO-45001-2018-PDF.pdf"
+  }
+ ],
+ "generated_at": "2026-12-09T13:21:14+00:00"
+}

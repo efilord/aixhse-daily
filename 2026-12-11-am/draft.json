@@ -1,0 +1,43 @@
+{
+ "type": "news",
+ "date": "2026-12-11",
+ "slot": "am",
+ "category": "enforcement",
+ "chip": "درس حادثه · HSE بریتانیا",
+ "title": "رویه اضطراری که خودش خطر شد؛ مواجهه ۱۵ نفر با گاز کوره بلند و جریمه ۷۵۰ هزار پوندی",
+ "stat": {
+  "value": "۱٬۸۰۰ ppm",
+  "label": "بیشترین مواجهه با CO در این حادثه"
+ },
+ "points": [
+  "پس از ارتقای سیستم کنترل، دمنده ها ناپایدار شدند؛ طبق رویه اضطراری شیر تخلیه باز شد و گاز به محل کار ۱۵ نفر رسید.",
+  "گاز کوره بلند ۲۰ تا ۲۵ درصد CO دارد؛ مواجهه تا ۱۸۰۰ ppm بود، بالاتر از IDLH نیوش (۱۲۰۰ ppm). دو نفر بیمار شدند و بهبود یافتند.",
+  "رویه اضطراری را هم ارزیابی ریسک کنید: مسیر تخلیه گاز را با کارهای هم زمان مثل تعمیر استوها تطبیق دهید و منطقه را خالی کنید."
+ ],
+ "source_label": "HSE بریتانیا · ۸ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE press release — steel company fined £750,000 after workers exposed to toxic blast furnace gas",
+   "u": "https://press.hse.gov.uk/2026/12/08/tata-steel-uk-limited-fined-750000-after-workers-exposed-to-toxic-blast-furnace-gas-at-port-talbot/",
+   "date": "2026-12-08",
+   "ok": true,
+   "note": "Published 8 Dec 2026; incident 14 Feb 2022; blowers unstable after control-system upgrade; snort valve opened under emergency procedure; 15 people exposed while stoves were being re-lined; gas 20-25% CO; highest exposure up to 1,800 ppm, two ill and fully recovered; Swansea Crown Court, fine £750,000 + £120,000 costs; HSWA s.2(1) and 3(1)."
+  },
+  {
+   "t": "NIOSH Pocket Guide — Carbon monoxide",
+   "u": "https://www.cdc.gov/niosh/npg/npgd0105.html",
+   "ok": true,
+   "note": "IDLH 1200 ppm; REL TWA 35 ppm, ceiling 200 ppm; OSHA PEL 50 ppm."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Both primary pages opened in this run. 15 people, 20-25% CO, 1,800 ppm, two ill/recovered, £750,000 fine, emergency-procedure cause checked on the HSE press release (8 Dec 2026); IDLH 1200 ppm checked on NIOSH NPG and labelled as NIOSH (US). Company and inspector not named on the card (no blame). Not used: costs, conviction date, inspector quote. Third point is general practice derived from the release's finding (procedure released gas without assessing risk)."
+ },
+ "tags": [
+  "#مونوکسید_کربن",
+  "#فولاد",
+  "#رویه_اضطراری",
+  "#HSE_UK"
+ ]
+}

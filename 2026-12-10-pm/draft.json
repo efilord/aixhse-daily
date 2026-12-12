@@ -1,0 +1,109 @@
+{
+ "type": "reel",
+ "date": "2026-12-10",
+ "slot": "pm",
+ "topic_id": "o-noise-exchange",
+ "topic": "نرخ مبادله ۳ و ۵ دسی بل؛ چرا مهم است",
+ "series": "پنجشنبه های بهداشت حرفه ای",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "نرخ مبادله صدا",
+    "title": "۳ یا ۵ دسی بل؟",
+    "subtitle": "در ۱۰۰ دسی بل، ۸ برابر تفاوت",
+    "icon": "warning",
+    "dur": 5.3
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "هر ۳ دسی بل = دو برابر انرژی صوت",
+    "body": "قاعده انرژی برابر",
+    "color": "warning",
+    "dur": 4.4
+   },
+   {
+    "type": "checklist",
+    "title": "OSHA (آمریکا)، نرخ ۵ دسی بل",
+    "items": [
+     "۸ ساعت در ۹۰",
+     "۴ ساعت در ۹۵",
+     "۲ ساعت در ۱۰۰"
+    ],
+    "color": "mandatory",
+    "dur": 6.4
+   },
+   {
+    "type": "checklist",
+    "title": "NIOSH (آمریکا)، نرخ ۳ دسی بل",
+    "items": [
+     "۸ ساعت در ۸۵",
+     "۴ ساعت در ۸۸",
+     "۱۵ دقیقه در ۱۰۰"
+    ],
+    "color": "mandatory",
+    "dur": 6.4
+   },
+   {
+    "type": "stat",
+    "value": "۸٪ و ۲۵٪",
+    "label": "خطر اضافه افت شنوایی در ۴۰ سال کار، در ۸۵ و ۹۰ دسی بل",
+    "source": "NIOSH 98-126",
+    "color": "prohibition",
+    "dur": 5.8
+   },
+   {
+    "type": "dodont",
+    "dont": "گزارش دوز بدون ذکر نرخ مبادله",
+    "do": "نرخ مبادله و حد معیار را کنار دوز بنویس",
+    "dur": 5.4
+   },
+   {
+    "type": "cta",
+    "title": "تنظیم دوزیمترت را امروز چک کن",
+    "subtitle": "برای همکار بهداشت حرفه ای بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.6
+   }
+  ]
+ },
+ "caption": {
+  "hook": "در ۱۰۰ دسی بل، یک معیار ۲ ساعت اجازه می دهد و دیگری فقط ۱۵ دقیقه. فرقش در نرخ مبادله است.",
+  "lines": [
+   "OSHA 1910.95 (آمریکا): حد مجاز ۹۰ dBA برای ۸ ساعت با نرخ ۵ دسی بل (۹۵ برای ۴ ساعت، ۱۰۰ برای ۲ ساعت)؛ برنامه حفاظت شنوایی از TWA ۸۵ دسی بل.",
+   "NIOSH 98-126 (آمریکا): حد توصیه ای ۸۵ dBA برای ۸ ساعت با نرخ ۳ دسی بل، چون هر ۳ دسی بل یعنی دو برابر انرژی صوت (۸۸ برای ۴ ساعت، ۱۰۰ برای ۱۵ دقیقه).",
+   "NIOSH قاعده ۵ دسی بل را در بیشتر موارد کم حفاظت می داند؛ خطر اضافه افت شنوایی شغلی در ۴۰ سال کار: ۸٪ در ۸۵ dBA در برابر ۲۵٪ در ۹۰ dBA."
+  ],
+  "cta": "در هر گزارش دوز صدا، نرخ مبادله و حد معیار را صریح بنویس تا نتایج قابل مقایسه باشند."
+ },
+ "sources": [
+  {
+   "t": "OSHA 29 CFR 1910.95 Occupational noise exposure (Table G-16, (c)(1))",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95",
+   "ok": true,
+   "note": "Table G-16: 8h 90, 4h 95, 2h 100 dBA slow; HCP when 8-h TWA >= 85 dB (dose 50%); impulse <= 140 dB peak"
+  },
+  {
+   "t": "NIOSH Criteria for a Recommended Standard: Occupational Noise Exposure, Revised Criteria 1998 (DHHS NIOSH 98-126)",
+   "u": "https://stacks.cdc.gov/view/cdc/6376",
+   "ok": true,
+   "note": "REL 85 dBA 8-hr TWA; 3-dB exchange rate (3 dB = doubling/halving of sound energy); 5-dB rule underprotective in most situations; ceiling 140 dBA; excess risk 8% at 85 dBA REL vs 25% at 90 dBA PEL over 40-yr; Table 1-1: 88 dBA 4 h, 94 dBA 1 h, 100 dBA 15 min. Full text read at https://stacks.cdc.gov:443/view/cdc/6376/cdc_6376_DS1.pdf"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Both primary sources opened in this run (WebSearch then WebFetch). OSHA Table G-16 values and the 85 dB TWA HCP trigger verified on osha.gov; 5-dB rate is implied by the table (stated as OSHA practice, not quoted). NIOSH REL, 3-dB rate rationale, 'underprotective' wording, 8%/25% excess risk and Table 1-1 durations verified in the NIOSH 98-126 PDF. Both labelled آمریکا. Dosimeter advice given as general practice without numbers. Not claimed: any Iranian limit."
+ },
+ "tags": [
+  "#صدا",
+  "#نرخ_مبادله",
+  "#NIOSH",
+  "#OSHA",
+  "#بهداشت_حرفه_ای",
+  "#حفاظت_شنوایی",
+  "#HSE"
+ ]
+}

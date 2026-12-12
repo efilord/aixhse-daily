@@ -1,0 +1,43 @@
+{
+ "type": "news",
+ "date": "2026-12-12",
+ "slot": "am",
+ "category": "construction",
+ "chip": "درس حادثه · HSE بریتانیا",
+ "title": "سقوط نجار از سقف شکنندهٔ یک سوله؛ جریمهٔ ۳۲٬۴۰۰ پوندی برای برنامه‌ریزی نکردن کار در ارتفاع",
+ "stat": {
+  "value": "حدود ۴ متر",
+  "label": "ارتفاع سقوط از سقف شکننده"
+ },
+ "points": [
+  "کارگر ۲۸ ساله هنگام تعویض ورق‌های سقف موج‌دار یک سوله افتاد؛ شکستگی جمجمه و دنده و خونریزی مغزی.",
+  "به گفتهٔ HSE کار برنامه‌ریزی نشده بود و کنترلی برای جلوگیری از سقوط نبود؛ نقض بند ۴(۱) مقررات کار در ارتفاع ۲۰۰۵.",
+  "هر سقف را تا تأیید فرد صلاحیت‌دار شکننده فرض کنید؛ اول کار از پایین با سکوی متحرک، بعد استیجینگ، نرده و تور زیر سقف."
+ ],
+ "source_label": "HSE بریتانیا · ۹ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE press release — Construction company fined after worker falls through fragile roof",
+   "u": "https://press.hse.gov.uk/2026/12/09/construction-company-fined-after-worker-falls-through-fragile-roof-2/",
+   "date": "2026-12-09",
+   "ok": true,
+   "note": "Published 9 Dec 2026; 28-year-old carpenter; 6 Nov 2024; fragile corrugated roof of a work shed, Torrington, Devon; ~4 m fall; fractures to ribs, hand, wrist, skull + bleed on the brain; failed to plan work / control measures; WAHR 2005 reg 4(1); guilty plea; fine £32,400, costs £6,801; Bristol Magistrates' Court 4 Dec 2026."
+  },
+  {
+   "t": "HSE — Fragile surfaces (construction safety topics)",
+   "u": "https://www.hse.gov.uk/Construction/safetytopics/fragile.htm",
+   "ok": true,
+   "note": "Treat a fixed roof as fragile until a competent person confirms otherwise; avoid by working from below (MEWP); otherwise stagings, guard rails, fall restraint/arrest, nets slung beneath and close to the roof."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Both HSE pages opened with WebFetch in this run. All numbers (28, ~4 m, reg 4(1) WAHR 2005, £32,400, 9 Dec 2026) checked against the press release. Third point paraphrases HSE fragile-surfaces guidance. Company, farm and inspector names left off the card (no blame). Not used: costs £6,801, court name."
+ },
+ "tags": [
+  "#کار_در_ارتفاع",
+  "#سقف_شکننده",
+  "#ساختمان",
+  "#HSE_UK"
+ ]
+}

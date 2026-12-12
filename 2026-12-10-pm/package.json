@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "key": "2026-12-10-pm",
+ "date": "2026-12-10",
+ "slot": "pm",
+ "type": "reel",
+ "media": {
+  "kind": "video",
+  "file": "reel.mp4",
+  "cover": "cover.png",
+  "thumb": "thumb.jpg",
+  "duration": 43,
+  "width": 1080,
+  "height": 1920
+ },
+ "caption": "🎬 آموزش تخصصی HSE | پنجشنبه های بهداشت حرفه ای\n\nدر ۱۰۰ دسی بل، یک معیار ۲ ساعت اجازه می دهد و دیگری فقط ۱۵ دقیقه. فرقش در نرخ مبادله است.\n\n✅ OSHA 1910.95 (آمریکا): حد مجاز ۹۰ dBA برای ۸ ساعت با نرخ ۵ دسی بل (۹۵ برای ۴ ساعت، ۱۰۰ برای ۲ ساعت)؛ برنامه حفاظت شنوایی از TWA ۸۵ دسی بل.\n✅ NIOSH 98-126 (آمریکا): حد توصیه ای ۸۵ dBA برای ۸ ساعت با نرخ ۳ دسی بل، چون هر ۳ دسی بل یعنی دو برابر انرژی صوت (۸۸ برای ۴ ساعت، ۱۰۰ برای ۱۵ دقیقه).\n✅ NIOSH قاعده ۵ دسی بل را در بیشتر موارد کم حفاظت می داند؛ خطر اضافه افت شنوایی شغلی در ۴۰ سال کار: ۸٪ در ۸۵ dBA در برابر ۲۵٪ در ۹۰ dBA.\n\nدر هر گزارش دوز صدا، نرخ مبادله و حد معیار را صریح بنویس تا نتایج قابل مقایسه باشند.\n\n━━━━━━━━━━━━\n🤖 دستیار هوشمند HSE در بله: @HSEAssistantbot\n🌐 اخبار، ابزارها و آموزش‌های بیشتر: aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n🔕 توقف ارسال روزانه: /stop_news\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #آموزش_ایمنی #صدا #نرخ_مبادله #NIOSH",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/HSEAssistantbot?start=reel_20261210pm"
+   }
+  ],
+  [
+   {
+    "text": "🌐 اخبار و ابزارهای بیشتر در aiXhse.ir",
+    "url": "https://aixhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261210_pm&utm_content=reel"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aixhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261210_pm&utm_content=reel",
+  "bot": "https://ble.ir/HSEAssistantbot?start=reel_20261210pm",
+  "start_param": "reel_20261210pm"
+ },
+ "admin_summary": "نرخ مبادله ۳ و ۵ دسی بل؛ چرا مهم است",
+ "sources": [
+  {
+   "t": "OSHA 29 CFR 1910.95 Occupational noise exposure (Table G-16, (c)(1))",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95"
+  },
+  {
+   "t": "NIOSH Criteria for a Recommended Standard: Occupational Noise Exposure, Revised Criteria 1998 (DHHS NIOSH 98-126)",
+   "u": "https://stacks.cdc.gov/view/cdc/6376"
+  }
+ ],
+ "generated_at": "2026-12-10T13:21:31+00:00"
+}
