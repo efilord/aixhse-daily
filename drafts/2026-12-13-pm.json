@@ -1,0 +1,120 @@
+{
+ "type": "reel",
+ "date": "2026-12-13",
+ "slot": "pm",
+ "topic_id": "e-livedeadlive",
+ "topic": "آزمون نبود ولتاژ؛ روش زنده، مرده، زنده",
+ "series": "یکشنبه های برق",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "آزمون نبود ولتاژ",
+    "title": "تستر صفر نشان داد؛ مدار واقعا مرده است؟",
+    "icon": "warning",
+    "dur": 4.2
+   },
+   {
+    "type": "stat",
+    "value": "قبل و بعد",
+    "label": "از هر آزمون، تستر روی منبع ولتاژ معلوم چک شود",
+    "source": "NFPA 70E 120.6(7) · آمریکا",
+    "color": "mandatory",
+    "dur": 5.0
+   },
+   {
+    "type": "stat",
+    "value": "۶ آزمون",
+    "label": "سه فاز: هر فاز با فاز دیگر و با زمین",
+    "source": "NFPA 70E 120.6(7) · آمریکا",
+    "color": "mandatory",
+    "dur": 4.8
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "فازمتر القایی کافی نیست",
+    "body": "فقط فاز به زمین را می بیند، نه فاز به فاز",
+    "color": "warning",
+    "dur": 5.4
+   },
+   {
+    "type": "stat",
+    "value": "بالای ۶۰۰ ولت",
+    "label": "OSHA چک قبل و بعد تستر را الزامی می کند",
+    "source": "OSHA 1910.333(b)(2)(iv)(B) · آمریکا",
+    "color": "warning",
+    "dur": 4.8
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "ولتاژ القایی و برگشتی",
+    "body": "آزمون باید این ولتاژها را هم آشکار کند",
+    "color": "warning",
+    "dur": 4.6
+   },
+   {
+    "type": "dodont",
+    "dont": "فقط قبل از آزمون تستر را چک کنی",
+    "do": "بعد از آزمون هم روی منبع معلوم چک کن",
+    "dur": 6.0
+   },
+   {
+    "type": "cta",
+    "title": "پیش از کار: زنده، مرده، زنده",
+    "subtitle": "برای تکنسین برق بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.4
+   }
+  ]
+ },
+ "caption": {
+  "hook": "صفر نشان دادن تستر به تنهایی ثابت نمی کند مدار بی برق است؛ شاید خود تستر از کار افتاده باشد.",
+  "lines": [
+   "NFPA 70E بند 120.6(7) (آمریکا): با تستر دارای رده مناسب، هر هادی فاز را هم فاز به فاز و هم فاز به زمین آزمون کن و تستر را قبل و بعد از هر آزمون روی یک منبع ولتاژ معلوم چک کن (زنده، مرده، زنده).",
+   "OSHA 1910.333 (آمریکا): آزمون باید ولتاژ القایی یا برگشتی را هم آشکار کند؛ در مدار بالای ۶۰۰ ولت، چک تستر بلافاصله قبل و بعد از آزمون الزامی است. NFPA 70E این چک را بدون آستانه ولتاژ می خواهد.",
+   "فازمتر القایی (غیرتماسی) فقط فاز به زمین را می بیند. تستر نصب ثابت (AVT) با فهرست UL 1436 طبق استثنای همین بند به جای تستر دستی پذیرفته است."
+  ],
+  "cta": "در روال قفل و برچسب گذاری، آزمون زنده، مرده، زنده را مرحله ای جدا با امضا ثبت کن."
+ },
+ "sources": [
+  {
+   "t": "NFPA 70E A2026 cycle First Revision statements (120.6 step 7, exceptions)",
+   "u": "https://docinfofiles.nfpa.org/files/AboutTheCodes/70E/70E_A2026_EEW_AAA_FD_FRStatements.pdf",
+   "ok": true,
+   "note": "120.6(7): adequately rated portable test instrument; test each phase conductor or circuit part both phase-to-phase and phase-to-ground; verify tester operating satisfactorily on any known voltage source before and after each test; Exception 1 permanently mounted AVT (UL 1436 informational note)"
+  },
+  {
+   "t": "eCFR/GovInfo 29 CFR 1910.333 (CFR 2022)",
+   "u": "https://govinfo.gov/content/pkg/CFR-2022-title29-vol5/pdf/CFR-2022-title29-vol5-sec1910-333.pdf",
+   "ok": true,
+   "note": "(b)(2)(iv)(B): test shall determine induced voltage or unrelated backfeed; over 600 V nominal test equipment checked immediately before and immediately after"
+  },
+  {
+   "t": "Panduit: NFPA 70E technical committee (120.6(7) Live-Dead-Live, Exception 1 UL 1436)",
+   "u": "https://www.panduit.com/en/about/blog/nfpa-70e-technical-committee.html",
+   "ok": true,
+   "note": "confirms clause number 120.6(7) and AVT exception conditions"
+  },
+  {
+   "t": "Fluke: Preparing for absence of voltage testing",
+   "u": "https://www.fluke.com/en-au/learn/blog/electrical/part-1-electrical-testing-safety-preparing-for-absence-of-voltage-testing",
+   "ok": true,
+   "note": "proximity testers check only phase-to-ground; OSHA LDL above 600 V vs NFPA 70E any voltage; induced/backfeed examples"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All sources opened in this run. Step 7 wording and AVT exception from NFPA committee record (primary, current text); clause number 120.6(7) also confirmed by Panduit. OSHA >600 V before/after check and induced/backfeed requirement verified on GovInfo CFR text (primary). '6 measurements' = 3 phase-to-phase + 3 phase-to-ground for a 3-phase system without neutral (arithmetic from the rule). Proximity tester limitation from Fluke (manufacturer). Dropped: >1000 V noncontact capacitive exception (could not confirm it is in the 2024 edition rather than a 2027 proposal). Jurisdiction labelled US."
+ },
+ "tags": [
+  "#ایمنی_برق",
+  "#NFPA70E",
+  "#قفل_و_برچسب",
+  "#LOTO",
+  "#HSE"
+ ]
+}
