@@ -1,0 +1,43 @@
+{
+ "type": "news",
+ "date": "2026-12-14",
+ "slot": "od",
+ "key": "2026-12-14-r060857",
+ "topic_id": "od-niosh-co-stel",
+ "category": "health",
+ "chip": "مواجهه شغلی · NIOSH آمریکا",
+ "title": "مونوکسید کربن: پیشنهاد NIOSH آمریکا برای تبدیل سقف ۲۰۰ ppm به STEL ده دقیقه ای",
+ "stat": {
+  "value": "۲۰۰ ppm",
+  "label": "STEL پیشنهادی، میانگین ۱۰ دقیقه ای"
+ },
+ "points": [
+  "سقف ۱۹۷۲ (۲۰۰ ppm) در هیچ لحظه نباید رد شود؛ پیشنهاد تازه، میانگین ۱۰ دقیقه ای ۲۰۰ ppm است.",
+  "میانگین می تواند قله کوتاه بالاتر را پنهان کند؛ در پایش، مقدار لحظه ای و STEL را جدا ببینید.",
+  "هنوز نهایی نیست (نظرخواهی تا ۲۲ فوریه ۲۰۲۷). حد تمام شیفت ۳۵ ppm را با این عدد اشتباه نگیرید."
+ ],
+ "source_label": "فدرال رجیستر آمریکا، ۲۳ نوامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "Request for Public Comment on the Proposed STEL for Carbon Monoxide (Federal Register)",
+   "u": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23798.pdf",
+   "date": "2026-11-23",
+   "ok": true
+  },
+  {
+   "t": "NIOSH eNews, December 2026",
+   "u": "https://www.cdc.gov/niosh/enews/enewsv24n8.html",
+   "date": "2026-12-03",
+   "ok": true
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Opened the Federal Register notice PDF and NIOSH eNews in this run: 200 ppm STEL as 10-minute TWA replacing 1972 200 ppm ceiling, comments due 2027-02-22. Current REL values checked in the NIOSH Pocket Guide (TWA 35 ppm, C 200 ppm)."
+ },
+ "tags": [
+  "#مونوکسید_کربن",
+  "#NIOSH",
+  "#بهداشت_حرفه_ای"
+ ]
+}
