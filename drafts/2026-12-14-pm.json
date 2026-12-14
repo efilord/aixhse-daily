@@ -1,0 +1,126 @@
+{
+ "type": "reel",
+ "date": "2026-12-14",
+ "slot": "pm",
+ "topic_id": "f-dust-pentagon",
+ "topic": "پنج ضلعی انفجار گرد و غبار",
+ "series": "دوشنبه های آتش و انفجار",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "انفجار گرد و غبار",
+    "title": "مثلث آتش اینجا کافی نیست",
+    "subtitle": "پنج ضلع لازم است",
+    "icon": "warning",
+    "dur": 4.8
+   },
+   {
+    "type": "checklist",
+    "title": "پنج ضلع انفجار",
+    "items": [
+     "سوخت، اکسیژن، منبع اشتعال",
+     "پراکندگی ابر گرد و غبار",
+     "محصور بودن ابر"
+    ],
+    "color": "warning",
+    "dur": 5.4
+   },
+   {
+    "type": "stat",
+    "value": "۴۲۰ میکرون",
+    "label": "ذرات ریزتر از این، گرد و غبار قابل احتراق",
+    "source": "OSHA 3371 · آمریکا",
+    "color": "warning",
+    "dur": 4.6
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "انفجار ثانویه، قاتل اصلی",
+    "body": "موج اول، گرد و غبار نشسته را بلند می کند",
+    "color": "prohibition",
+    "dur": 5.0
+   },
+   {
+    "type": "stat",
+    "value": "۰٫۸ میلی متر",
+    "label": "لایه ای روی ۵٪ سطح اتاق برای فاجعه کافی است",
+    "source": "CSB به نقل از NFPA · ۱/۳۲ اینچ",
+    "color": "prohibition",
+    "dur": 4.8
+   },
+   {
+    "type": "stat",
+    "value": "۱۴ کشته",
+    "label": "پالایشگاه شکر ۲۰۰۸: انفجار اول در نقاله تازه محصور",
+    "source": "CSB · آمریکا",
+    "color": "prohibition",
+    "dur": 5.0
+   },
+   {
+    "type": "dodont",
+    "dont": "فقط منبع اشتعال را کنترل کنی",
+    "do": "پراکندگی و محصور بودن را هم مدیریت کن",
+    "dur": 5.0
+   },
+   {
+    "type": "cta",
+    "title": "امروز سطوح بالای سالن را بازدید کن",
+    "subtitle": "برای همکار واحد فرایند بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.4
+   }
+  ]
+ },
+ "caption": {
+  "hook": "برای آتش سه ضلع کافی است؛ انفجار گرد و غبار پنج ضلع می خواهد.",
+  "lines": [
+   "OSHA 3371 (آمریکا): سوخت، اشتعال، اکسیژن، پراکندگی و محصور بودن ابر؛ یکی نباشد، انفجار رخ نمی دهد. مرز ذره: ۴۲۰ میکرون.",
+   "CSB (آمریکا): بیشتر مرگ ها از انفجار ثانویه است؛ به نقل از NFPA، لایه ۱/۳۲ اینچ (حدود ۰٫۸ میلی متر) روی ۵٪ سطح اتاق کافی است. پالایشگاه شکر ۲۰۰۸: ۱۴ کشته، ۳۶ مجروح.",
+   "OSHA (۲۰۱۵): معیار ۱/۳۲ اینچ بر فرض چگالی توده ۷۵ lb/ft³ است؛ NFPA 654 برای گرد و غبار سبک تر عمق مجاز را با فرمول می دهد."
+  ],
+  "cta": "تیرها، کانال ها و سقف کاذب را هم بازدید کن."
+ },
+ "sources": [
+  {
+   "t": "OSHA 3371-08 Hazard Communication Guidance for Combustible Dusts",
+   "u": "https://www.osha.gov/sites/default/files/publications/3371combustible-dust.pdf",
+   "ok": true,
+   "note": "p.7 five elements; 'If one of the above five elements is missing, an explosion cannot occur'; <420 microns (U.S. No. 40 sieve); p.9 secondary explosions can be more destructive"
+  },
+  {
+   "t": "CSB Combustible Dust Fact Sheet (2018)",
+   "u": "https://www.csb.gov/assets/1/6/CSB_2018_FactSheet_CombustibleDust_05.pdf",
+   "ok": true,
+   "note": "dust pentagon; most fatalities/severe injuries from secondary explosions; NFPA: 1/32 inch over 5% of room surface"
+  },
+  {
+   "t": "CSB: Final report on Imperial Sugar (2009 press release)",
+   "u": "https://www.csb.gov/final-csb-report-on-imperial-sugar-disaster-concludes-inadequate-equipment-design-maintenance-and-housekeeping-led-to-massive-sugar-dust-explosions/",
+   "ok": true,
+   "note": "Feb 7 2008; 14 killed, 36 injured; primary event likely in conveyor recently enclosed with steel panels; cascade of secondary explosions"
+  },
+  {
+   "t": "OSHA memo 2015-04-21: hazardous combustible dust accumulations",
+   "u": "https://osha.gov/laws-regs/standardinterpretations/2015-04-21",
+   "ok": true,
+   "note": "1/32 inch assumes bulk density 75 lb/ft3; NFPA 654 6.1.3.2 layer depth formula; >5% footprint or single accumulation >1000 ft2"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All four sources opened in this run (WebSearch then WebFetch). 0.8 mm = 1/32 inch converted (0.79 mm). Company name not shown on screen (tone rule). Dropped: NFPA 652 DHA deadline (2020-09-07) and 5-year review, only a trade-press source opened, not two independent ones. Jurisdiction labelled US."
+ },
+ "tags": [
+  "#گرد_و_غبار_قابل_احتراق",
+  "#انفجار",
+  "#ایمنی_فرایند",
+  "#NFPA",
+  "#CSB",
+  "#OSHA",
+  "#HSE"
+ ]
+}
