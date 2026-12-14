@@ -12,3 +12,6 @@ Content factory for the Bale bot @aiXhsebot and the site aiXhse.ir: twice-daily 
   The git proxy refuses tags and branch deletion — do not try them.
 - `tools/render_reel.py` is a fork of the hse-reel-maker renderer (branded footer, `brand` end scene).
 - Fonts: Vazirmatn (SIL OFL 1.1) in `fonts/`.
+- Brand spelling, everywhere in visible text: `aiXhse` (only the X is capital). Write the site as the URL
+  `https://aiXhse.ir`, introduced as «☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟» (texts live in `config/brand.json`).
+  The repo name `aixhse-daily` and skill names are identifiers and stay as they are.

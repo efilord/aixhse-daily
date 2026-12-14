@@ -156,7 +156,11 @@ def scene_layout(sc, ty, lang, digits):
         if sc.get('subtitle'):
             sub = ty.block(fx(sc['subtitle']), 54, True, COLORS['warning'], maxw=SAFE['x1'] - SAFE['x0'] - 120)
             stack += [(lead(sub, sc.get('subtitle_emoji', ''), 64, rtl=bool(ty.kw)), 0.75)]
-        stack += [(pill(ty, sc.get('site', 'aiXhse.ir'), 66, FG, COLORS['safe'], None), 1.05)]
+        if sc.get('site_intro'):
+            si = ty.block(fx(sc['site_intro']), 50, True, FG, maxw=SAFE['x1'] - SAFE['x0'] - 160)
+            se = sc.get('site_intro_emoji') or ['', '']
+            stack += [(ends(si, se[0], se[1], 60, rtl=bool(ty.kw)), 0.95)]
+        stack += [(pill(ty, sc.get('site', 'https://aiXhse.ir'), 62, FG, COLORS['safe'], None), 1.1)]
     elif t == 'cta':
         stack += [(icon(sc.get('icon', 'safe'), 170), 0.0), (ty.block(fx(sc['title']), 92, True, FG), 0.2)]
         if sc.get('subtitle'): stack += [(ty.block(fx(sc['subtitle']), 52, False, MUTED), 0.5)]
@@ -179,9 +183,9 @@ def emoji(ch, size):
     if not ch or not os.path.exists(EMOJI_FONT):
         return None
     try:
-        f = ImageFont.truetype(EMOJI_FONT, 109)
-        im = Image.new('RGBA', (160, 160), (0, 0, 0, 0))
-        ImageDraw.Draw(im).text((80, 80), ch, font=f, embedded_color=True, anchor='mm')
+        f = ImageFont.truetype(EMOJI_FONT, 109, layout_engine=ImageFont.Layout.RAQM if features.check('raqm') else ImageFont.Layout.BASIC)
+        im = Image.new('RGBA', (220, 160), (0, 0, 0, 0))
+        ImageDraw.Draw(im).text((110, 80), ch, font=f, embedded_color=True, anchor='mm')
         bb = im.getbbox()
         if not bb:
             return None
@@ -200,6 +204,17 @@ def flank(im, ch, size, gap=18):
     out.alpha_composite(e, (0, (out.height - e.height) // 2))
     out.alpha_composite(im, (e.width + gap, (out.height - im.height) // 2))
     out.alpha_composite(e, (out.width - e.width, (out.height - e.height) // 2))
+    return out
+
+
+def ends(im, start, end, size, rtl=True, gap=14):
+    """Emoji at the start and the end of a text image (start is on the right for RTL)."""
+    a, z = emoji(start, size), emoji(end, size)
+    parts = [x for x in ((z, im, a) if rtl else (a, im, z)) if x is not None]
+    out = Image.new('RGBA', (sum(x.width for x in parts) + gap * (len(parts) - 1), max(x.height for x in parts)), (0, 0, 0, 0))
+    x = 0
+    for p in parts:
+        out.alpha_composite(p, (x, (out.height - p.height) // 2)); x += p.width + gap
     return out
 
 

@@ -38,20 +38,30 @@ def base(acc):
 
 
 def footer(ty, b):
-    """CTA panel: question line + big bot handle (blue pill) + site (green pill)."""
-    pw, ph = CW, 214
+    """CTA panel, two columns: bot (tagline + 🎖️handle🎖️) on the right, site (intro + URL) on the left."""
+    oi = b['on_image']; pw = CW; pad = 26; colw = (pw - 3 * pad) // 2
+    tag = rr.lead(ty.block(oi['cta_line'], 30, True, COLORS['warning'], maxw=colw - 50), oi.get('tagline_emoji', ''), 38, rtl=True)
+    hp = rr.flank(rr.pill(ty, b['bot_handle'], 44, FG, COLORS['mandatory'], COLORS['warning'], padx=28, pady=10), oi.get('handle_emoji', ''), 50, gap=10)
+    se = oi.get('site_intro_emoji') or ['', '']
+    intro = rr.ends(ty.block(oi.get('site_intro', ''), 30, True, FG, maxw=colw - 90), se[0], se[1], 38, rtl=True)
+    sp = rr.pill(ty, b['site'], 38, FG, COLORS['safe'], None, padx=26, pady=10)
+    cols = []
+    for top, bot in ((tag, hp), (intro, sp)):
+        for im in (top, bot):
+            if im.width > colw:
+                r = colw / im.width; im2 = im.resize((colw, int(im.height * r)), Image.LANCZOS)
+                if im is top: top = im2
+                else: bot = im2
+        cols.append((top, bot))
+    toph = max(c[0].height for c in cols); both = max(c[1].height for c in cols)
+    ph = pad + toph + 18 + both + pad
     p = Image.new('RGBA', (pw, ph), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
     d.rounded_rectangle([0, 0, pw - 1, ph - 1], radius=34, fill=(12, 12, 12, 245), outline=COLORS['warning'], width=5)
-    oi = b['on_image']
-    line = ty.block(oi['cta_line'], 38, True, COLORS['warning'], maxw=pw - 130)
-    line = rr.lead(line, oi.get('tagline_emoji', ''), 46, rtl=True)
-    p.alpha_composite(line, ((pw - line.width) // 2, 20))
-    h = rr.pill(ty, b['bot_handle'], 50, FG, COLORS['mandatory'], COLORS['warning'], padx=34, pady=12)
-    h = rr.flank(h, oi.get('handle_emoji', ''), 62, gap=12)
-    s = rr.pill(ty, b['site'], 46, FG, COLORS['safe'], None, padx=34, pady=12)
-    gap = 26; tw = h.width + gap + s.width; y = ph - h.height - 26
-    x0 = (pw - tw) // 2
-    p.alpha_composite(s, (x0, y + (h.height - s.height) // 2)); p.alpha_composite(h, (x0 + s.width + gap, y))
+    d.line([(pw // 2, pad), (pw // 2, ph - pad)], fill=(60, 60, 60), width=2)
+    for k, (top, bot) in enumerate(cols):
+        x0 = pw - pad - colw if k == 0 else pad
+        p.alpha_composite(top, (x0 + (colw - top.width) // 2, pad + (toph - top.height) // 2))
+        p.alpha_composite(bot, (x0 + (colw - bot.width) // 2, pad + toph + 18 + (both - bot.height) // 2))
     return p
 
 

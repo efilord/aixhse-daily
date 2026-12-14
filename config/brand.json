@@ -2,8 +2,8 @@
   "bot_handle": "@aiXhsebot",
   "bot_username": "aiXhsebot",
   "bot_link": "https://ble.ir/aiXhsebot",
-  "site": "aiXhse.ir",
-  "site_url": "https://aixhse.ir/",
+  "site": "https://aiXhse.ir",
+  "site_url": "https://aiXhse.ir/",
   "utm": "utm_source=bale&utm_medium=bot&utm_campaign=daily_{ymd}_{slot}&utm_content={type}",
   "start_param": "{type}_{ymd}{slot}",
   "colors": {
@@ -27,11 +27,12 @@
   },
   "buttons": {
     "bot": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
-    "site": "🌐 اخبار و ابزارهای بیشتر در aiXhse.ir"
+    "site": "☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟"
   },
   "caption_footer": [
     "━━━━━━━━━━━━",
-    "🌐 اخبار، ابزارها و آموزش‌های بیشتر: aiXhse.ir",
+    "☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟",
+    "https://aiXhse.ir",
     "📤 این پیام را برای همکار ایمنی‌ات بفرست",
     "🔕 توقف ارسال روزانه: /stop_news"
   ],
@@ -40,7 +41,12 @@
     "reel_end_title": "سؤال ایمنی داری؟",
     "reel_end_sub": "اولین و قویترین دستیار هوشمند HSE در کشور",
     "tagline_emoji": "🥇",
-    "handle_emoji": "🎖️"
+    "handle_emoji": "🎖️",
+    "site_intro": "اولین وب هوشمندِ مهندسی HSE در ایران",
+    "site_intro_emoji": [
+      "☝🏾",
+      "🌟"
+    ]
   },
   "hashtags": {
     "base": [
