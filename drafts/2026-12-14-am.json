@@ -1,0 +1,43 @@
+{
+ "type": "news",
+ "date": "2026-12-14",
+ "slot": "am",
+ "category": "enforcement",
+ "chip": "درس حادثه · HSE بریتانیا",
+ "title": "جدا شدن بار ۶۸۰ کیلوگرمی از آهنربای بالابر؛ جریمهٔ ۲۲۰ هزار پوندی برای یک شرکت آهنگری",
+ "stat": {
+  "value": "۶۸۰ در برابر ۵۰۰",
+  "label": "کیلوگرم: وزن بار در برابر حد بار آهنربا"
+ },
+ "points": [
+  "ماندرل فولادی حدود ۶۸۰ کیلوگرمی از آهنربا جدا شد و پای کارگر ۵۰ ساله چند جا شکست؛ حد بار آهنربا ۵۰۰ کیلوگرم بود.",
+  "به گفتهٔ HSE فرد صلاحیت‌دار بالابری را برنامه‌ریزی نکرده بود؛ نقض مقررات ۷ و ۸ از LOLER ۱۹۹۸.",
+  "فاصلهٔ هوایی (رنگ، زنگ، روغن)، سطح ناصاف، دمای بالا و خم شدن بار ظرفیت آهنربا را کم می‌کند؛ جدول ظرفیت و محدودهٔ ممنوعه بگذارید."
+ ],
+ "source_label": "HSE بریتانیا · ۷ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE press release — Six-figure fine for Sheffield metal forging company after worker suffered multiple fractures",
+   "u": "https://press.hse.gov.uk/2026/12/07/six-figure-fine-for-sheffield-metal-forging-company-after-worker-suffered-multiple-fractures/",
+   "date": "2026-12-07",
+   "ok": true,
+   "note": "Published 7 Dec 2026; worker aged 50; 22 Oct 2025; steel mandrel ~680 kg detached from magnet; magnet max 500 kg, not permanently marked for all configurations; lift not planned by competent person; factors reducing magnet capacity ignored; LOLER 1998 reg 8(1) and 7(c); guilty plea; fine £220,000, costs £8,574; Leeds Magistrates 1 Dec 2026."
+  },
+  {
+   "t": "HSE — Magnetic lifting devices",
+   "u": "https://www.hse.gov.uk/work-equipment-machinery/magnetic-lifting-devices.htm",
+   "ok": true,
+   "note": "Capacity falls with air gap (paint, rust, oxide scale, oil, ice), uneven surface contact, porous loads, temperature, droop of flexible loads, tilting; capacity tables displayed; safe operating procedures; exclusion zones."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Both HSE pages opened with WebFetch in this run. 680 kg, 500 kg, age 50, reg 8(1)/7(c) LOLER 1998, £220,000, 7 Dec 2026 checked against the press release; point 3 paraphrases HSE magnetic lifting guidance. Company name, inspector name and costs left off the card (no blame)."
+ },
+ "tags": [
+  "#بالابری",
+  "#LOLER",
+  "#آهنربای_بالابر",
+  "#HSE_UK"
+ ]
+}
