@@ -42,9 +42,12 @@ def footer(ty, b):
     pw, ph = CW, 214
     p = Image.new('RGBA', (pw, ph), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
     d.rounded_rectangle([0, 0, pw - 1, ph - 1], radius=34, fill=(12, 12, 12, 245), outline=COLORS['warning'], width=5)
-    line = ty.block(b['on_image']['cta_line'], 36, True, FG, maxw=pw - 60)
+    oi = b['on_image']
+    line = ty.block(oi['cta_line'], 38, True, COLORS['warning'], maxw=pw - 130)
+    line = rr.lead(line, oi.get('tagline_emoji', ''), 46, rtl=True)
     p.alpha_composite(line, ((pw - line.width) // 2, 20))
     h = rr.pill(ty, b['bot_handle'], 50, FG, COLORS['mandatory'], COLORS['warning'], padx=34, pady=12)
+    h = rr.flank(h, oi.get('handle_emoji', ''), 62, gap=12)
     s = rr.pill(ty, b['site'], 46, FG, COLORS['safe'], None, padx=34, pady=12)
     gap = 26; tw = h.width + gap + s.width; y = ph - h.height - 26
     x0 = (pw - tw) // 2

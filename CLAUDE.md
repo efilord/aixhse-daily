@@ -1,6 +1,6 @@
 # aiXhse-daily
 
-Content factory for the Bale bot @HSEAssistantbot and the site aiXhse.ir: twice-daily verified HSE packages
+Content factory for the Bale bot @aiXhsebot and the site aiXhse.ir: twice-daily verified HSE packages
 (morning news card, evening expert reel, Friday quiz) that an n8n workflow broadcasts to every bot user.
 
 - **Scheduled runs: follow `RUNBOOK.md` exactly.** It holds the fact rules, draft schemas and the publish steps.

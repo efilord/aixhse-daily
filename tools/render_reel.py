@@ -151,8 +151,11 @@ def scene_layout(sc, ty, lang, digits):
         q = icon('badge', 190, COLORS['mandatory']); qd = ImageDraw.Draw(q)
         qd.text((95, 92), '؟' if ty.kw else '?', font=ty.font(130, True), fill=FG, anchor='mm', **ty.kw)
         stack += [(q, 0.0), (ty.block(fx(sc.get('title', 'سؤال ایمنی داری؟')), 96, True, FG), 0.15)]
-        stack += [(pill(ty, sc.get('handle', '@HSEAssistantbot'), 76, FG, COLORS['mandatory'], COLORS['warning']), 0.45)]
-        if sc.get('subtitle'): stack += [(ty.block(fx(sc['subtitle']), 50, False, MUTED), 0.75)]
+        hp = pill(ty, sc.get('handle', '@aiXhsebot'), 76, FG, COLORS['mandatory'], COLORS['warning'])
+        stack += [(flank(hp, sc.get('handle_emoji', ''), 96), 0.45)]
+        if sc.get('subtitle'):
+            sub = ty.block(fx(sc['subtitle']), 54, True, COLORS['warning'], maxw=SAFE['x1'] - SAFE['x0'] - 120)
+            stack += [(lead(sub, sc.get('subtitle_emoji', ''), 64, rtl=bool(ty.kw)), 0.75)]
         stack += [(pill(ty, sc.get('site', 'aiXhse.ir'), 66, FG, COLORS['safe'], None), 1.05)]
     elif t == 'cta':
         stack += [(icon(sc.get('icon', 'safe'), 170), 0.0), (ty.block(fx(sc['title']), 92, True, FG), 0.2)]
@@ -166,6 +169,50 @@ def scene_layout(sc, ty, lang, digits):
     for im, ap in stack:
         L.append([im, cx(im), y, ap]); y += im.height + gap
     return acc, kind, L
+
+
+EMOJI_FONT = '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'
+
+
+def emoji(ch, size):
+    """Colour emoji as an RGBA image (Noto Color Emoji is a 109 px bitmap font, so draw then scale). None if unavailable."""
+    if not ch or not os.path.exists(EMOJI_FONT):
+        return None
+    try:
+        f = ImageFont.truetype(EMOJI_FONT, 109)
+        im = Image.new('RGBA', (160, 160), (0, 0, 0, 0))
+        ImageDraw.Draw(im).text((80, 80), ch, font=f, embedded_color=True, anchor='mm')
+        bb = im.getbbox()
+        if not bb:
+            return None
+        im = im.crop(bb); r = size / max(im.size)
+        return im.resize((max(1, int(im.width * r)), max(1, int(im.height * r))), Image.LANCZOS)
+    except Exception:
+        return None
+
+
+def flank(im, ch, size, gap=18):
+    """Put the same emoji on both sides of an image (e.g. 🎖️ pill 🎖️)."""
+    e = emoji(ch, size)
+    if e is None:
+        return im
+    out = Image.new('RGBA', (im.width + 2 * (e.width + gap), max(im.height, e.height)), (0, 0, 0, 0))
+    out.alpha_composite(e, (0, (out.height - e.height) // 2))
+    out.alpha_composite(im, (e.width + gap, (out.height - im.height) // 2))
+    out.alpha_composite(e, (out.width - e.width, (out.height - e.height) // 2))
+    return out
+
+
+def lead(im, ch, size, rtl=True, gap=16):
+    """Put an emoji before a text image (on the right for RTL)."""
+    e = emoji(ch, size)
+    if e is None:
+        return im
+    out = Image.new('RGBA', (im.width + e.width + gap, max(im.height, e.height)), (0, 0, 0, 0))
+    ex, tx = (out.width - e.width, 0) if rtl else (0, e.width + gap)
+    out.alpha_composite(e, (ex, (out.height - e.height) // 2))
+    out.alpha_composite(im, (tx, (out.height - im.height) // 2))
+    return out
 
 
 def pill(ty, text, size, color, fill, border, padx=56, pady=24):

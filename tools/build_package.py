@@ -97,6 +97,7 @@ def build_reel(dr, d, out):
     for s in stats:
         need(s.get('source'), 'every stat scene needs an on-screen source')
     sc.append({'type': 'brand', 'title': b['on_image']['reel_end_title'], 'subtitle': b['on_image']['reel_end_sub'],
+               'subtitle_emoji': b['on_image'].get('tagline_emoji', ''), 'handle_emoji': b['on_image'].get('handle_emoji', ''),
                'handle': b['bot_handle'], 'site': b['site'], 'dur': 4.6})
     spec['scenes'] = sc
     dur = sum(float(s.get('dur', 4)) for s in sc)

@@ -1,7 +1,7 @@
 {
-  "bot_handle": "@HSEAssistantbot",
-  "bot_username": "HSEAssistantbot",
-  "bot_link": "https://ble.ir/HSEAssistantbot",
+  "bot_handle": "@aiXhsebot",
+  "bot_username": "aiXhsebot",
+  "bot_link": "https://ble.ir/aiXhsebot",
   "site": "aiXhse.ir",
   "site_url": "https://aixhse.ir/",
   "utm": "utm_source=bale&utm_medium=bot&utm_campaign=daily_{ymd}_{slot}&utm_content={type}",
@@ -36,9 +36,11 @@
     "🔕 توقف ارسال روزانه: /stop_news"
   ],
   "on_image": {
-    "cta_line": "سؤال ایمنی داری؟ همین الان از دستیار HSE بپرس",
+    "cta_line": "اولین و قویترین دستیار هوشمند HSE در کشور",
     "reel_end_title": "سؤال ایمنی داری؟",
-    "reel_end_sub": "همین الان از دستیار هوشمند HSE در بله بپرس"
+    "reel_end_sub": "اولین و قویترین دستیار هوشمند HSE در کشور",
+    "tagline_emoji": "🥇",
+    "handle_emoji": "🎖️"
   },
   "hashtags": {
     "base": [
@@ -58,7 +60,7 @@
     ]
   },
   "caption_signature": [
-    "🎖️@HSEAssistantbot🎖️",
+    "🎖️@aiXhsebot🎖️",
     "🥇 *اولین* و *قویترین* دستیار هوشمند HSE در کشور."
   ]
 }

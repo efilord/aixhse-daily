@@ -1,6 +1,6 @@
 # aixhse-daily
 
-Twice-daily verified HSE content for the Bale bot **@HSEAssistantbot** and **aiXhse.ir**.
+Twice-daily verified HSE content for the Bale bot **@aiXhsebot** and **aiXhse.ir**.
 
 | Tehran time | What | Built by |
 |---|---|---|
