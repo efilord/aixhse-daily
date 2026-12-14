@@ -88,7 +88,8 @@ def caption_footer(ptype, extra_tags=()):
         t = t if t.startswith('#') else '#' + t
         if t not in seen:
             seen.add(t); uniq.append(t)
-    return '\n'.join(b['caption_footer']) + '\n' + ' '.join(uniq[:8])
+    sig = '\n'.join(b.get('caption_signature', []))
+    return '\n'.join(b['caption_footer']) + '\n' + ' '.join(uniq[:8]) + ('\n\n' + sig if sig else '')
 
 
 def hexrgb(h):

@@ -61,6 +61,11 @@ def fit_caption(parts, footer):
             if parts[i][1]:
                 parts.pop(i); break
         else:
+            lines = footer.split('\n')
+            ti = next((i for i, l in enumerate(lines) if l.startswith('#')), None)
+            tags = lines[ti].split(' ') if ti is not None else []
+            if len(tags) > 3:  # last resort: drop trailing hashtags, keep the signature
+                lines[ti] = ' '.join(tags[:-1]); footer = '\n'.join(lines); continue
             raise Bad(f'caption is {len(cap)} chars (> {CAPTION_MAX}); shorten the text')
 
 
