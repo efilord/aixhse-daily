@@ -1,0 +1,127 @@
+{
+ "type": "reel",
+ "date": "2026-12-15",
+ "slot": "pm",
+ "topic_id": "c-o2-range",
+ "topic": "محدوده مجاز اکسیژن و معنای کاهش آن",
+ "series": "سه شنبه های فضای بسته",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "فضای بسته",
+    "title": "اکسیژن 20.1٪ یعنی امن؟",
+    "subtitle": "دستگاه آلارم نمی دهد، ولی...",
+    "icon": "warning",
+    "dur": 4.2
+   },
+   {
+    "type": "stat",
+    "value": "19.5 تا 23.5٪",
+    "label": "بیرون از این بازه، اتمسفر خطرناک است",
+    "source": "OSHA 1910.146(b) · آمریکا",
+    "color": "warning",
+    "dur": 4.6
+   },
+   {
+    "type": "stat",
+    "value": "1٪ افت اکسیژن",
+    "label": "یعنی حدود 5٪ گاز دیگر وارد هوا شده",
+    "source": "AIHA Synergist 2016",
+    "color": "prohibition",
+    "dur": 5.0
+   },
+   {
+    "type": "stat",
+    "value": "40,000 ppm",
+    "label": "دی اکسید کربن در حد IDLH، با اکسیژن حدود 20.1٪",
+    "source": "NIOSH · ISHN · آمریکا",
+    "color": "prohibition",
+    "dur": 5.0
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "سؤال درست: چه گازی؟",
+    "body": "جابه جایی با گاز، یا مصرف با زنگ زدگی و باکتری",
+    "color": "warning",
+    "dur": 5.6
+   },
+   {
+    "type": "dodont",
+    "dont": "بالای 19.5٪ است، پس وارد شو",
+    "do": "هر اختلاف با 20.9٪ را پیش از ورود بررسی کن",
+    "dur": 5.6
+   },
+   {
+    "type": "cta",
+    "title": "علت افت را در مجوز ورود بنویس",
+    "subtitle": "برای مسئول گازسنجی بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.4
+   }
+  ]
+ },
+ "caption": {
+  "hook": "اکسیژن 20.1٪ آلارم نمی دهد، ولی می تواند نشانه یک گاز کشنده باشد.",
+  "lines": [
+   "OSHA 1910.146 (آمریکا): زیر 19.5٪ کمبود و بالای 23.5٪ غنی شدگی اکسیژن است. این مرز اتمسفر خطرناک است، نه نشانه هوای پاک.",
+   "AIHA: هر 5٪ گاز رقیق کننده، اکسیژن را حدود 1٪ پایین می آورد. پس 40,000 ppm دی اکسید کربن (IDLH در NIOSH) اکسیژن را فقط به حدود 20.1٪ می رساند.",
+   "سنسور اکسیژن جای سنسور گاز سمی را نمی گیرد: 5,000 ppm سولفید هیدروژن فقط حدود 0.1٪ افت می دهد (AIHA).",
+   "HSE بریتانیا، L101 بند 60: هر اختلاف با مقدار عادی (20.9٪) باید بررسی و ریسک آن ارزیابی شود."
+  ],
+  "cta": "پیش از امضای مجوز ورود بپرس: این افت از کجا آمده؟"
+ },
+ "sources": [
+  {
+   "t": "OSHA 29 CFR 1910.146 Permit-required confined spaces",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146",
+   "ok": true,
+   "note": "(b): hazardous atmosphere O2 below 19.5% or above 23.5%; deficient <19.5%, enriched >23.5%"
+  },
+  {
+   "t": "HSE UK L101 Safe work in confined spaces",
+   "u": "https://books.hse.gov.uk/gempdf/l101.pdf",
+   "ok": true,
+   "note": "para 60: normal 20.9%; any difference in oxygen content from normal should be investigated"
+  },
+  {
+   "t": "AIHA Synergist: The Chemistry of Oxygen Sensors (2016)",
+   "u": "https://synergist.aiha.org/201605-The-Chemistry-of-Oxygen-Sensors",
+   "ok": true,
+   "note": "O2 falls 1% by volume per 5% total dilution; 5,000 ppm H2S lowers O2 only about 0.1%"
+  },
+  {
+   "t": "ISHN: Confined space entry, informed decisions",
+   "u": "https://www.ishn.com/articles/102912-confined-space-entry-informed-decisions",
+   "ok": true,
+   "note": "independent confirmation of 5:1; 40,000 ppm CO2 (IDLH) is roughly 20.1% O2"
+  },
+  {
+   "t": "NIOSH IDLH: Carbon dioxide",
+   "u": "https://www.cdc.gov/niosh/idlh/124389.html",
+   "ok": true,
+   "note": "IDLH 40,000 ppm"
+  },
+  {
+   "t": "OSHA Shipyard eTool: oxygen-deficient or enriched atmospheres",
+   "u": "https://www.osha.gov/etools/shipyard/ship-repair/confined-spaces/oxygen-deficient",
+   "ok": true,
+   "note": "displacement by inerting gases; consumption by rusting metal, bacterial activity"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All six sources opened in this run. 20.9 x (1-0.04) = 20.06, matches ISHN 20.1%. Jurisdictions labelled. Shipyard enrichment limit (22%, 29 CFR 1915) left out of the reel to avoid mixing scopes."
+ },
+ "tags": [
+  "#فضای_بسته",
+  "#گازسنجی",
+  "#اکسیژن",
+  "#مجوز_ورود",
+  "#OSHA",
+  "#HSE"
+ ]
+}
