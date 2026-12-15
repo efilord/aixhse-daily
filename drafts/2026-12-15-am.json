@@ -1,0 +1,21 @@
+{
+ "type": "news",
+ "date": "2026-12-15",
+ "slot": "am",
+ "category": "incident",
+ "chip": "درس حادثه · CSB آمریکا",
+ "title": "گزارش نهایی انفجار غبار چوب با ۳ کشته: دریچهٔ ناکافی و اتاق استراحت چسبیده به تولید",
+ "stat": {"value": "۱۶ در برابر ۴۰", "label": "مترمربع دریچهٔ تخلیهٔ انفجار: موجود در برابر نیازِ بیش از ۴۰"},
+ "points": [
+  "تجهیزات اغلب تا خرابی کار می‌کردند و تحلیل خطر غبار (DHA) هرگز انجام نشده بود.",
+  "نظافت با دمنده و هوای فشرده ابر غبار می‌سازد؛ NFPA عموماً آن را منع و مکش یا شست‌وشو را توصیه می‌کند.",
+  "DHA را انجام دهید، سطح دریچه را با NFPA 68 بازبینی کنید و اتاق استراحت را از واحد فرایندی دور کنید."
+ ],
+ "source_label": "CSB آمریکا · ۹ دسامبر ۲۰۲۶",
+ "sources": [
+  {"t": "CSB news release — final report on fatal 2025 combustible dust explosion, Fremont, Nebraska", "u": "https://www.csb.gov/us-chemical-safety-board-issues-final-report-on-fatal-2025-combustible-dust-explosion-and-fires-at-horizon-biofuels-facility-in-fremont-nebraska/", "date": "2026-12-09", "ok": true, "note": "Released 9 Dec 2026; explosion 29 July 2025; three fatalities; maintenance, dust control, safety management; break room next to production tower."},
+  {"t": "CSB final investigation report (PDF)", "u": "https://www.csb.gov/assets/1/6/Horizon_Biofuels_Investigation_Report_-_ForPublicRelease_(002).pdf", "date": "2026-12-09", "ok": true, "note": "Vent area: more than 40 m2 required (CSB estimate, NFPA 68 methods) vs 16 m2 from original roof panels; equipment run to failure; no DHA at any point in company history; leaf blowers and compressed air used, NFPA generally prohibits them and recommends vacuuming, sweeping, water washdown; break room attached to production area."}
+ ],
+ "verify": {"status": "verified", "notes": "CSB release and report PDF opened with WebFetch in this run; all numbers checked against the report. The origin of the first explosion was not confirmed by CSB, so it is not stated. Company name and victims' details left off the card."},
+ "tags": ["#غبار_قابل_انفجار", "#CSB", "#NFPA660", "#DHA"]
+}
