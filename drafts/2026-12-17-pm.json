@@ -1,0 +1,109 @@
+{
+ "type": "reel",
+ "date": "2026-12-17",
+ "slot": "pm",
+ "topic_id": "o-wbgt",
+ "topic": "WBGT و چرخه کار و استراحت در گرما",
+ "series": "پنجشنبه های بهداشت حرفه ای",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "تنش گرمایی",
+    "title": "WBGT فقط 18، ولی بالاتر از حد؟",
+    "subtitle": "عدد دستگاه کافی نیست",
+    "icon": "warning",
+    "dur": 4.9
+   },
+   {
+    "type": "stat",
+    "value": "11 درجه",
+    "label": "ضریب لباس یکسره بخاربند یک بار مصرف، به علاوه WBGT",
+    "source": "OSHA (آمریکا) · برگرفته از NIOSH 2016",
+    "color": "warning",
+    "dur": 4.9
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "18 به علاوه 11 می شود 29",
+    "body": "حد کار متوسط برای فرد سازگار 28 درجه است",
+    "color": "warning",
+    "dur": 5.6
+   },
+   {
+    "type": "stat",
+    "value": "25 درجه",
+    "label": "حد همان کار متوسط، برای فرد ناسازگار با گرما",
+    "source": "OSHA (آمریکا) · برگرفته از NIOSH 2016",
+    "color": "prohibition",
+    "dur": 4.8
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "استراحت، خود حد را بالا می برد",
+    "body": "کار سنگین پیوسته: 26.6 درجه. نیم ساعت کار، نیم ساعت استراحت: 28.8",
+    "color": "mandatory",
+    "dur": 7.0
+   },
+   {
+    "type": "dodont",
+    "dont": "مقایسه عدد خام دستگاه با یک حد ثابت",
+    "do": "WBGT موثر، کنار بار کار و سازگاری فرد",
+    "dur": 6.0
+   },
+   {
+    "type": "cta",
+    "title": "اول لباس و بار کار، بعد عدد WBGT",
+    "subtitle": "برای همکار بهداشت حرفه ای بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 5.2
+   }
+  ]
+ },
+ "caption": {
+  "hook": "WBGT هجده درجه هم می تواند بالاتر از حد باشد، اگر لباس بخاربند تن کارگر باشد.",
+  "lines": [
+   "WBGT موثر = WBGT اندازه گیری شده + ضریب لباس. ضریب ها در راهنمای OSHA (آمریکا): لباس کار معمولی 0، لباس پارچه ای دولایه 3، یکسره بخاربند یک بار مصرف 11 درجه سلسیوس.",
+   "حد WBGT موثر برای فرد سازگار / ناسازگار: کار سبک 30 / 28، متوسط 28 / 25، سنگین 26 / 23 درجه.",
+   "فرمول NIOSH (آمریکا) برای فرد سازگار: حد = 56.7 منهای 11.5 ضربدر لگاریتم M (وات). محاسبه ما: کار سنگین 415 وات، حد 26.6؛ نیم ساعت کار و نیم ساعت استراحت 115 وات، میانگین 265 وات، حد 28.8 درجه.",
+   "اگر محل استراحت خنک تر باشد، میانگین زمانی WBGT هم پایین می آید. این ها راهنمای آمریکا هستند؛ مبنای قانونی، حدود مجاز ایران است."
+  ],
+  "cta": "پیش از تنظیم برنامه کار بپرس: ضریب لباس و سازگاری فرد در این عدد دیده شده؟"
+ },
+ "sources": [
+  {
+   "t": "OSHA Heat Hazard Recognition (tables adapted from NIOSH 2016)",
+   "u": "https://www.osha.gov/heat-exposure/hazards",
+   "ok": true,
+   "note": "CAF 0/3/11 C; AL/TLV light 28/30, moderate 25/28, heavy 23/26; rest 115 W, heavy 415 W"
+  },
+  {
+   "t": "NIOSH 2016-106 Criteria for Heat and Hot Environments",
+   "u": "https://www.cdc.gov/niosh/docs/2016-106/pdfs/2016-106.pdf",
+   "ok": true,
+   "note": "REL = 56.7 - 11.5 log10 M; RAL = 59.9 - 14.1 log10 M; TWA when work/rest vary; Table 3-2 CAF"
+  },
+  {
+   "t": "OSHA Technical Manual III:4 Heat Stress",
+   "u": "https://www.osha.gov/otm/section-3-health-hazards/chapter-4",
+   "ok": true,
+   "note": "time-weighted WBGT average, 60 min for continuous exposure"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All three opened in this run. REL(415 W)=26.6, REL(265 W)=28.8 recomputed. ACGIH TLV text is copyrighted and was not cited directly; NIOSH Tables 6-2/6-3 left out because they are air-temperature based and the extract was partial."
+ },
+ "tags": [
+  "#بهداشت_حرفه_ای",
+  "#تنش_گرمایی",
+  "#WBGT",
+  "#NIOSH",
+  "#OSHA",
+  "#HSE"
+ ]
+}
