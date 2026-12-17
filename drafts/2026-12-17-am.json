@@ -1,0 +1,23 @@
+{
+ "type": "news",
+ "date": "2026-12-17",
+ "slot": "am",
+ "category": "technology",
+ "chip": "فناوری · NIOSH",
+ "title": "NIOSH خطرهای بالقوهٔ هوش مصنوعی در محیط کار را در ۱۴ دسته مرتب کرد",
+ "stat": {"value": "۱۴ دسته", "label": "خطر بالقوهٔ شغلی: تعاملی، اجتماعی و سایبری"},
+ "points": [
+  "پرتکرارترین‌ها در مقالات: از دست رفتن شغل، استرس و خستگی ناشی از فشردگی کار، و کاهش اختیار کارکنان.",
+  "این رتبه فراوانی در پژوهش‌هاست، نه شدت یا احتمال خطر؛ کمتر از نیمی از مطالعات راه کنترلی داشتند.",
+  "پیش از نصب دوربین یا الگوریتم هوشمند، بار کار، حریم خصوصی و مشارکت کارکنان را ارزیابی کنید."
+ ],
+ "source_label": "بولتن علمی NIOSH · هشتم دسامبر ۲۰۲۶",
+ "sources": [
+  {"t": "NIOSH Science Bulletin — SI Hazards in the Workplace", "u": "https://www.cdc.gov/niosh/bulletin/2026/si-hazards-in-the-workplace.html", "date": "2026-12-08", "ok": true,
+   "note": "14 hazard categories: 6 interactive, 5 societal, 3 cyber; three most-cited groups; results reflect literature focus, not frequency or severity. The bulletin writes SI for technologies the review calls AI."},
+  {"t": "Frontiers in Public Health — Identification and control of potential OSH hazards of artificial intelligence: a scoping review", "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13772886", "date": "2026-11-02", "ok": true,
+   "note": "Underlying review: 216 sources; controls identified in less than half of the reviewed studies; evidence is early-stage."}
+ ],
+ "verify": {"status": "verified", "notes": "Opened the NIOSH bulletin and the underlying peer-reviewed review in this run; category count, grouping, top three and caveats match. Per-category study counts differ between the review's text and table, so they are left out. Point 3 is drawn from the bulletin's listed controls (workload assessment, privacy assessment, worker involvement)."},
+ "tags": ["#هوش_مصنوعی", "#NIOSH", "#ارزیابی_ریسک", "#روانی_اجتماعی"]
+}
