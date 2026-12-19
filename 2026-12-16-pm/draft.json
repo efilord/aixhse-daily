@@ -1,0 +1,121 @@
+{
+ "type": "reel",
+ "date": "2026-12-16",
+ "slot": "pm",
+ "topic_id": "l-sling-angle",
+ "topic": "ضریب زاویه اسلینگ؛ چرا زاویه کم خطرناک است",
+ "series": "چهارشنبه های بالابری",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "زاویه اسلینگ",
+    "title": "دو ساق، ظرفیت یک ساق؟",
+    "subtitle": "بار همان است، زاویه عوض شده",
+    "icon": "warning",
+    "dur": 4.8
+   },
+   {
+    "type": "stat",
+    "value": "2 برابر",
+    "label": "نیروی هر ساق در زاویه 30 درجه از افق، نسبت به ساق عمودی",
+    "source": "Unirope · Mazzella",
+    "color": "prohibition",
+    "dur": 5.4
+   },
+   {
+    "type": "stat",
+    "value": "42٪ افت",
+    "label": "ظرفیت زنجیر دوساق گرید 80، از زاویه 60 به 30 درجه",
+    "source": "OSHA Safe Sling Use, Table 1 · آمریکا",
+    "color": "warning",
+    "dur": 5.2
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "زاویه از افق یا قائم؟",
+    "body": "30 درجه از قائم، یعنی 60 درجه از افق. مبنای جدول را بخوان",
+    "color": "warning",
+    "dur": 6.6
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "ساق چهارم ظرفیت اضافه نیست",
+    "body": "جدول OSHA سه ساق و چهار ساق را یکسان می گیرد",
+    "color": "warning",
+    "dur": 5.6
+   },
+   {
+    "type": "dodont",
+    "dont": "زیر 30 درجه، با تکیه بر تجربه لیفت کن",
+    "do": "اسلینگ بلندتر، اسپریدر بار، یا تایید فرد ذی صلاح",
+    "dur": 6.5
+   },
+   {
+    "type": "cta",
+    "title": "زاویه را پیش از لیفت اندازه بگیر",
+    "subtitle": "برای ریگر و اپراتورت بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.4
+   }
+  ]
+ },
+ "caption": {
+  "hook": "با زاویه 30 درجه از افق، اسلینگ دوساق فقط به اندازه یک ساق عمودی ظرفیت دارد.",
+  "lines": [
+   "ضریب نیروی هر ساق، یک تقسیم بر سینوس زاویه از افق است: 60 درجه 1.155، 45 درجه 1.414، 30 درجه 2.",
+   "جدول 1 راهنمای OSHA (آمریکا)، زنجیر گرید 80 سایز 3/8 اینچ، دوساق: 12,300 پوند در 60 درجه، 10,000 در 45 درجه و 7,100 در 30 درجه. یک ساق عمودی هم همان 7,100 پوند است.",
+   "برای زاویه ای که در جدول نیست، ظرفیت زاویه کمتر بعدی را بگیر یا محاسبه را به فرد ذی صلاح بسپار.",
+   "زیر 30 درجه از افق کار نکن، مگر با توصیه سازنده اسلینگ یا فرد ذی صلاح (راهنمای OSHA)."
+  ],
+  "cta": "پیش از لیفت بپرس: این زاویه از افق اندازه گیری شده یا از قائم؟"
+ },
+ "sources": [
+  {
+   "t": "OSHA Guidance on Safe Sling Use: Tables and Figures",
+   "u": "https://www.osha.gov/safe-sling-use/tables-figures",
+   "ok": true,
+   "note": "Table 1, 3/8 in G80: single 7,100; double 12,300/10,000/7,100; triple and quad share one column"
+  },
+  {
+   "t": "OSHA Guidance on Safe Sling Use: Wire Rope Slings",
+   "u": "https://www.osha.gov/safe-sling-use/wire",
+   "ok": true,
+   "note": "no horizontal angles below 30 deg except per manufacturer/qualified person; next lower angle"
+  },
+  {
+   "t": "OSHA 29 CFR 1910.184 Slings",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.184",
+   "ok": true,
+   "note": "(b) angle of loading measured from horizontal or vertical plane; (c)(4) no loading above rated capacity"
+  },
+  {
+   "t": "Unirope: Sling Angles and Angularity Factors",
+   "u": "https://www.unirope.com/?p=3262",
+   "ok": true,
+   "note": "60: 1.154, 45: 1.414, 30: 2.000; measured from horizontal"
+  },
+  {
+   "t": "Mazzella: sling angles",
+   "u": "https://www.mazzellacompanies.com/?p=21092",
+   "ok": true,
+   "note": "1.155 / 1.414 / 2; spreader bar as alternative"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All five sources opened in this run. 1/sin(angle) recomputed: 1.155, 1.414, 2.000. 1-7100/12300 = 42%. ASME B30.9 text is paywalled, so nothing is attributed to it."
+ },
+ "tags": [
+  "#بالابری",
+  "#اسلینگ",
+  "#ریگینگ",
+  "#جرثقیل",
+  "#OSHA",
+  "#HSE"
+ ]
+}

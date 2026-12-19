@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "key": "2026-12-16-pm",
+ "date": "2026-12-16",
+ "slot": "pm",
+ "type": "reel",
+ "media": {
+  "kind": "video",
+  "file": "reel.mp4",
+  "cover": "cover.png",
+  "thumb": "thumb.jpg",
+  "duration": 43,
+  "width": 1080,
+  "height": 1920
+ },
+ "caption": "🎬 آموزش تخصصی HSE | چهارشنبه های بالابری\n\nبا زاویه ۳۰ درجه از افق، اسلینگ دوساق فقط به اندازه یک ساق عمودی ظرفیت دارد.\n\n✅ ضریب نیروی هر ساق، یک تقسیم بر سینوس زاویه از افق است: ۶۰ درجه ۱٫۱۵۵، ۴۵ درجه ۱٫۴۱۴، ۳۰ درجه ۲.\n✅ جدول ۱ راهنمای OSHA (آمریکا)، زنجیر گرید ۸۰ سایز ۳/۸ اینچ، دوساق: ۱۲٬۳۰۰ پوند در ۶۰ درجه، ۱۰٬۰۰۰ در ۴۵ درجه و ۷٬۱۰۰ در ۳۰ درجه. یک ساق عمودی هم همان ۷٬۱۰۰ پوند است.\n✅ برای زاویه ای که در جدول نیست، ظرفیت زاویه کمتر بعدی را بگیر یا محاسبه را به فرد ذی صلاح بسپار.\n✅ زیر ۳۰ درجه از افق کار نکن، مگر با توصیه سازنده اسلینگ یا فرد ذی صلاح (راهنمای OSHA).\n\nپیش از لیفت بپرس: این زاویه از افق اندازه گیری شده یا از قائم؟\n\n━━━━━━━━━━━━\n☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟\nhttps://aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #آموزش_ایمنی #بالابری #اسلینگ #ریگینگ\n\n🎖️@aiXhsebot🎖️\n🥇 *اولین* و *قویترین* دستیار هوشمند HSE در کشور.",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/aiXhsebot?start=reel_20261216pm"
+   }
+  ],
+  [
+   {
+    "text": "☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟",
+    "url": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261216_pm&utm_content=reel"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261216_pm&utm_content=reel",
+  "bot": "https://ble.ir/aiXhsebot?start=reel_20261216pm",
+  "start_param": "reel_20261216pm"
+ },
+ "admin_summary": "ضریب زاویه اسلینگ؛ چرا زاویه کم خطرناک است",
+ "sources": [
+  {
+   "t": "OSHA Guidance on Safe Sling Use: Tables and Figures",
+   "u": "https://www.osha.gov/safe-sling-use/tables-figures"
+  },
+  {
+   "t": "OSHA Guidance on Safe Sling Use: Wire Rope Slings",
+   "u": "https://www.osha.gov/safe-sling-use/wire"
+  },
+  {
+   "t": "OSHA 29 CFR 1910.184 Slings",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.184"
+  },
+  {
+   "t": "Unirope: Sling Angles and Angularity Factors",
+   "u": "https://www.unirope.com/?p=3262"
+  },
+  {
+   "t": "Mazzella: sling angles",
+   "u": "https://www.mazzellacompanies.com/?p=21092"
+  }
+ ],
+ "generated_at": "2026-12-16T13:19:10+00:00"
+}

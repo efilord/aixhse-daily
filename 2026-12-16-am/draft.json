@@ -1,0 +1,48 @@
+{
+ "type": "news",
+ "date": "2026-12-16",
+ "slot": "am",
+ "category": "regulation",
+ "chip": "مقررات · اتحادیهٔ اروپا",
+ "title": "مقررات تازهٔ اروپا لازم‌الاجرا شد: فیوم جوشکاری در فهرست کارهای سرطان‌زا و حد تازهٔ کبالت",
+ "stat": {
+  "value": "۰٫۰۱ mg/m³",
+  "label": "حد ۸ ساعتهٔ کبالت، بخش قابل استنشاق (اتحادیهٔ اروپا)"
+ },
+ "points": [
+  "کار با فیوم جوشکاریِ دارای مواد ردهٔ 1A/1B (سرطان‌زا، جهش‌زا، سمی برای تولیدمثل) وارد پیوست یک شد.",
+  "حد ۸ ساعته: ۱،۴-دی‌اکسان ۲ ppm و ایزوپرن ۳ ppm. مهلت قانون‌گذاری کشورهای عضو: نوامبر ۲۰۲۸.",
+  "این حدود قانون ایران نیست؛ اما فقط فیوم کل را نسنجید، اجزایی مثل کروم شش‌ظرفیتی را هم پایش کنید."
+ ],
+ "source_label": "Directive (EU) 2026/2450 · لازم‌الاجرا از ۱۹ نوامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "Directive (EU) 2026/2450 — final text signed by Parliament and Council (PE-CONS 54/1/26 REV 1)",
+   "u": "https://data.consilium.europa.eu/doc/document/PE-54-2026-REV-1/en/pdf",
+   "ok": true,
+   "note": "Cobalt 0.01 inhalable / 0.0025 respirable mg/m3, transitional 0.02 / 0.0042 for six years; isoprene 3 ppm; 1,4-dioxane 2 ppm; welding fumes with CMR 1A/1B in Annex I point 9, each substance's Annex III limit applies; transposition two years after entry into force; in force 20th day after OJ publication."
+  },
+  {
+   "t": "Keyter — Directive (EU) 2026/2450: Sixth Revision of the Carcinogens Directive",
+   "u": "https://www.keyter.com/directive-eu-2026-2450-sixth-revision-of-the-carcinogens-directive/",
+   "ok": true,
+   "note": "OJ 30 Oct 2026; in force 19 Nov 2026; transposition 20 Nov 2028; no single limit for total welding fumes."
+  },
+  {
+   "t": "Labcoda — Carcinogens at the workplace: Directive 2026/2450",
+   "u": "https://labcoda.pl/en/aktualnosci/eu-czynniki-rakotworcze-praca-kobalt-0-01-0-0025-mg-m3-wwa-benzo-a-piren-0-00007-mg-m3-izopren-1-4-dioksan-heaa-dym-spawalniczy-2026-2450",
+   "ok": true,
+   "note": "Same dates and limit values, independent of Keyter."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Limit values and welding entry checked in this run against the Council-hosted final legislative text. EUR-Lex page returned empty, so the OJ / in-force / transposition dates rest on two agreeing secondary sources plus the 20-day and two-year rules in the final text. The Cr(VI) monitoring remark is general practice, not a claim from the directive."
+ },
+ "tags": [
+  "#جوشکاری",
+  "#کبالت",
+  "#مواد_سرطان_زا",
+  "#EU"
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "sfx": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "تنش گرمایی",
+   "title": "WBGT فقط 18، ولی بالاتر از حد؟",
+   "subtitle": "عدد دستگاه کافی نیست",
+   "icon": "warning",
+   "dur": 4.9
+  },
+  {
+   "type": "stat",
+   "value": "11 درجه",
+   "label": "ضریب لباس یکسره بخاربند یک بار مصرف، به علاوه WBGT",
+   "source": "OSHA (آمریکا) · برگرفته از NIOSH 2016",
+   "color": "warning",
+   "dur": 4.9
+  },
+  {
+   "type": "point",
+   "index": 1,
+   "title": "18 به علاوه 11 می شود 29",
+   "body": "حد کار متوسط برای فرد سازگار 28 درجه است",
+   "color": "warning",
+   "dur": 5.6
+  },
+  {
+   "type": "stat",
+   "value": "25 درجه",
+   "label": "حد همان کار متوسط، برای فرد ناسازگار با گرما",
+   "source": "OSHA (آمریکا) · برگرفته از NIOSH 2016",
+   "color": "prohibition",
+   "dur": 4.8
+  },
+  {
+   "type": "point",
+   "index": 2,
+   "title": "استراحت، خود حد را بالا می برد",
+   "body": "کار سنگین پیوسته: 26.6 درجه. نیم ساعت کار، نیم ساعت استراحت: 28.8",
+   "color": "mandatory",
+   "dur": 7.0
+  },
+  {
+   "type": "dodont",
+   "dont": "مقایسه عدد خام دستگاه با یک حد ثابت",
+   "do": "WBGT موثر، کنار بار کار و سازگاری فرد",
+   "dur": 6.0
+  },
+  {
+   "type": "cta",
+   "title": "اول لباس و بار کار، بعد عدد WBGT",
+   "subtitle": "برای همکار بهداشت حرفه ای بفرست",
+   "icon": "mandatory",
+   "color": "mandatory",
+   "dur": 5.2
+  },
+  {
+   "type": "brand",
+   "title": "سؤال ایمنی داری؟",
+   "subtitle": "اولین و قویترین دستیار هوشمند HSE در کشور",
+   "subtitle_emoji": "🥇",
+   "handle_emoji": "🎖️",
+   "site_intro": "اولین وب هوشمندِ مهندسی HSE در ایران",
+   "site_intro_emoji": [
+    "☝🏾",
+    "🌟"
+   ],
+   "handle": "@aiXhsebot",
+   "site": "https://aiXhse.ir",
+   "dur": 4.6
+  }
+ ],
+ "lang": "fa",
+ "persian_digits": true,
+ "handle": "@aiXhsebot",
+ "brand": "https://aiXhse.ir"
+}

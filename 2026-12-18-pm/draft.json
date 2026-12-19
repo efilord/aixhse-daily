@@ -1,0 +1,13 @@
+{"type": "quiz", "date": "2026-12-18", "slot": "pm", "qid": "20261218", "topic_id": "quiz-20261218",
+ "question": "باری ۲ تنی با اسلینگ دوشاخهٔ متقارن بلند می‌شود و زاویهٔ هر شاخه با افق ۳۰ درجه است. نیروی کششی هر شاخه تقریباً چقدر است؟",
+ "options": ["۱ تن", "۱٫۱۵ تن", "۱٫۴۱ تن", "۲ تن"],
+ "correct": 3,
+ "explain": "پاسخ: ۲ تن. سهم هر شاخه ۱ تن است و در ضریب زاویه ضرب می‌شود؛ ضریب در ۳۰ درجه از افق ۲ است (۶۰ درجه: ۱٫۱۵۵، ۴۵ درجه: ۱٫۴۱۴). یعنی در ۳۰ درجه هر شاخه به اندازهٔ کل بار کشیده می‌شود؛ جدول ۱ راهنمای OSHA آمریکا هم ظرفیت اسلینگ دوشاخه در ۳۰ درجه را برابر ظرفیت یک شاخهٔ عمودی می‌دهد. «۱ تن» یعنی نادیده‌گرفتن زاویه. «۱٫۱۵ تن» خطای رایج‌تر است: ۳۰ درجه را از خط قائم حساب کرده‌اند، در حالی که این جدول‌ها زاویه را از افق می‌سنجند. OSHA زاویهٔ کمتر از ۳۰ درجه را جز با توصیهٔ سازنده یا فرد صلاحیت‌دار مجاز نمی‌داند.",
+ "source_label": "OSHA Safe Sling Use (آمریکا) · ضرایب زاویهٔ سازندگان",
+ "sources": [
+  {"t": "OSHA Guidance on Safe Sling Use: Tables and Figures", "u": "https://www.osha.gov/safe-sling-use/tables-figures", "ok": true, "note": "Note 1: horizontal angle = angle between inclined leg and horizontal plane; 3/8 in G80: single vertical 7,100 lb = double bridle 30 deg 7,100 lb"},
+  {"t": "OSHA Guidance on Safe Sling Use: Wire Rope Slings", "u": "https://www.osha.gov/safe-sling-use/wire", "ok": true, "note": "Do not use horizontal angles less than 30 degrees except as recommended by the sling manufacturer or a qualified person"},
+  {"t": "Mazzella: sling angles", "u": "https://www.mazzellacompanies.com/?p=21092", "ok": true, "note": "2,000 lb on two legs: 1,000 lb per leg x 2.0 at 30 deg = 2,000 lb per leg; 1.155 / 1.414 / 2.0"},
+  {"t": "Unirope: Sling Angles and Angularity Factors", "u": "https://www.unirope.com/?p=3262", "ok": true, "note": "angles measured from the horizontal; 60: 1.154, 45: 1.414, 30: 2.000"}],
+ "verify": {"status": "verified", "notes": "Built on the 2026-12-16 reel topic (l-sling-angle). All four sources re-opened in this run (WebSearch then WebFetch). Mazzella gives the identical worked example (2,000 lb, 30 deg -> 2,000 lb per leg). 1/sin30 = 2; 1/cos30 = 1.155 explains the vertical-angle mistake. OSHA labelled US."},
+ "tags": ["#آزمونک_جمعه", "#ریگینگ", "#اسلینگ"]}

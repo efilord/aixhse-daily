@@ -1,0 +1,22 @@
+{
+ "type": "news",
+ "date": "2026-12-18",
+ "slot": "am",
+ "category": "health",
+ "chip": "راهنما · EU-OSHA",
+ "title": "EU-OSHA راهنمای شش‌گامی پیشگیری از خشونت و آزار در کار را برای کسب‌وکارهای کوچک منتشر کرد",
+ "points": [
+  "خشونت و آزار ریسک شغلی است: گام ۱ شناسایی خطر و ارزیابی ریسک با مشارکت کارکنان، گام ۲ اجرای سلسله‌مراتب کنترل.",
+  "آموزش به‌تنهایی کافی نیست: راهنما حذف ریسک از منبع را مقدم می‌داند و آموزش را پایین‌ترین سطح کنترل.",
+  "سیاست ساده و گزارش‌دهی محرمانه بسازید و پس از هر رخداد، ارزیابی ریسک را بازنگری کنید (چرخهٔ گام ۶ به گام ۱)."
+ ],
+ "source_label": "EU-OSHA · ۲۵ نوامبر ۲۰۲۶",
+ "sources": [
+  {"t": "EU-OSHA — Let's put an end to violence and harassment at work: new guide for companies released", "u": "https://osha.europa.eu/en/highlights/lets-put-end-violence-and-harassment-work-new-guide-companies-released", "date": "2026-11-25", "ok": true,
+   "note": "Release date 25/11/2026; guide 'Six steps to prevent and address violence and harassment at work in small businesses' plus a policy brief; violence and harassment framed as occupational risks, employers responsible."},
+  {"t": "EU-OSHA — Six steps to prevent and address violence and harassment at work in small businesses (PDF)", "u": "https://osha.europa.eu/sites/default/files/documents/violence-MSEs-practical-guide_953_EN.pdf", "date": "2026-11-25", "ok": true,
+   "note": "Six step titles read in full: 1 identify hazards/assess risk with worker input; 2 preventive and control measures via hierarchy of controls (training as individual measure); 3 policy and confidential reporting (cites ILO C190); 4 awareness/training; 5 respond to incidents; 6 monitor, review, learn and improve, feeding back into step 1."}
+ ],
+ "verify": {"status": "verified", "notes": "Opened the EU-OSHA release and the guide PDF (both parts) in this run. Step titles and the hierarchy-of-controls ordering match. The release's '1 in 3 women' figure has no named survey on the page, so it is left out and no stat is shown."},
+ "tags": ["#EU_OSHA", "#ریسک_روانی_اجتماعی", "#خشونت_در_کار", "#ارزیابی_ریسک"]
+}

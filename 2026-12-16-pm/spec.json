@@ -1,0 +1,78 @@
+{
+ "sfx": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "زاویه اسلینگ",
+   "title": "دو ساق، ظرفیت یک ساق؟",
+   "subtitle": "بار همان است، زاویه عوض شده",
+   "icon": "warning",
+   "dur": 4.8
+  },
+  {
+   "type": "stat",
+   "value": "2 برابر",
+   "label": "نیروی هر ساق در زاویه 30 درجه از افق، نسبت به ساق عمودی",
+   "source": "Unirope · Mazzella",
+   "color": "prohibition",
+   "dur": 5.4
+  },
+  {
+   "type": "stat",
+   "value": "42٪ افت",
+   "label": "ظرفیت زنجیر دوساق گرید 80، از زاویه 60 به 30 درجه",
+   "source": "OSHA Safe Sling Use, Table 1 · آمریکا",
+   "color": "warning",
+   "dur": 5.2
+  },
+  {
+   "type": "point",
+   "index": 1,
+   "title": "زاویه از افق یا قائم؟",
+   "body": "30 درجه از قائم، یعنی 60 درجه از افق. مبنای جدول را بخوان",
+   "color": "warning",
+   "dur": 6.6
+  },
+  {
+   "type": "point",
+   "index": 2,
+   "title": "ساق چهارم ظرفیت اضافه نیست",
+   "body": "جدول OSHA سه ساق و چهار ساق را یکسان می گیرد",
+   "color": "warning",
+   "dur": 5.6
+  },
+  {
+   "type": "dodont",
+   "dont": "زیر 30 درجه، با تکیه بر تجربه لیفت کن",
+   "do": "اسلینگ بلندتر، اسپریدر بار، یا تایید فرد ذی صلاح",
+   "dur": 6.5
+  },
+  {
+   "type": "cta",
+   "title": "زاویه را پیش از لیفت اندازه بگیر",
+   "subtitle": "برای ریگر و اپراتورت بفرست",
+   "icon": "mandatory",
+   "color": "mandatory",
+   "dur": 4.4
+  },
+  {
+   "type": "brand",
+   "title": "سؤال ایمنی داری؟",
+   "subtitle": "اولین و قویترین دستیار هوشمند HSE در کشور",
+   "subtitle_emoji": "🥇",
+   "handle_emoji": "🎖️",
+   "site_intro": "اولین وب هوشمندِ مهندسی HSE در ایران",
+   "site_intro_emoji": [
+    "☝🏾",
+    "🌟"
+   ],
+   "handle": "@aiXhsebot",
+   "site": "https://aiXhse.ir",
+   "dur": 4.6
+  }
+ ],
+ "lang": "fa",
+ "persian_digits": true,
+ "handle": "@aiXhsebot",
+ "brand": "https://aiXhse.ir"
+}

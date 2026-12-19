@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "key": "2026-12-17-pm",
+ "date": "2026-12-17",
+ "slot": "pm",
+ "type": "reel",
+ "media": {
+  "kind": "video",
+  "file": "reel.mp4",
+  "cover": "cover.png",
+  "thumb": "thumb.jpg",
+  "duration": 43,
+  "width": 1080,
+  "height": 1920
+ },
+ "caption": "🎬 آموزش تخصصی HSE | پنجشنبه های بهداشت حرفه ای\n\nWBGT هجده درجه هم می تواند بالاتر از حد باشد، اگر لباس بخاربند تن کارگر باشد.\n\n✅ WBGT موثر = WBGT اندازه گیری شده + ضریب لباس. ضریب ها در راهنمای OSHA (آمریکا): لباس کار معمولی ۰، لباس پارچه ای دولایه ۳، یکسره بخاربند یک بار مصرف ۱۱ درجه سلسیوس.\n✅ حد WBGT موثر برای فرد سازگار / ناسازگار: کار سبک ۳۰ / ۲۸، متوسط ۲۸ / ۲۵، سنگین ۲۶ / ۲۳ درجه.\n✅ فرمول NIOSH (آمریکا) برای فرد سازگار: حد = ۵۶٫۷ منهای ۱۱٫۵ ضربدر لگاریتم M (وات). محاسبه ما: کار سنگین ۴۱۵ وات، حد ۲۶٫۶؛ نیم ساعت کار و نیم ساعت استراحت ۱۱۵ وات، میانگین ۲۶۵ وات، حد ۲۸٫۸ درجه.\n✅ اگر محل استراحت خنک تر باشد، میانگین زمانی WBGT هم پایین می آید. این ها راهنمای آمریکا هستند؛ مبنای قانونی، حدود مجاز ایران است.\n\nپیش از تنظیم برنامه کار بپرس: ضریب لباس و سازگاری فرد در این عدد دیده شده؟\n\n━━━━━━━━━━━━\n☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟\nhttps://aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #آموزش_ایمنی\n\n🎖️@aiXhsebot🎖️\n🥇 *اولین* و *قویترین* دستیار هوشمند HSE در کشور.",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/aiXhsebot?start=reel_20261217pm"
+   }
+  ],
+  [
+   {
+    "text": "☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟",
+    "url": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261217_pm&utm_content=reel"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261217_pm&utm_content=reel",
+  "bot": "https://ble.ir/aiXhsebot?start=reel_20261217pm",
+  "start_param": "reel_20261217pm"
+ },
+ "admin_summary": "WBGT و چرخه کار و استراحت در گرما",
+ "sources": [
+  {
+   "t": "OSHA Heat Hazard Recognition (tables adapted from NIOSH 2016)",
+   "u": "https://www.osha.gov/heat-exposure/hazards"
+  },
+  {
+   "t": "NIOSH 2016-106 Criteria for Heat and Hot Environments",
+   "u": "https://www.cdc.gov/niosh/docs/2016-106/pdfs/2016-106.pdf"
+  },
+  {
+   "t": "OSHA Technical Manual III:4 Heat Stress",
+   "u": "https://www.osha.gov/otm/section-3-health-hazards/chapter-4"
+  }
+ ],
+ "generated_at": "2026-12-17T13:22:58+00:00"
+}
