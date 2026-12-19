@@ -1,0 +1,49 @@
+{
+ "type": "news",
+ "date": "2026-12-19",
+ "slot": "am",
+ "category": "enforcement",
+ "chip": "پیگرد · HSE بریتانیا",
+ "title": "فروریختن دیوار کارگاه تخریب روی عابر؛ سه شرکت در بریتانیا ۱۷۸ هزار پوند جریمه شدند",
+ "stat": {
+  "value": "۱۷۸٬۱۸۰ پوند",
+  "label": "مجموع جریمهٔ سه شرکت (بدون هزینهٔ دادرسی)"
+ },
+ "points": [
+  "۱۲ ژوئن ۲۰۲۴، لندن: دیوار نیمه‌تخریب کنار بیل مکانیکی فروریخت و دیوار مجاور و حصار را روی پیاده‌رو انداخت.",
+  "هر سه حلقه محکوم شدند: CDM 2015 بند 4(1) وظیفهٔ کارفرما، 13(1) پیمانکار اصلی و 20(1) برنامه‌ریزی تخریب.",
+  "پیش از تخریب: ارزیابی سازه توسط فرد صلاحیت‌دار، روش اجرایی مکتوب و حریم ایمن با حصار."
+ ],
+ "source_label": "HSE بریتانیا · ۱۶ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE — Three companies fined after member of public injured by collapsing demolition site hoarding",
+   "u": "https://press.hse.gov.uk/2026/12/16/three-companies-fined-after-member-of-public-injured-by-collapsing-demolition-site-hoarding/",
+   "date": "2026-12-16",
+   "ok": true,
+   "note": "Incident 12 June 2024, London Road, Isleworth; wall collapsed while excavator operating; passer-by knocked unconscious. Westminster Magistrates' Court 15 Dec 2026: Isleworth TW7 Ltd reg 4(1) £36,180; Hollyhill Solutions Ltd reg 13(1) £67,000; NTK Formwork Ltd reg 16(2) by virtue of 20(1) £75,000. Total fines £178,180."
+  },
+  {
+   "t": "legislation.gov.uk — CDM Regulations 2015, regulation 20",
+   "u": "https://www.legislation.gov.uk/uksi/2015/51/regulation/20/made?view=plain",
+   "ok": true,
+   "note": "20(1) demolition must be planned and carried out so as to prevent danger or reduce it ALARP; 20(2) arrangements recorded in writing before work begins."
+  },
+  {
+   "t": "HSE — Structural stability during alteration, demolition and dismantling",
+   "u": "https://www.hse.gov.uk/Construction/safetytopics/buildings.htm",
+   "ok": true,
+   "note": "Competent person survey; written arrangements; exclusion zones with barriers/hoardings; 'A scaffold will not allow a reduction in the size of an exclusion zone'."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Opened the HSE press release (16 Dec 2026), CDM 2015 reg 20 on legislation.gov.uk and the HSE structural-stability page in this run. Fines summed: 36,180+67,000+75,000=178,180. Construction Enquirer (16 Dec 2026) agrees on all figures. Company names and the victim are left out of the card by tone rule; reg 4 = client duties and reg 13 = principal contractor duties per CDM 2015 headings."
+ },
+ "tags": [
+  "#CDM2015",
+  "#تخریب",
+  "#ایمنی_ساخت_وساز",
+  "#HSE_UK"
+ ]
+}
