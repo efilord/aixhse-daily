@@ -1,0 +1,122 @@
+{
+ "type": "reel",
+ "date": "2026-12-20",
+ "slot": "pm",
+ "topic_id": "e-loto-verify",
+ "topic": "LOTO: مرحله تأیید جداسازی پیش از کار",
+ "series": "یکشنبه های برق",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "LOTO",
+    "title": "قفل زدی؛ از کجا می دانی برق رفته؟",
+    "subtitle": "قفل، تأیید نیست",
+    "icon": "warning",
+    "dur": 4.4
+   },
+   {
+    "type": "stat",
+    "value": "الزامی",
+    "label": "پیش از شروع کار، فرد مجاز جداسازی را تأیید کند",
+    "source": "OSHA 1910.147(d)(6) (آمریکا)",
+    "color": "mandatory",
+    "dur": 4.8
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "شستی و سلکتور جداکننده نیستند",
+    "body": "منبع انرژی را قطع کن",
+    "color": "prohibition",
+    "dur": 4.4
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "تلاش برای راه اندازی",
+    "body": "استارت بزن؛ نباید روشن شود",
+    "color": "mandatory",
+    "dur": 4.2
+   },
+   {
+    "type": "point",
+    "index": 3,
+    "title": "تستر برای کار برقی",
+    "body": "قطعات در معرض تماس را تست کن",
+    "color": "mandatory",
+    "dur": 4.4
+   },
+   {
+    "type": "dodont",
+    "dont": "اعتماد به چراغ LED نشانگر ولتاژ",
+    "do": "تست با تستر، حتی ولتاژ القایی",
+    "dur": 5.0
+   },
+   {
+    "type": "point",
+    "index": 4,
+    "title": "انرژی ذخیره برمی گردد؟",
+    "body": "تأیید را تا پایان کار ادامه بده",
+    "color": "warning",
+    "dur": 4.6
+   },
+   {
+    "type": "cta",
+    "title": "قفل، برچسب، تست؛ بعد دست بزن",
+    "subtitle": "برای تکنسین برق واحدت بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.4
+   }
+  ]
+ },
+ "caption": {
+  "hook": "قفل و برچسب زدید؛ ولی تا جداسازی را تأیید نکرده اید، کار LOTO تمام نشده است.",
+  "lines": [
+   "OSHA (آمریکا، 1910.147(d)(6)): پیش از شروع کار روی تجهیز قفل شده، فرد مجاز باید جداسازی و بی برق بودن را تأیید کند. شستی، سلکتور و دیگر وسایل مدار فرمان «وسیله جداکننده انرژی» نیستند.",
+   "در کار برقی (OSHA 1910.333(b)(2)(iv)): فرد ذی صلاح کنترل ها را امتحان می کند و با تجهیزات تست، قطعات در معرض تماس را می سنجد؛ ولتاژ القایی هم باید بررسی شود. طبق تفسیر رسمی OSHA (۲۰۱۲)، نشانگر LED به تنهایی کافی نیست و تجهیزات تست به حساب نمی آید.",
+   "اگر انرژی ذخیره شده ممکن است دوباره جمع شود، تأیید جداسازی تا پایان کار ادامه دارد (1910.147(d)(5)(ii)). بعد از تلاش برای راه اندازی، کنترل ها را به حالت خاموش برگردانید."
+  ],
+  "cta": "پیش از دست زدن: قفل، برچسب، تلاش برای راه اندازی، تست با تستر."
+ },
+ "sources": [
+  {
+   "t": "OSHA 29 CFR 1910.147 - The control of hazardous energy (lockout/tagout)",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+   "ok": true,
+   "note": "(d)(6) verification of isolation prior to starting work by authorized employee; (d)(5)(ii) continue verification if stored energy can reaccumulate; definition: push buttons, selector switches and other control circuit type devices are not energy isolating devices"
+  },
+  {
+   "t": "OSHA 29 CFR 1910.333 - Selection and use of work practices",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333",
+   "ok": true,
+   "note": "(b)(2)(iv)(A) qualified person operates controls or otherwise verifies equipment cannot be restarted; (B) qualified person uses test equipment on circuit elements/parts to which employees will be exposed, incl. inadvertently induced voltage"
+  },
+  {
+   "t": "OSHA Standard Interpretation 2012-12-12 - LED-type device for verification of deenergization",
+   "u": "https://www.osha.gov/laws-regs/standardinterpretations/2012-12-12",
+   "ok": true,
+   "note": "relying solely on LED device does not satisfy 1910.147(d)(6); LED alerting devices are not test equipment for 1910.333(b)(2)(iv)(B); deliberate attempt to start is one effective verification method"
+  },
+  {
+   "t": "29 CFR 1910.333 (Cornell LII mirror)",
+   "u": "https://www.law.cornell.edu/cfr/text/29/1910.333",
+   "ok": true,
+   "note": "cross-check of (b)(2)(iv)(A)/(B) wording"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All sources opened in this run. 'Return controls to off after the try' is stated as general practice (OSHA Appendix A text was not available on the fetched page, so it is not cited). Dropped: the >600 V test-instrument check timing (before/after) because the fetched readings disagreed."
+ },
+ "tags": [
+  "#LOTO",
+  "#قفل_و_برچسب",
+  "#ایمنی_برق",
+  "#جداسازی_انرژی",
+  "#OSHA",
+  "#HSE"
+ ]
+}
