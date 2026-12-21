@@ -1,0 +1,126 @@
+{
+ "type": "reel",
+ "date": "2026-12-21",
+ "slot": "pm",
+ "topic_id": "f-bleve",
+ "topic": "BLEVE: چرا مخزن تحت فشار در آتش منفجر می شود",
+ "series": "دوشنبه های آتش و انفجار",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "BLEVE",
+    "title": "شیر اطمینان باز بود، مخزن باز هم ترکید",
+    "subtitle": "چرا؟",
+    "icon": "warning",
+    "dur": 4.0
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "مایع خنک می کند",
+    "body": "بخار نه؛ دیواره بالای مایع داغ و سست می شود",
+    "color": "warning",
+    "dur": 5.4
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "شکست زیر فشار طراحی",
+    "body": "شعله روی فضای بخار، فلز را ضعیف می کند",
+    "color": "warning",
+    "dur": 4.8
+   },
+   {
+    "type": "stat",
+    "value": "۱۰ تا ۳۰ دقیقه",
+    "label": "زمان معمول ترکیدن مخزن در آتش بدون خنک کاری",
+    "source": "API 2510A به نقل از CSB · آمریکا",
+    "color": "warning",
+    "dur": 4.8
+   },
+   {
+    "type": "stat",
+    "value": "۳۶ تکه",
+    "label": "مخزن پروپان در آتش؛ ترکش ها تا ۳۰ متر و بیشتر",
+    "source": "CSB · آمریکا ۱۹۹۸",
+    "color": "prohibition",
+    "dur": 4.6
+   },
+   {
+    "type": "dodont",
+    "dont": "به شیر اطمینان دل ببندی",
+    "do": "آب فراوان روی فضای بخار، یا عقب نشینی",
+    "dur": 5.4
+   },
+   {
+    "type": "checklist",
+    "title": "مخزن در آتش؟",
+    "items": [
+     "آب پیوسته نیست؟ عقب بکش",
+     "مانیتور بدون سرنشین",
+     "کنار بدنه هم امن نیست"
+    ],
+    "color": "mandatory",
+    "dur": 5.6
+   },
+   {
+    "type": "cta",
+    "title": "آبپاش ثابت مخازن LPG را امروز تست کن",
+    "subtitle": "برای همکار آتش نشان بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 4.8
+   }
+  ]
+ },
+ "caption": {
+  "hook": "شیر اطمینان باز بود؛ مخزن باز هم ترکید. این یعنی BLEVE.",
+  "lines": [
+   "CSB به نقل از Lees: مایع دیواره در تماس با خود را خنک می کند، بخار نه؛ دیواره بالای مایع داغ و ضعیف می شود. CCPS: با شعله روی فضای بخار، مخزن می تواند زیر فشار طراحی بشکند.",
+   "CSB (آمریکا، ۱۹۹۸): مخزن ۱۸ هزار گالنی پروپان در آتش دست کم ۳۶ تکه شد و تکه هایی ۱۰۰ فوت (حدود ۳۰ متر) یا بیشتر پرتاب شدند؛ دو آتش نشان داوطلب جان باختند.",
+   "API 2510A به نقل از CSB: بدون خنک کاری، معمولا ۱۰ تا ۳۰ دقیقه. IFSTA در همان گزارش: مخزن بزرگ دست کم ۵۰۰ گالن در دقیقه آب؛ آب پیوسته نیست؟ عقب نشینی تا نیم مایل."
+  ],
+  "cta": "آبپاش ثابت مخازن LPG را تست کن."
+ },
+ "sources": [
+  {
+   "t": "CCPS Process Safety Beacon, November 2009: BLEVE",
+   "u": "https://www.aiche.org/sites/default/files/2009-11-Beacon-English.pdf",
+   "ok": true,
+   "note": "BLEVE definition; vessel may fail below design pressure if vapor space exposed to flames; fixed water spray systems protect against BLEVE"
+  },
+  {
+   "t": "CSB: Herrig Brothers Farm Propane Tank Explosion (Albert City, Iowa, 1998)",
+   "u": "https://www.csb.gov/herrig-brothers-farm-propane-tank-explosion/",
+   "ok": true,
+   "note": "April 9 1998; 18,000-gallon propane tank; 2 volunteer firefighters killed, 7 responders injured; recommendations incl. NFPA 58 compliance and BLEVE training"
+  },
+  {
+   "t": "CSB Investigation Digest: Herrig Brothers propane tank explosion",
+   "u": "https://www.csb.gov/assets/1/20/csb_herrigfinaldigest.pdf",
+   "ok": true,
+   "note": "BLEVE: fire heats and weakens walls above stored liquid; relief valves venting 'like a jet'; at least 36 pieces, some flew 100 feet or more; firefighters too close to the sides; rely on unmanned equipment / retreat"
+  },
+  {
+   "t": "CSB Final Investigation Report: Herrig Brothers Farm",
+   "u": "https://www.csb.gov/assets/1/20/Final_Herrig.pdf",
+   "ok": true,
+   "note": "3.3.1 Lees: liquid cools wetted wall, vapour does not; 4.5.1 API 2510A: usually ruptures after 10-30 min of direct flame exposure without water; 4.5 IFSTA: relief venting does not prevent rupture, >=500 gpm for large tanks, withdraw 1/2 mile without continuous water"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All sources opened in this run (WebSearch then WebFetch). 100 ft converted to ~30 m. Dropped: ignition-to-rupture minutes for this incident (digest ~22 min vs report ~18 min disagree); NFPA 58 clause text not opened (no primary text reachable), so no NFPA 58 number used; Mexico City 1984 toll not used. Facility and victims not named on screen. Jurisdiction labelled US."
+ },
+ "tags": [
+  "#BLEVE",
+  "#ایمنی_فرایند",
+  "#LPG",
+  "#آتش_نشانی",
+  "#CSB",
+  "#CCPS",
+  "#HSE"
+ ]
+}
