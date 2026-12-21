@@ -44,6 +44,15 @@ next unused expert topic with the sources to check. Follow it. Use the Tehran da
 1. Search the aixhse-news-live-kit domains (load that skill for the domain list and the verify rules):
    HSE statistics & reports, standards & regulations, AI/tech in HSE, construction safety & incident lessons,
    training & certification. Window: last 30 days. Use `WebSearch` (standard first, extended when thin).
+   **Iran (owner's standing request, 2026-12-21):** always also search Iranian HSE news in the same window —
+   in Persian and English (e.g. «ایمنی کار»، «حوادث ناشی از کار»، «مبحث ۱۲ مقررات ملی ساختمان»،
+   «بهداشت حرفه‌ای»، «آتش‌نشانی»). Primary sources first: official sites of the Ministry of Cooperatives,
+   Labour and Social Welfare (mcls.gov.ir), Legal Medicine Organization (lmo.ir — work-accident statistics),
+   Ministry of Health / occupational health, national building regulations office, municipal fire services.
+   News agencies (IRNA etc.) count only as secondary: two independent agencies agreeing is the minimum when no
+   official text exists. Iranian items follow the same rules: no politics, no blame of named people or companies,
+   no victims' names, calm tone. If an Iranian item is as useful and as verifiable as the best international
+   one, prefer the Iranian item. If Iranian sites cannot be opened from the cloud, say so in the final reply.
 2. Pick **one** item: most useful to HSE professionals in Iran, primary source available, not in
    `recent_source_urls`. Open the source with WebFetch and check date, numbers, names.
 3. If no fresh verified news exists, make an expert tip card instead (`"kicker": "نکتهٔ تخصصی روز"`) from a
