@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "key": "2026-12-19-pm",
+ "date": "2026-12-19",
+ "slot": "pm",
+ "type": "reel",
+ "media": {
+  "kind": "video",
+  "file": "reel.mp4",
+  "cover": "cover.png",
+  "thumb": "thumb.jpg",
+  "duration": 43,
+  "width": 1080,
+  "height": 1920
+ },
+ "caption": "🎬 آموزش تخصصی HSE | شنبه های ارتفاع\n\nسقوط متوقف می شود، ولی اگر نقطه اتصال کنار شما باشد، بدن مثل پاندول به ستون کناری می خورد.\n\n✅ راهنمای فنی OSHA (آمریکا): اتصال به نقطه ای غیر از بالای سر یعنی تاب خوردن بعد از سقوط؛ خطر تاب را در هر لبه بسنجید.\n✅ مقررات ساخت OSHA (آمریکا، ۱۹۲۶٫۵۰۲): سقوط آزاد حداکثر ۶ فوت (۱٫۸ متر) بدون برخورد با تراز پایین، فاصله توقف حداکثر ۳٫۵ فوت.\n✅ در مثال های OSHA فضای لازم زیر پا ۱۳٫۵ تا ۱۵٫۵ فوت است؛ سازنده ها افت ناشی از تاب را جدا به آن اضافه می کنند. افتادگی لایف لاین افقی را هم کم کنید (پیوست C).\n\nپیش از وصل شدن بپرس: نقطه اتصال بالای محل کار است و در مسیر تاب مانعی نیست؟\n\n━━━━━━━━━━━━\n☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟\nhttps://aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #آموزش_ایمنی #ایمنی_در_ارتفاع #سقوط_پاندولی #هارنس\n\n🎖️@aiXhsebot🎖️\n🥇 *اولین* و *قویترین* دستیار هوشمند HSE در کشور.",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/aiXhsebot?start=reel_20261219pm"
+   }
+  ],
+  [
+   {
+    "text": "☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟",
+    "url": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261219_pm&utm_content=reel"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261219_pm&utm_content=reel",
+  "bot": "https://ble.ir/aiXhsebot?start=reel_20261219pm",
+  "start_param": "reel_20261219pm"
+ },
+ "admin_summary": "سقوط پاندولی و جای درست نقطه اتصال",
+ "sources": [
+  {
+   "t": "OSHA Technical Manual Section V Chapter 4 (Fall Protection in Construction)",
+   "u": "https://www.osha.gov/otm/section-5-construction-operations/chapter-4"
+  },
+  {
+   "t": "OSHA 29 CFR 1926 Subpart M Appendix C - Personal Fall Arrest Systems",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926SubpartMAppC"
+  },
+  {
+   "t": "OSHA Construction eTool - Personal Fall Arrest Systems (1926.502(d))",
+   "u": "https://osha.gov/etools/construction/falls/arrest-systems"
+  },
+  {
+   "t": "Guardian Fall Protection - Fall clearance calculator (manufacturer)",
+   "u": "https://guardianfall.com/24047-A_Guardian_Fall_Calculator.pdf"
+  }
+ ],
+ "generated_at": "2026-12-19T13:23:32+00:00"
+}

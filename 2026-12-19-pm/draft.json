@@ -1,0 +1,122 @@
+{
+ "type": "reel",
+ "date": "2026-12-19",
+ "slot": "pm",
+ "topic_id": "h-swing-fall",
+ "topic": "سقوط پاندولی و جای درست نقطه اتصال",
+ "series": "شنبه های ارتفاع",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "سقوط پاندولی",
+    "title": "سقوط متوقف شد، ولی به ستون خوردی؟",
+    "subtitle": "نقطه اتصال کنارت بود",
+    "icon": "warning",
+    "dur": 4.8
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "اتصال کناری یعنی پاندول",
+    "body": "بدن به زیر نقطه اتصال تاب می خورد",
+    "color": "warning",
+    "dur": 4.4
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "تاب، افت را بیشتر می کند",
+    "body": "افت اضافه را به فضای آزاد لازم اضافه کن",
+    "color": "warning",
+    "dur": 5.4
+   },
+   {
+    "type": "stat",
+    "value": "1.8 متر",
+    "label": "سقف سقوط آزاد؛ بدون برخورد با تراز پایین",
+    "source": "OSHA 1926.502 (آمریکا)",
+    "color": "prohibition",
+    "dur": 4.6
+   },
+   {
+    "type": "stat",
+    "value": "15.5 فوت",
+    "label": "فضای لازم زیر پا در مثال OSHA، هنوز بدون تاب",
+    "source": "OSHA (آمریکا) · Technical Manual V:4",
+    "color": "warning",
+    "dur": 4.8
+   },
+   {
+    "type": "point",
+    "index": 3,
+    "title": "لایف لاین افقی شل هم تاب می سازد",
+    "body": "افتادگی خط را کم کن",
+    "color": "mandatory",
+    "dur": 4.8
+   },
+   {
+    "type": "dodont",
+    "dont": "اتصال به تیر کناری، کار دور از آن",
+    "do": "نقطه اتصال درست بالای سر",
+    "dur": 5.0
+   },
+   {
+    "type": "cta",
+    "title": "اول بالای سرت را ببین، بعد وصل شو",
+    "subtitle": "برای سرپرست کار در ارتفاع بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 5.0
+   }
+  ]
+ },
+ "caption": {
+  "hook": "سقوط متوقف می شود، ولی اگر نقطه اتصال کنار شما باشد، بدن مثل پاندول به ستون کناری می خورد.",
+  "lines": [
+   "راهنمای فنی OSHA (آمریکا): اتصال به نقطه ای غیر از بالای سر یعنی تاب خوردن بعد از سقوط؛ خطر تاب را در هر لبه بسنجید.",
+   "مقررات ساخت OSHA (آمریکا، 1926.502): سقوط آزاد حداکثر 6 فوت (1.8 متر) بدون برخورد با تراز پایین، فاصله توقف حداکثر 3.5 فوت.",
+   "در مثال های OSHA فضای لازم زیر پا 13.5 تا 15.5 فوت است؛ سازنده ها افت ناشی از تاب را جدا به آن اضافه می کنند. افتادگی لایف لاین افقی را هم کم کنید (پیوست C)."
+  ],
+  "cta": "پیش از وصل شدن بپرس: نقطه اتصال بالای محل کار است و در مسیر تاب مانعی نیست؟"
+ },
+ "sources": [
+  {
+   "t": "OSHA Technical Manual Section V Chapter 4 (Fall Protection in Construction)",
+   "u": "https://www.osha.gov/otm/section-5-construction-operations/chapter-4",
+   "ok": true,
+   "note": "III.2 How to Evaluate the Swing Fall Hazard: pendulum unless directly overhead; III.1 clearance = free fall + 3.5 ft decel + 1 ft D-ring shift + 5 ft D-ring height + 2 ft safety factor; examples 13.5-15.5 ft"
+  },
+  {
+   "t": "OSHA 29 CFR 1926 Subpart M Appendix C - Personal Fall Arrest Systems",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926SubpartMAppC",
+   "ok": true,
+   "note": "II(k) free fall max 6 ft (1.8 m), attach at or above; II(m) tie-offs minimizing exaggerated swinging; II(n) minimize HLL sag to avoid swing hazard"
+  },
+  {
+   "t": "OSHA Construction eTool - Personal Fall Arrest Systems (1926.502(d))",
+   "u": "https://osha.gov/etools/construction/falls/arrest-systems",
+   "ok": true,
+   "note": "1,800 lb max arresting force; free fall <= 6 ft nor contact lower level; decel <= 3.5 ft; anchorage 5,000 lb per employee"
+  },
+  {
+   "t": "Guardian Fall Protection - Fall clearance calculator (manufacturer)",
+   "u": "https://guardianfall.com/24047-A_Guardian_Fall_Calculator.pdf",
+   "ok": true,
+   "note": "additional vertical drop induced by swing fall added to total fall clearance; grows with offset; some offsets not allowable"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "All four sources opened in this run. 6 ft = 1.8 m as printed in Appendix C. Manufacturer table values were not used as numbers (product-specific, axis meaning unclear). ANSI/ASSP Z359 text is paywalled and was not cited."
+ },
+ "tags": [
+  "#ایمنی_در_ارتفاع",
+  "#سقوط_پاندولی",
+  "#هارنس",
+  "#کار_در_ارتفاع",
+  "#OSHA",
+  "#HSE"
+ ]
+}

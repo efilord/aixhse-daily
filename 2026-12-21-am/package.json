@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "key": "2026-12-21-am",
+ "date": "2026-12-21",
+ "slot": "am",
+ "type": "news",
+ "media": {
+  "kind": "photo",
+  "file": "card.png"
+ },
+ "caption": "📰 خبر روز HSE | دوشنبه ۳۰ آذر ۱۴۰۵\n\nاتحادیه اروپا ۸ اوت را «روز اروپایی یادبود قربانیان حوادث کار» کرد؛ از سال ۲۰۲۷\n\n▫️ کمیسیون، پارلمان و شورای اروپا ۲۴ نوامبر ۲۰۲۶ بیانیهٔ مشترکی امضا کردند؛ این روز هر سال ۸ اوت برگزار می‌شود.\n▫️ تاریخ، سالگرد فاجعهٔ معدن بوا دو کازیه در مارسینل بلژیک است؛ درس‌آموختهٔ حادثه، خود به یک نماد سیاستی تبدیل شد.\n▫️ فرصتی برای سازمان‌ها: مرور حوادث جدی گذشته و پیگیری اقدام‌های اصلاحیِ بسته‌نشده در همان روز.\n\n🔎 منبع: EU-OSHA · ۲۵ نوامبر ۲۰۲۶\nhttps://osha.europa.eu/en/oshnews/8-august-established-european-day-remembrance-victims-accidents-work\n━━━━━━━━━━━━\n☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟\nhttps://aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #خبر_HSE #اتحادیه_اروپا #EU_OSHA #حوادث_کار\n\n🎖️@aiXhsebot🎖️\n🥇 *اولین* و *قویترین* دستیار هوشمند HSE در کشور.",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/aiXhsebot?start=news_20261221am"
+   }
+  ],
+  [
+   {
+    "text": "☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟",
+    "url": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261221_am&utm_content=news"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261221_am&utm_content=news",
+  "bot": "https://ble.ir/aiXhsebot?start=news_20261221am",
+  "start_param": "news_20261221am"
+ },
+ "admin_summary": "اتحادیه اروپا ۸ اوت را «روز اروپایی یادبود قربانیان حوادث کار» کرد؛ از سال ۲۰۲۷",
+ "sources": [
+  {
+   "t": "EU-OSHA — 8 August established as European day of remembrance for victims of accidents at work",
+   "u": "https://osha.europa.eu/en/oshnews/8-august-established-european-day-remembrance-victims-accidents-work"
+  },
+  {
+   "t": "Council of the EU — doc. 14901/26, Joint Declaration on a European Day in Remembrance of the Victims of Accidents at Work",
+   "u": "https://data.consilium.europa.eu/doc/document/ST-14901-2026-INIT/en/pdf"
+  },
+  {
+   "t": "The Brussels Times — European day set to honour victims of deadly workplace accidents from 2027",
+   "u": "https://www.brusselstimes.com/2423186/european-day-set-to-honour-victims-of-deadly-workplace-accidents-from-2027"
+  }
+ ],
+ "generated_at": "2026-12-21T02:15:05+00:00"
+}

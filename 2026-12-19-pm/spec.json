@@ -1,0 +1,86 @@
+{
+ "sfx": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "سقوط پاندولی",
+   "title": "سقوط متوقف شد، ولی به ستون خوردی؟",
+   "subtitle": "نقطه اتصال کنارت بود",
+   "icon": "warning",
+   "dur": 4.8
+  },
+  {
+   "type": "point",
+   "index": 1,
+   "title": "اتصال کناری یعنی پاندول",
+   "body": "بدن به زیر نقطه اتصال تاب می خورد",
+   "color": "warning",
+   "dur": 4.4
+  },
+  {
+   "type": "point",
+   "index": 2,
+   "title": "تاب، افت را بیشتر می کند",
+   "body": "افت اضافه را به فضای آزاد لازم اضافه کن",
+   "color": "warning",
+   "dur": 5.4
+  },
+  {
+   "type": "stat",
+   "value": "1.8 متر",
+   "label": "سقف سقوط آزاد؛ بدون برخورد با تراز پایین",
+   "source": "OSHA 1926.502 (آمریکا)",
+   "color": "prohibition",
+   "dur": 4.6
+  },
+  {
+   "type": "stat",
+   "value": "15.5 فوت",
+   "label": "فضای لازم زیر پا در مثال OSHA، هنوز بدون تاب",
+   "source": "OSHA (آمریکا) · Technical Manual V:4",
+   "color": "warning",
+   "dur": 4.8
+  },
+  {
+   "type": "point",
+   "index": 3,
+   "title": "لایف لاین افقی شل هم تاب می سازد",
+   "body": "افتادگی خط را کم کن",
+   "color": "mandatory",
+   "dur": 4.8
+  },
+  {
+   "type": "dodont",
+   "dont": "اتصال به تیر کناری، کار دور از آن",
+   "do": "نقطه اتصال درست بالای سر",
+   "dur": 5.0
+  },
+  {
+   "type": "cta",
+   "title": "اول بالای سرت را ببین، بعد وصل شو",
+   "subtitle": "برای سرپرست کار در ارتفاع بفرست",
+   "icon": "mandatory",
+   "color": "mandatory",
+   "dur": 5.0
+  },
+  {
+   "type": "brand",
+   "title": "سؤال ایمنی داری؟",
+   "subtitle": "اولین و قویترین دستیار هوشمند HSE در کشور",
+   "subtitle_emoji": "🥇",
+   "handle_emoji": "🎖️",
+   "site_intro": "اولین وب هوشمندِ مهندسی HSE در ایران",
+   "site_intro_emoji": [
+    "☝🏾",
+    "🌟"
+   ],
+   "handle": "@aiXhsebot",
+   "site": "https://aiXhse.ir",
+   "dur": 4.6
+  }
+ ],
+ "lang": "fa",
+ "persian_digits": true,
+ "handle": "@aiXhsebot",
+ "brand": "https://aiXhse.ir"
+}

@@ -1,0 +1,51 @@
+{
+ "type": "news",
+ "date": "2026-12-21",
+ "slot": "am",
+ "category": "regulation",
+ "chip": "اتحادیه اروپا · EU-OSHA",
+ "title": "اتحادیه اروپا ۸ اوت را «روز اروپایی یادبود قربانیان حوادث کار» کرد؛ از سال ۲۰۲۷",
+ "stat": {
+  "value": "۲۶۲",
+  "label": "معدنچی جان‌باخته در فاجعهٔ مارسینل ۱۹۵۶"
+ },
+ "points": [
+  "کمیسیون، پارلمان و شورای اروپا ۲۴ نوامبر ۲۰۲۶ بیانیهٔ مشترکی امضا کردند؛ این روز هر سال ۸ اوت برگزار می‌شود.",
+  "تاریخ، سالگرد فاجعهٔ معدن بوا دو کازیه در مارسینل بلژیک است؛ درس‌آموختهٔ حادثه، خود به یک نماد سیاستی تبدیل شد.",
+  "فرصتی برای سازمان‌ها: مرور حوادث جدی گذشته و پیگیری اقدام‌های اصلاحیِ بسته‌نشده در همان روز."
+ ],
+ "source_label": "EU-OSHA · ۲۵ نوامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "EU-OSHA — 8 August established as European day of remembrance for victims of accidents at work",
+   "u": "https://osha.europa.eu/en/oshnews/8-august-established-european-day-remembrance-victims-accidents-work",
+   "date": "2026-11-25",
+   "ok": true,
+   "note": "Commission, Parliament and Council signed joint declaration on 24 November; observed annually on 8 August from 2027; commemorates 1956 Bois du Cazier mining tragedy in Marcinelle, Belgium, 262 miners."
+  },
+  {
+   "t": "Council of the EU — doc. 14901/26, Joint Declaration on a European Day in Remembrance of the Victims of Accidents at Work",
+   "u": "https://data.consilium.europa.eu/doc/document/ST-14901-2026-INIT/en/pdf",
+   "date": "2026-10-30",
+   "ok": true,
+   "note": "Annexed declaration text: each year on 8 August beginning in 2027; Marcinelle 8 August 1956, 262 miners."
+  },
+  {
+   "t": "The Brussels Times — European day set to honour victims of deadly workplace accidents from 2027",
+   "u": "https://www.brusselstimes.com/2423186/european-day-set-to-honour-victims-of-deadly-workplace-accidents-from-2027",
+   "date": "2026-11-25",
+   "ok": true,
+   "note": "Independent confirmation: three institutions signed; 8 August; from 2027; 262 miners died at Bois du Cazier 1956."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Opened EU-OSHA news item (25 Nov 2026), Council document 14901/26 and Brussels Times report in this run; date, institutions, first year and 262 deaths agree across all three. Dropped the EU fatal-accident count (~3,300): Council doc attributes it to 2023, Brussels Times to 2024 — inconsistent year, so not used."
+ },
+ "tags": [
+  "#اتحادیه_اروپا",
+  "#EU_OSHA",
+  "#حوادث_کار",
+  "#درس_آموخته"
+ ]
+}

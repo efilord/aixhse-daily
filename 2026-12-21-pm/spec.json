@@ -1,0 +1,89 @@
+{
+ "sfx": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "BLEVE",
+   "title": "شیر اطمینان باز بود، مخزن باز هم ترکید",
+   "subtitle": "چرا؟",
+   "icon": "warning",
+   "dur": 4.0
+  },
+  {
+   "type": "point",
+   "index": 1,
+   "title": "مایع خنک می کند",
+   "body": "بخار نه؛ دیواره بالای مایع داغ و سست می شود",
+   "color": "warning",
+   "dur": 5.4
+  },
+  {
+   "type": "point",
+   "index": 2,
+   "title": "شکست زیر فشار طراحی",
+   "body": "شعله روی فضای بخار، فلز را ضعیف می کند",
+   "color": "warning",
+   "dur": 4.8
+  },
+  {
+   "type": "stat",
+   "value": "۱۰ تا ۳۰ دقیقه",
+   "label": "زمان معمول ترکیدن مخزن در آتش بدون خنک کاری",
+   "source": "API 2510A به نقل از CSB · آمریکا",
+   "color": "warning",
+   "dur": 4.8
+  },
+  {
+   "type": "stat",
+   "value": "۳۶ تکه",
+   "label": "مخزن پروپان در آتش؛ ترکش ها تا ۳۰ متر و بیشتر",
+   "source": "CSB · آمریکا ۱۹۹۸",
+   "color": "prohibition",
+   "dur": 4.6
+  },
+  {
+   "type": "dodont",
+   "dont": "به شیر اطمینان دل ببندی",
+   "do": "آب فراوان روی فضای بخار، یا عقب نشینی",
+   "dur": 5.4
+  },
+  {
+   "type": "checklist",
+   "title": "مخزن در آتش؟",
+   "items": [
+    "آب پیوسته نیست؟ عقب بکش",
+    "مانیتور بدون سرنشین",
+    "کنار بدنه هم امن نیست"
+   ],
+   "color": "mandatory",
+   "dur": 5.6
+  },
+  {
+   "type": "cta",
+   "title": "آبپاش ثابت مخازن LPG را امروز تست کن",
+   "subtitle": "برای همکار آتش نشان بفرست",
+   "icon": "mandatory",
+   "color": "mandatory",
+   "dur": 4.8
+  },
+  {
+   "type": "brand",
+   "title": "سؤال ایمنی داری؟",
+   "subtitle": "اولین و قویترین دستیار هوشمند HSE در کشور",
+   "subtitle_emoji": "🥇",
+   "handle_emoji": "🎖️",
+   "site_intro": "اولین وب هوشمندِ مهندسی HSE در ایران",
+   "site_intro_emoji": [
+    "☝🏾",
+    "🌟"
+   ],
+   "handle": "@aiXhsebot",
+   "site": "https://aiXhse.ir",
+   "dur": 4.6
+  }
+ ],
+ "lang": "fa",
+ "persian_digits": true,
+ "handle": "@aiXhsebot",
+ "brand": "https://aiXhse.ir"
+}

@@ -1,0 +1,43 @@
+{
+ "type": "news",
+ "date": "2026-12-20",
+ "slot": "am",
+ "category": "enforcement",
+ "chip": "پیگرد · HSE بریتانیا",
+ "title": "واژگونی تراکتور با تانکر کود در شیب خیس؛ کارفرمای کارگر ۱۹ ساله در بریتانیا جریمه شد",
+ "stat": {
+  "value": "۱۴٬۰۰۰ پوند",
+  "label": "جریمه، به‌اضافهٔ ۸٬۷۶۹ پوند هزینهٔ دادرسی"
+ },
+ "points": [
+  "پخش کود مایع با تراکتور و تانکر روی شیب تند پس از بارش شدید؛ تراکتور لغزید و چند بار غلتید.",
+  "HSE: ریسک کار روی شیب ارزیابی نشده بود، کنترل ضدواژگونی نبود و درمان پزشکی فراهم نشد.",
+  "شیب ایمنِ روز خشک با خیسی ناایمن می‌شود؛ بار یدک می‌تواند تراکتور را هل دهد و بچرخاند."
+ ],
+ "source_label": "HSE بریتانیا · ۱۸ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE — Farming company fined after 19-year-old suffers broken back in tractor overturn",
+   "u": "https://press.hse.gov.uk/2026/12/18/farming-company-fined-after-19-year-old-suffers-broken-back-in-tractor-overturn/",
+   "date": "2026-12-18",
+   "ok": true,
+   "note": "Dairy farming company, Dorset; guilty plea HSWA 1974 s2(1); Bristol Magistrates' Court 17 Dec 2026; fined £14,000 + £8,769 costs; 19-year-old farm labourer spreading slurry with tractor and slurry tanker on steep field after torrential rain; tractor slid, overturned, rolled several times; broken back; no medical attention arranged. Findings: no adequate risk assessment for steep fields, no overturn controls, failed to secure medical attention."
+  },
+  {
+   "t": "HSE — Overturning tractors and other self-propelled vehicles",
+   "u": "https://hse.gov.uk/agriculture/topics/machinery/farm-vehicles-2.htm",
+   "ok": true,
+   "note": "'A slope that is safe during dry conditions may become unsafe if wet, waterlogged, frozen or thawing'; jack-knifing: trailer or trailed appliance pushes into the tractor and slews it round; ROPS + wear the lap belt; turn uphill across slope, descend straight down gentlest gradient."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Opened the HSE press release (published 18 Dec 2026) and the HSE overturning-tractors guidance page in this run; all figures, dates, age and findings match. Company name, location detail and inspector name left off the card by tone rule. Incident date not stated by HSE, so not used."
+ },
+ "tags": [
+  "#واژگونی_تراکتور",
+  "#کشاورزی",
+  "#ارزیابی_ریسک",
+  "#HSE_UK"
+ ]
+}

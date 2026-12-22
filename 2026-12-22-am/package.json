@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "key": "2026-12-22-am",
+ "date": "2026-12-22",
+ "slot": "am",
+ "type": "news",
+ "media": {
+  "kind": "photo",
+  "file": "card.png"
+ },
+ "caption": "📰 خبر روز HSE | سه‌شنبه ۱ دی ۱۴۰۵\n\nجریمهٔ ۱۰۰ هزار پوندی پس از عبور تله‌هندلر از روی رانندهٔ کامیون هنگام بارگیری\n\n▫️ رانندهٔ کامیونِ بازدیدکننده بیرون از کابین ایستاده بود که تله‌هندلر با دنده‌عقب از رویش گذشت.\n▫️ به گفتهٔ HSE، سیستم کار ایمنی برای جداسازی عابران و رانندگان بیرونی از خودروهای متحرک اجرا نمی‌شد.\n▫️ در بارگیری، رانندهٔ بیرونی باید در کابین یا محدودهٔ امنِ مشخص بماند (راهنمای HSG136).\n\n🔎 منبع: HSE بریتانیا · ۲ دسامبر ۲۰۲۶\nhttps://press.hse.gov.uk/2026/12/02/turf-company-fined-after-visiting-hgv-driver-suffers-life-changing-injuries-in-telehandler-incident/\n━━━━━━━━━━━━\n☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟\nhttps://aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #خبر_HSE #حمل_و_نقل_کارگاهی #HSE_UK #تله_هندلر\n\n🎖️@aiXhsebot🎖️\n🥇 *اولین* و *قویترین* دستیار هوشمند HSE در کشور.",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/aiXhsebot?start=news_20261222am"
+   }
+  ],
+  [
+   {
+    "text": "☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟",
+    "url": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261222_am&utm_content=news"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261222_am&utm_content=news",
+  "bot": "https://ble.ir/aiXhsebot?start=news_20261222am",
+  "start_param": "news_20261222am"
+ },
+ "admin_summary": "جریمهٔ ۱۰۰ هزار پوندی پس از عبور تله‌هندلر از روی رانندهٔ کامیون هنگام بارگیری",
+ "sources": [
+  {
+   "t": "HSE press release — Turf company fined after visiting HGV driver suffers life-changing injuries in telehandler incident",
+   "u": "https://press.hse.gov.uk/2026/12/02/turf-company-fined-after-visiting-hgv-driver-suffers-life-changing-injuries-in-telehandler-incident/"
+  }
+ ],
+ "generated_at": "2026-12-22T02:15:35+00:00"
+}

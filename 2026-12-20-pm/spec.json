@@ -1,0 +1,86 @@
+{
+ "sfx": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "LOTO",
+   "title": "قفل زدی؛ از کجا می دانی برق رفته؟",
+   "subtitle": "قفل، تأیید نیست",
+   "icon": "warning",
+   "dur": 4.4
+  },
+  {
+   "type": "stat",
+   "value": "الزامی",
+   "label": "پیش از شروع کار، فرد مجاز جداسازی را تأیید کند",
+   "source": "OSHA 1910.147(d)(6) (آمریکا)",
+   "color": "mandatory",
+   "dur": 4.8
+  },
+  {
+   "type": "point",
+   "index": 1,
+   "title": "شستی و سلکتور جداکننده نیستند",
+   "body": "منبع انرژی را قطع کن",
+   "color": "prohibition",
+   "dur": 4.4
+  },
+  {
+   "type": "point",
+   "index": 2,
+   "title": "تلاش برای راه اندازی",
+   "body": "استارت بزن؛ نباید روشن شود",
+   "color": "mandatory",
+   "dur": 4.2
+  },
+  {
+   "type": "point",
+   "index": 3,
+   "title": "تستر برای کار برقی",
+   "body": "قطعات در معرض تماس را تست کن",
+   "color": "mandatory",
+   "dur": 4.4
+  },
+  {
+   "type": "dodont",
+   "dont": "اعتماد به چراغ LED نشانگر ولتاژ",
+   "do": "تست با تستر، حتی ولتاژ القایی",
+   "dur": 5.0
+  },
+  {
+   "type": "point",
+   "index": 4,
+   "title": "انرژی ذخیره برمی گردد؟",
+   "body": "تأیید را تا پایان کار ادامه بده",
+   "color": "warning",
+   "dur": 4.6
+  },
+  {
+   "type": "cta",
+   "title": "قفل، برچسب، تست؛ بعد دست بزن",
+   "subtitle": "برای تکنسین برق واحدت بفرست",
+   "icon": "mandatory",
+   "color": "mandatory",
+   "dur": 4.4
+  },
+  {
+   "type": "brand",
+   "title": "سؤال ایمنی داری؟",
+   "subtitle": "اولین و قویترین دستیار هوشمند HSE در کشور",
+   "subtitle_emoji": "🥇",
+   "handle_emoji": "🎖️",
+   "site_intro": "اولین وب هوشمندِ مهندسی HSE در ایران",
+   "site_intro_emoji": [
+    "☝🏾",
+    "🌟"
+   ],
+   "handle": "@aiXhsebot",
+   "site": "https://aiXhse.ir",
+   "dur": 4.6
+  }
+ ],
+ "lang": "fa",
+ "persian_digits": true,
+ "handle": "@aiXhsebot",
+ "brand": "https://aiXhse.ir"
+}

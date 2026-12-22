@@ -1,0 +1,37 @@
+{
+ "type": "news",
+ "date": "2026-12-22",
+ "slot": "am",
+ "category": "enforcement",
+ "chip": "اجرای قانون · HSE (بریتانیا)",
+ "title": "جریمهٔ ۱۰۰ هزار پوندی پس از عبور تله‌هندلر از روی رانندهٔ کامیون هنگام بارگیری",
+ "stat": {
+  "value": "۱۰۰٬۰۰۰ £",
+  "label": "جریمه، به‌اضافهٔ ۴٬۸۸۹ پوند هزینهٔ دادرسی"
+ },
+ "points": [
+  "رانندهٔ کامیونِ بازدیدکننده بیرون از کابین ایستاده بود که تله‌هندلر با دنده‌عقب از رویش گذشت.",
+  "به گفتهٔ HSE، سیستم کار ایمنی برای جداسازی عابران و رانندگان بیرونی از خودروهای متحرک اجرا نمی‌شد.",
+  "در بارگیری، رانندهٔ بیرونی باید در کابین یا محدودهٔ امنِ مشخص بماند (راهنمای HSG136)."
+ ],
+ "source_label": "HSE بریتانیا · ۲ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE press release — Turf company fined after visiting HGV driver suffers life-changing injuries in telehandler incident",
+   "u": "https://press.hse.gov.uk/2026/12/02/turf-company-fined-after-visiting-hgv-driver-suffers-life-changing-injuries-in-telehandler-incident/",
+   "date": "2026-12-02",
+   "ok": true,
+   "note": "Incident 7 Apr 2025; telehandler reversed over visiting self-employed HGV driver standing outside cab during loading; no clear safe system separating pedestrians incl. visiting drivers; not told to stay in cab or wait in designated safe area; HSWA s.3(1); Warrington Magistrates 1 Dec 2026; fine £100,000 + costs £4,889; cites HSG136."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Opened the HSE primary press release in this run; fine, costs, dates, mechanism and the cab/safe-area finding checked against it. Company and person names deliberately omitted (house rule). Iranian items found (provincial legal-medicine work-accident stats via Mehr / IRIB) had no visible publication date and only one agency each, so dropped as unverifiable."
+ },
+ "tags": [
+  "#حمل_و_نقل_کارگاهی",
+  "#HSE_UK",
+  "#تله_هندلر",
+  "#بارگیری"
+ ]
+}

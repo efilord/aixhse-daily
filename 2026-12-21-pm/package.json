@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "key": "2026-12-21-pm",
+ "date": "2026-12-21",
+ "slot": "pm",
+ "type": "reel",
+ "media": {
+  "kind": "video",
+  "file": "reel.mp4",
+  "cover": "cover.png",
+  "thumb": "thumb.jpg",
+  "duration": 44,
+  "width": 1080,
+  "height": 1920
+ },
+ "caption": "🎬 آموزش تخصصی HSE | دوشنبه های آتش و انفجار\n\nشیر اطمینان باز بود؛ مخزن باز هم ترکید. این یعنی BLEVE.\n\n✅ CSB به نقل از Lees: مایع دیواره در تماس با خود را خنک می کند، بخار نه؛ دیواره بالای مایع داغ و ضعیف می شود. CCPS: با شعله روی فضای بخار، مخزن می تواند زیر فشار طراحی بشکند.\n✅ CSB (آمریکا، ۱۹۹۸): مخزن ۱۸ هزار گالنی پروپان در آتش دست کم ۳۶ تکه شد و تکه هایی ۱۰۰ فوت (حدود ۳۰ متر) یا بیشتر پرتاب شدند؛ دو آتش نشان داوطلب جان باختند.\n✅ API 2510A به نقل از CSB: بدون خنک کاری، معمولا ۱۰ تا ۳۰ دقیقه. IFSTA در همان گزارش: مخزن بزرگ دست کم ۵۰۰ گالن در دقیقه آب؛ آب پیوسته نیست؟ عقب نشینی تا نیم مایل.\n\nآبپاش ثابت مخازن LPG را تست کن.\n\n━━━━━━━━━━━━\n☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟\nhttps://aiXhse.ir\n📤 این پیام را برای همکار ایمنی‌ات بفرست\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #آموزش_ایمنی #BLEVE #ایمنی_فرایند #LPG\n\n🎖️@aiXhsebot🎖️\n🥇 *اولین* و *قویترین* دستیار هوشمند HSE در کشور.",
+ "buttons": [
+  [
+   {
+    "text": "🤖 سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/aiXhsebot?start=reel_20261221pm"
+   }
+  ],
+  [
+   {
+    "text": "☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟",
+    "url": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261221_pm&utm_content=reel"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261221_pm&utm_content=reel",
+  "bot": "https://ble.ir/aiXhsebot?start=reel_20261221pm",
+  "start_param": "reel_20261221pm"
+ },
+ "admin_summary": "BLEVE: چرا مخزن تحت فشار در آتش منفجر می شود",
+ "sources": [
+  {
+   "t": "CCPS Process Safety Beacon, November 2009: BLEVE",
+   "u": "https://www.aiche.org/sites/default/files/2009-11-Beacon-English.pdf"
+  },
+  {
+   "t": "CSB: Herrig Brothers Farm Propane Tank Explosion (Albert City, Iowa, 1998)",
+   "u": "https://www.csb.gov/herrig-brothers-farm-propane-tank-explosion/"
+  },
+  {
+   "t": "CSB Investigation Digest: Herrig Brothers propane tank explosion",
+   "u": "https://www.csb.gov/assets/1/20/csb_herrigfinaldigest.pdf"
+  },
+  {
+   "t": "CSB Final Investigation Report: Herrig Brothers Farm",
+   "u": "https://www.csb.gov/assets/1/20/Final_Herrig.pdf"
+  }
+ ],
+ "generated_at": "2026-12-21T13:23:30+00:00"
+}
