@@ -6,12 +6,30 @@ scene, a `brand` end scene (CTA to the Bale bot and the site), standard codes ke
 import argparse, glob, json, math, os, re, shutil, struct, subprocess, sys, wave
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import fa as _fa, FONT_DIR as _REPO_FONTS
+from theme import readable as _readable, on as _on
 from PIL import Image, ImageDraw, ImageFont, features
 
 W, H = 1080, 1920
 SAFE = dict(x0=90, x1=950, y0=300, y1=1460)          # keep clear of Instagram UI (top bar, caption, right buttons)
 COLORS = {'warning': (246, 192, 0), 'prohibition': (200, 16, 46), 'mandatory': (0, 94, 184), 'safe': (0, 140, 70)}
 BG, FG, MUTED, DARK = (14, 17, 22), (245, 245, 240), (165, 174, 186), (20, 20, 20)
+WHITE = (255, 255, 255)
+BODY, PANEL, GRID, LINE = (222, 227, 234), (24, 29, 37), (20, 24, 31), (52, 60, 72)
+ACCENT, ACCENT2, MODE = COLORS['warning'], COLORS['mandatory'], 'dark'
+
+
+def set_theme(t):
+    """Apply a theme from tools/theme.py resolve(): light/dark mode + content palette (accent colours)."""
+    global BG, FG, MUTED, BODY, PANEL, GRID, LINE, ACCENT, ACCENT2, MODE
+    if not t:
+        return
+    BG, FG, MUTED, BODY, PANEL, GRID, LINE = (tuple(t[k]) for k in ('bg', 'fg', 'muted', 'body', 'panel', 'grid', 'line'))
+    ACCENT, ACCENT2, MODE = tuple(t['accent']), tuple(t['accent2']), t['mode']
+
+
+def ink(c):
+    """Colour c adjusted so it reads as text on the current background."""
+    return _readable(c, BG)
 FA_DIGITS = str.maketrans('0123456789', '۰۱۲۳۴۵۶۷۸۹')
 LABELS = {'fa': dict(do='درست', dont='نادرست', source='منبع'), 'en': dict(do='DO', dont="DON'T", source='Source')}
 
@@ -89,13 +107,13 @@ def icon(kind, size, color=None):
         a = s * .5 - lw * 2.2; d.line([(s / 2 - a * .7, s / 2 - a * .7), (s / 2 + a * .7, s / 2 + a * .7)], fill=COLORS['prohibition'], width=lw * 2)
     elif kind in ('mandatory', 'info'):
         d.ellipse([0, 0, s - 1, s - 1], fill=COLORS['mandatory'])
-        d.ellipse([s * .45, s * .2, s * .55, s * .3], fill=FG); d.rounded_rectangle([s * .45, s * .38, s * .55, s * .8], radius=lw // 2, fill=FG)
+        d.ellipse([s * .45, s * .2, s * .55, s * .3], fill=WHITE); d.rounded_rectangle([s * .45, s * .38, s * .55, s * .8], radius=lw // 2, fill=WHITE)
     elif kind in ('check', 'safe'):
         d.rounded_rectangle([0, 0, s - 1, s - 1], radius=s // 5, fill=color or COLORS['safe'])
-        d.line([(s * .24, s * .52), (s * .43, s * .7), (s * .78, s * .3)], fill=FG, width=lw * 2 // 1 if s < 150 else lw + 4, joint='curve')
+        d.line([(s * .24, s * .52), (s * .43, s * .7), (s * .78, s * .3)], fill=WHITE, width=lw * 2 // 1 if s < 150 else lw + 4, joint='curve')
     elif kind == 'cross':
         d.ellipse([0, 0, s - 1, s - 1], fill=COLORS['prohibition'])
-        d.line([(s * .3, s * .3), (s * .7, s * .7)], fill=FG, width=lw + 4); d.line([(s * .7, s * .3), (s * .3, s * .7)], fill=FG, width=lw + 4)
+        d.line([(s * .3, s * .3), (s * .7, s * .7)], fill=WHITE, width=lw + 4); d.line([(s * .7, s * .3), (s * .3, s * .7)], fill=WHITE, width=lw + 4)
     elif kind == 'badge':
         d.ellipse([0, 0, s - 1, s - 1], fill=color)
     return im
@@ -113,31 +131,33 @@ def scene_layout(sc, ty, lang, digits):
     fx = _fa if digits else str
     kind = sc.get('color', {'hook': 'warning', 'stat': 'prohibition', 'cta': 'safe', 'checklist': 'mandatory'}.get(sc['type'], 'mandatory'))
     acc, L, cx = COLORS.get(kind, COLORS['warning']), [], lambda im: (W - im.width) // 2
+    if 'color' not in sc and sc['type'] in ('hook', 'point', 'stat'):
+        acc = ACCENT                             # no ISO meaning requested: use the content palette
     stack = []                                   # (image, appear) laid out top-down, then vertically centred
     t = sc['type']
     if t == 'hook':
         stack += [(icon(sc.get('icon', kind), 240), 0.0)]
-        if sc.get('kicker'): stack += [(ty.block(fx(sc['kicker']), 44, False, acc), 0.15)]
+        if sc.get('kicker'): stack += [(ty.block(fx(sc['kicker']), 48, True, ink(acc)), 0.15)]
         stack += [(ty.block(fx(sc['title']), 104, True, FG), 0.25)]
         if sc.get('subtitle'): stack += [(ty.block(fx(sc['subtitle']), 58, False, MUTED), 0.7)]
     elif t == 'point':
         b = icon('badge', 150, acc); f = ty.font(84, True); dd = ImageDraw.Draw(b)
-        n = fx(sc.get('index', '')); dd.text((75, 78), n, font=f, fill=DARK if kind == 'warning' else FG, anchor='mm', **ty.kw)
+        n = fx(sc.get('index', '')); dd.text((75, 78), n, font=f, fill=_on(acc), anchor='mm', **ty.kw)
         stack += [(b if sc.get('index') else icon(sc.get('icon', kind), 150), 0.0), (ty.block(fx(sc['title']), 90, True, FG), 0.2)]
-        if sc.get('body'): stack += [(ty.block(fx(sc['body']), 60, False, MUTED), 0.55)]
+        if sc.get('body'): stack += [(ty.block(fx(sc['body']), 60, False, BODY), 0.55)]
     elif t == 'dodont':
         lab = LABELS.get(lang, LABELS['en'])
         for i, (k, ic, col) in enumerate([('dont', 'cross', COLORS['prohibition']), ('do', 'check', COLORS['safe'])]):
             pw = SAFE['x1'] - SAFE['x0']
-            hd = ty.block(sc.get(k + '_label', lab[k]), 54, True, col, maxw=pw - 60)
+            hd = ty.block(sc.get(k + '_label', lab[k]), 54, True, ink(col), maxw=pw - 60)
             bd = ty.block(fx(sc[k]), 58, False, FG, maxw=pw - 60)
             panel = Image.new('RGBA', (pw, 40 + 110 + 14 + hd.height + bd.height + 30), (0, 0, 0, 0)); pd = ImageDraw.Draw(panel)
-            pd.rounded_rectangle([0, 0, panel.width - 1, panel.height - 1], radius=36, fill=(28, 33, 41), outline=col, width=6)
+            pd.rounded_rectangle([0, 0, panel.width - 1, panel.height - 1], radius=36, fill=PANEL, outline=col, width=6)
             panel.alpha_composite(icon(ic, 110), ((panel.width - 110) // 2, 36))
             panel.alpha_composite(hd, (30, 160)); panel.alpha_composite(bd, (30, 160 + hd.height))
             stack += [(panel, 0.1 + i * 0.9)]
     elif t == 'stat':
-        stack += [(ty.block(fx(sc['value']), 190, True, acc), 0.0), (ty.block(fx(sc['label']), 70, True, FG), 0.35)]
+        stack += [(ty.block(fx(sc['value']), 190, True, ink(acc)), 0.0), (ty.block(fx(sc['label']), 70, True, FG), 0.35)]
         if sc.get('source'): stack += [(ty.block(f"{LABELS.get(lang, LABELS['en'])['source']}: {sc['source']}", 36, False, MUTED), 0.8)]
     elif t == 'checklist':
         stack += [(ty.block(fx(sc['title']), 84, True, FG), 0.0)]
@@ -149,18 +169,18 @@ def scene_layout(sc, ty, lang, digits):
             stack += [(row, 0.45 + i * 0.55)]
     elif t == 'brand':
         q = icon('badge', 190, COLORS['mandatory']); qd = ImageDraw.Draw(q)
-        qd.text((95, 92), '؟' if ty.kw else '?', font=ty.font(130, True), fill=FG, anchor='mm', **ty.kw)
+        qd.text((95, 92), '؟' if ty.kw else '?', font=ty.font(130, True), fill=WHITE, anchor='mm', **ty.kw)
         stack += [(q, 0.0), (ty.block(fx(sc.get('title', 'سؤال ایمنی داری؟')), 96, True, FG), 0.15)]
-        hp = pill(ty, sc.get('handle', '@aiXhsebot'), 76, FG, COLORS['mandatory'], COLORS['warning'])
+        hp = pill(ty, sc.get('handle', '@aiXhsebot'), 76, WHITE, COLORS['mandatory'], COLORS['warning'])
         stack += [(flank(hp, sc.get('handle_emoji', ''), 96), 0.45)]
         if sc.get('subtitle'):
-            sub = ty.block(fx(sc['subtitle']), 54, True, COLORS['warning'], maxw=SAFE['x1'] - SAFE['x0'] - 120)
+            sub = ty.block(fx(sc['subtitle']), 54, True, ink(COLORS['warning']), maxw=SAFE['x1'] - SAFE['x0'] - 120)
             stack += [(lead(sub, sc.get('subtitle_emoji', ''), 64, rtl=bool(ty.kw)), 0.75)]
         if sc.get('site_intro'):
             si = ty.block(fx(sc['site_intro']), 50, True, FG, maxw=SAFE['x1'] - SAFE['x0'] - 160)
             se = sc.get('site_intro_emoji') or ['', '']
             stack += [(ends(si, se[0], se[1], 60, rtl=bool(ty.kw)), 0.95)]
-        stack += [(pill(ty, sc.get('site', 'https://aiXhse.ir'), 62, FG, COLORS['safe'], None), 1.1)]
+        stack += [(pill(ty, sc.get('site', 'https://aiXhse.ir'), 62, WHITE, COLORS['safe'], None), 1.1)]
     elif t == 'cta':
         stack += [(icon(sc.get('icon', 'safe'), 170), 0.0), (ty.block(fx(sc['title']), 92, True, FG), 0.2)]
         if sc.get('subtitle'): stack += [(ty.block(fx(sc['subtitle']), 52, False, MUTED), 0.5)]
@@ -246,16 +266,16 @@ def brand_footer(ty, handle, site):
     d.rounded_rectangle([0, 0, im.width - 1, im.height - 1], radius=48, fill=(10, 10, 10, 235), outline=COLORS['warning'], width=4)
     d.text((60, 48), handle, font=f1, fill=COLORS['warning'], anchor='lm')
     d.ellipse([60 + w1 + gap // 2 - 7, 41, 60 + w1 + gap // 2 + 7, 55], fill=COLORS['safe'])
-    d.text((60 + w1 + gap, 48), site, font=f2, fill=FG, anchor='lm')
+    d.text((60 + w1 + gap, 48), site, font=f2, fill=WHITE, anchor='lm')
     return im
 
 
 def background(acc, kind, handle, brand, ty, show_footer=True):
     bg = Image.new('RGB', (W, H), BG); glow = Image.new('RGBA', (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(glow)
     for r in range(620, 0, -40):
-        g.ellipse([W - r, -r // 2, W + r, r * 1.5], fill=acc + (int(10 * (1 - r / 620) * 4),))
+        g.ellipse([W - r, -r // 2, W + r, r * 1.5], fill=acc + (int((10 if MODE == 'dark' else 6) * (1 - r / 620) * 4),))
     bg.paste(glow, (0, 0), glow)
-    band = stripes(W, 34, COLORS['warning'] if kind in ('warning', 'prohibition') else acc); bg.paste(band, (0, 236))
+    band = stripes(W, 34, ACCENT); bg.paste(band, (0, 236))
     if show_footer and (handle or brand):
         fb = brand_footer(ty, handle or '', brand or ''); bg.paste(fb, ((W - fb.width) // 2, SAFE['y1'] + 34), fb)
     return bg
@@ -292,6 +312,7 @@ def main():
     ap.add_argument('--qa-dir', default=''); ap.add_argument('--fps', type=int, default=30)
     a = ap.parse_args()
     spec = json.load(open(a.spec, encoding='utf-8'))
+    set_theme(spec.get('theme'))
     lang = spec.get('lang', 'fa'); rtl = lang in ('fa', 'ar', 'ur'); digits = spec.get('persian_digits', lang == 'fa')
     ty = Typo(rtl, a.font_dir); fps = a.fps
     scenes, starts, t0 = [], [], 0.0

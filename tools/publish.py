@@ -108,6 +108,8 @@ def main(key, fail=None):
     draft = json.load(open(os.path.join(pdir, 'draft.json'), encoding='utf-8'))
     row = {'key': key, 'type': pkg['type'], 'topic_id': draft.get('topic_id', ''), 'title': pkg['admin_summary'],
            'sources': [s['u'] for s in pkg['sources']], 'published_at': now}
+    if pkg.get('theme'):
+        row['theme'] = pkg['theme']
     hist = os.path.join(ROOT, 'content', 'history.jsonl')
     drafts = os.path.join(ROOT, 'drafts', f'{key}.json')
     saved_draft = open(drafts, encoding='utf-8').read() if os.path.exists(drafts) else None

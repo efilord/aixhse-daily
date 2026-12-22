@@ -1,0 +1,28 @@
+{
+ "_doc": "Visual themes. mode = dark|light, alternates per content group (news cards, reels, quiz) using content/history.jsonl. palette = colour set chosen from the content (draft field \"palette\"; default from category). ISO 3864 safety-sign colours (warning/prohibition/mandatory/safe) keep their meaning on icons and do/don't panels.",
+ "modes": {
+  "dark":  {"bg": [14, 17, 22],    "fg": [245, 245, 240], "muted": [165, 174, 186], "body": [222, 227, 234], "panel": [24, 29, 37],    "grid": [20, 24, 31],    "line": [52, 60, 72]},
+  "light": {"bg": [246, 244, 239], "fg": [22, 25, 31],    "muted": [86, 94, 106],   "body": [40, 44, 52],    "panel": [255, 255, 255], "grid": [232, 228, 220], "line": [206, 200, 190]}
+ },
+ "palettes": {
+  "fire":        {"accent": "#E8590C", "accent2": "#FFC400", "use": "fire, explosion, hot work, BLEVE, flammable gas"},
+  "electrical":  {"accent": "#1971C2", "accent2": "#FFD43B", "use": "electricity, arc flash, LOTO of electrical energy"},
+  "chemical":    {"accent": "#7048E8", "accent2": "#82C91E", "use": "chemicals, toxic gas, confined space atmosphere, REACH/PFAS"},
+  "height":      {"accent": "#F59F00", "accent2": "#1C7ED6", "use": "work at height, roofs, scaffolds, fall arrest"},
+  "transport":   {"accent": "#F76707", "accent2": "#343A40", "use": "workplace transport, forklifts, telehandlers, cranes, lifting"},
+  "machinery":   {"accent": "#495057", "accent2": "#FFC400", "use": "machine guarding, entanglement, presses, LOTO of machines"},
+  "health":      {"accent": "#0CA678", "accent2": "#22B8CF", "use": "occupational health, noise, dust, silica, cancer, heat stress"},
+  "mental":      {"accent": "#AE3EC9", "accent2": "#74C0FC", "use": "stress, psychosocial risk, violence and harassment"},
+  "environment": {"accent": "#2F9E44", "accent2": "#74C0FC", "use": "environment, emissions, waste, spills"},
+  "cold":        {"accent": "#339AF0", "accent2": "#E7F5FF", "use": "cold stress, winter weather"},
+  "regulation":  {"accent": "#1864AB", "accent2": "#FFC400", "use": "laws, standards, new rules, ISO"},
+  "enforcement": {"accent": "#C92A2A", "accent2": "#FFC400", "use": "fines, prosecutions, enforcement"},
+  "technology":  {"accent": "#15AABF", "accent2": "#7950F2", "use": "AI, wearables, drones, digital tools"},
+  "stats":       {"accent": "#F6C000", "accent2": "#1864AB", "use": "statistics, reports, numbers"}
+ },
+ "category_palette": {
+  "stat": "stats", "incident": "fire", "regulation": "regulation", "standard": "regulation", "enforcement": "enforcement",
+  "technology": "technology", "training": "regulation", "health": "health", "construction": "height"
+ },
+ "default_palette": {"news": "regulation", "reel": "fire", "quiz": "regulation"}
+}

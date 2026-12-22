@@ -11,6 +11,7 @@ import argparse, datetime as dt, json, os, re, shutil, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import ROOT, brand, buttons, caption_footer, fa, fa_date, links, slot_key  # noqa: E402
+from theme import resolve as theme_resolve  # noqa: E402
 
 FORBIDDEN = re.compile(r'(لیارا|متیس|liara|metis)', re.I)
 SECRET = re.compile(r'(\b\d{6,12}:[A-Za-z0-9_-]{25,}\b|sk-[A-Za-z0-9]{20,}|AIza[0-9A-Za-z_-]{30,}|ghp_[A-Za-z0-9]{30,})')
@@ -75,7 +76,7 @@ def build_news(dr, d, out):
     need(2 <= len(dr.get('points', [])) <= 3, 'news needs 2-3 points')
     for p in dr['points']:
         lim('point', p)
-    render_news(dr, os.path.join(out, 'card.png'))
+    render_news(dr, os.path.join(out, 'card.png'), dr['_theme'])
     kicker = dr.get('kicker', 'خبر روز HSE')
     main_src = dr['sources'][0]['u']
     parts = [(f'📰 {kicker} | {fa_date(d)}', False), ('', False), (fa(dr['title']), False), ('', False)]
@@ -89,7 +90,7 @@ def build_news(dr, d, out):
 def build_reel(dr, d, out):
     from common import brand as _b
     b = _b(); spec = dict(dr['spec'])
-    spec.update({'lang': 'fa', 'persian_digits': True, 'handle': b['bot_handle'], 'brand': b['site']})
+    spec.update({'lang': 'fa', 'persian_digits': True, 'handle': b['bot_handle'], 'brand': b['site'], 'theme': dr['_theme']})
     sc = [s for s in spec['scenes'] if s.get('type') != 'brand']
     need(5 <= len(sc) <= 9, 'reel needs 5-9 content scenes')
     need(sc[0]['type'] == 'hook', 'first scene must be a hook')
@@ -102,7 +103,7 @@ def build_reel(dr, d, out):
                'handle': b['bot_handle'], 'site': b['site'], 'dur': 4.6})
     spec['scenes'] = sc
     dur = sum(float(s.get('dur', 4)) for s in sc)
-    need(24 <= dur <= 48, f'reel length {dur:.1f}s is outside 24-48 s')
+    need(24 <= dur <= 62, f'reel length {dur:.1f}s is outside 24-62 s')
     sp = os.path.join(out, 'spec.json'); json.dump(spec, open(sp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     qa = os.path.join(out, 'qa')
     r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'render_reel.py'), sp, '-o', os.path.join(out, 'reel.mp4'),
@@ -142,7 +143,7 @@ def build_quiz(dr, d, out):
     lim('explain', dr.get('explain')); lim('source_label', dr.get('source_label'))
     qid = dr.get('qid') or (dr['key'].replace('-', '') if dr.get('slot') == 'od' else d.strftime('%Y%m%d'))
     need(re.fullmatch(r'[a-z0-9]{4,16}', qid), 'qid must be 4-16 lowercase letters/digits')
-    render_quiz(dr, os.path.join(out, 'card.png'))
+    render_quiz(dr, os.path.join(out, 'card.png'), dr['_theme'])
     kicker = dr.get('kicker') or ('آزمونک جمعه' if d.weekday() == 4 else 'آزمونک HSE')
     parts = [(f'🧠 {kicker} | {fa_date(d)}', False), ('', False), (fa(dr['question']), False), ('', False)]
     parts += [(f'{LETTERS[i]}) {fa(o)}', False) for i, o in enumerate(ops)]
@@ -163,6 +164,10 @@ def build(path, check_only=False):
     check_common(dr)
     d = dt.date.fromisoformat(dr['date']); key = dr['key'] if dr['slot'] == 'od' else slot_key(d, dr['slot'])
     out = os.path.join(ROOT, 'out', key)
+    try:
+        dr['_theme'] = theme_resolve(dr, key)
+    except ValueError as e:
+        raise Bad(str(e))
     if os.path.isdir(out):
         shutil.rmtree(out)
     os.makedirs(out)
@@ -175,6 +180,7 @@ def build(path, check_only=False):
            'links': links(d, dr['slot'], dr['type']),
            'admin_summary': fa(dr.get('title') or dr.get('topic') or dr.get('question', ''))[:200],
            'sources': [{'t': s.get('t', ''), 'u': s['u']} for s in dr['sources']],
+           'theme': {'mode': dr['_theme']['mode'], 'palette': dr['_theme']['palette']},
            'generated_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
     need(not SECRET.search(json.dumps(pkg, ensure_ascii=False)), 'package contains a secret-looking string')
     json.dump(pkg, open(os.path.join(out, 'package.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

@@ -16,8 +16,16 @@ from common import fa, fa_date, brand        # noqa: E402
 W, H = 1080, 1350
 M = 72                                       # side margin
 CW = W - 2 * M                               # content width
+from theme import on                           # noqa: E402
 BG, FG, MUTED, DARK, COLORS = rr.BG, rr.FG, rr.MUTED, rr.DARK, rr.COLORS
-PANEL = (24, 29, 37)
+PANEL, BODY, GRID, LINE, WHITE = rr.PANEL, rr.BODY, rr.GRID, rr.LINE, rr.WHITE
+
+
+def apply_theme(t):
+    """Light/dark mode + content palette (see tools/theme.py). The footer CTA block stays dark in both modes."""
+    global BG, FG, MUTED, PANEL, BODY, GRID, LINE
+    rr.set_theme(t)
+    BG, FG, MUTED, PANEL, BODY, GRID, LINE = rr.BG, rr.FG, rr.MUTED, rr.PANEL, rr.BODY, rr.GRID, rr.LINE
 LETTERS = ['الف', 'ب', 'ج', 'د']
 
 
@@ -25,15 +33,15 @@ def base(acc):
     im = Image.new('RGB', (W, H), BG)
     glow = Image.new('RGBA', (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(glow)
     for r in range(700, 0, -40):
-        g.ellipse([-r, -r // 2, r, r * 1.3], fill=acc + (int(40 * (1 - r / 700)),))
+        g.ellipse([-r, -r // 2, r, r * 1.3], fill=acc + (int((40 if rr.MODE == 'dark' else 26) * (1 - r / 700)),))
     im.paste(glow, (0, 0), glow)
     d = ImageDraw.Draw(im)
     for x in range(0, W, 54):
-        d.line([(x, 0), (x, H)], fill=(20, 24, 31))
+        d.line([(x, 0), (x, H)], fill=GRID)
     for y in range(0, H, 54):
-        d.line([(0, y), (W, y)], fill=(20, 24, 31))
-    im.paste(rr.stripes(W, 22, COLORS['warning']), (0, 0))
-    im.paste(rr.stripes(W, 22, COLORS['warning']), (0, H - 22))
+        d.line([(0, y), (W, y)], fill=GRID)
+    im.paste(rr.stripes(W, 22, rr.ACCENT), (0, 0))
+    im.paste(rr.stripes(W, 22, rr.ACCENT), (0, H - 22))
     return im
 
 
@@ -41,10 +49,10 @@ def footer(ty, b):
     """CTA panel, two columns: bot (tagline + 🎖️handle🎖️) on the right, site (intro + URL) on the left."""
     oi = b['on_image']; pw = CW; pad = 26; colw = (pw - 3 * pad) // 2
     tag = rr.lead(ty.block(oi['cta_line'], 30, True, COLORS['warning'], maxw=colw - 50), oi.get('tagline_emoji', ''), 38, rtl=True)
-    hp = rr.flank(rr.pill(ty, b['bot_handle'], 44, FG, COLORS['mandatory'], COLORS['warning'], padx=28, pady=10), oi.get('handle_emoji', ''), 50, gap=10)
+    hp = rr.flank(rr.pill(ty, b['bot_handle'], 44, WHITE, COLORS['mandatory'], COLORS['warning'], padx=28, pady=10), oi.get('handle_emoji', ''), 50, gap=10)
     se = oi.get('site_intro_emoji') or ['', '']
-    intro = rr.ends(ty.block(oi.get('site_intro', ''), 30, True, FG, maxw=colw - 90), se[0], se[1], 38, rtl=True)
-    sp = rr.pill(ty, b['site'], 38, FG, COLORS['safe'], None, padx=26, pady=10)
+    intro = rr.ends(ty.block(oi.get('site_intro', ''), 30, True, WHITE, maxw=colw - 90), se[0], se[1], 38, rtl=True)
+    sp = rr.pill(ty, b['site'], 38, WHITE, COLORS['safe'], None, padx=26, pady=10)
     cols = []
     for top, bot in ((tag, hp), (intro, sp)):
         for im in (top, bot):
@@ -86,19 +94,19 @@ def fit_stack(items, top, bottom):
     return total <= bottom - top, total
 
 
-def render_news(draft, out):
+def render_news(draft, out, theme=None):
+    apply_theme(theme)
     b = brand(); ty = rr.Typo(True, '')
-    cat_key = draft.get('category', 'standard')
-    acc = COLORS[b['category_colors'].get(cat_key, 'mandatory')]
+    acc = rr.ACCENT; ink = rr.ink(acc)
     d = dt.date.fromisoformat(draft['date'])
     im = base(acc)
-    im.paste(hd := header(ty, 'خبر روز HSE', COLORS['warning'], DARK, fa_date(d)), (M, 46), hd)
+    im.paste(hd := header(ty, draft.get('kicker') or 'خبر روز HSE', acc, on(acc), fa_date(d)), (M, 46), hd)
     foot = footer(ty, b); fy = H - 22 - 26 - foot.height
     im.paste(foot, (M, fy), foot)
     top, bottom = 160, fy - 26
     for tsize, bsize in [(66, 40), (60, 38), (56, 36), (52, 34), (48, 32)]:
         items = []
-        chip = side_block(ty, fa(draft['chip']), 34, True, acc, CW)
+        chip = side_block(ty, fa(draft['chip']), 34, True, ink, CW)
         items.append((chip, 14))
         items.append((side_block(ty, fa(draft['title']), tsize, True, FG, CW), 24))
         if draft.get('stat'):
@@ -106,7 +114,7 @@ def render_news(draft, out):
             vs = 92
             while vs > 52 and ty.font(vs, True).getlength(fa(st['value']), **ty.kw) > CW * 0.52:
                 vs -= 4
-            v = ty.block(fa(st['value']), vs, True, acc, maxw=int(CW * 0.55), align='center')
+            v = ty.block(fa(st['value']), vs, True, ink, maxw=int(CW * 0.55), align='center')
             lb = side_block(ty, fa(st['label']), 34, False, FG, CW - v.width - 70)
             bh = max(v.height, lb.height) + 40
             box = Image.new('RGBA', (CW, bh), (0, 0, 0, 0)); bd = ImageDraw.Draw(box)
@@ -114,10 +122,10 @@ def render_news(draft, out):
             box.alpha_composite(v, (30, (bh - v.height) // 2)); box.alpha_composite(lb, (CW - lb.width - 30, (bh - lb.height) // 2))
             items.append((box, 24))
         for pt in draft['points'][:3]:
-            tb = side_block(ty, fa(pt), bsize, False, (222, 227, 234), CW - 56)
+            tb = side_block(ty, fa(pt), bsize, False, BODY, CW - 56)
             row = Image.new('RGBA', (CW, tb.height), (0, 0, 0, 0)); rd = ImageDraw.Draw(row)
             cy = int(bsize * 0.72); s = 11
-            rd.polygon([(CW - 14, cy - s), (CW - 14 + s, cy), (CW - 14, cy + s), (CW - 14 - s, cy)], fill=COLORS['warning'])
+            rd.polygon([(CW - 14, cy - s), (CW - 14 + s, cy), (CW - 14, cy + s), (CW - 14 - s, cy)], fill=ink)
             row.alpha_composite(tb, (CW - 46 - tb.width, 0))
             items.append((row, 14))
         src = side_block(ty, fa('منبع: ' + draft['source_label']), 28, False, MUTED, CW)
@@ -134,26 +142,27 @@ def render_news(draft, out):
     return out
 
 
-def render_quiz(draft, out):
+def render_quiz(draft, out, theme=None):
+    apply_theme(theme)
     b = brand(); ty = rr.Typo(True, '')
-    acc = COLORS['mandatory']
+    acc = rr.ACCENT
     d = dt.date.fromisoformat(draft['date'])
     im = base(acc)
-    im.paste(hd := header(ty, draft.get('kicker') or ('آزمونک جمعه' if d.weekday() == 4 else 'آزمونک HSE'), COLORS['mandatory'], FG, fa_date(d)), (M, 46), hd)
+    im.paste(hd := header(ty, draft.get('kicker') or ('آزمونک جمعه' if d.weekday() == 4 else 'آزمونک HSE'), acc, on(acc), fa_date(d)), (M, 46), hd)
     foot = footer(ty, b); fy = H - 22 - 26 - foot.height
     im.paste(foot, (M, fy), foot)
     top, bottom = 160, fy - 26
     for qsize, osize in [(58, 40), (54, 38), (50, 36), (46, 34)]:
-        items = [(side_block(ty, fa(draft.get('chip', 'سؤال تخصصی این هفته')), 34, True, COLORS['warning'], CW), 14),
+        items = [(side_block(ty, fa(draft.get('chip', 'سؤال تخصصی این هفته')), 34, True, rr.ink(acc), CW), 14),
                  (side_block(ty, fa(draft['question']), qsize, True, FG, CW), 30)]
         for i, op in enumerate(draft['options'][:4]):
             tb = side_block(ty, fa(op), osize, False, FG, CW - 150)
             rh = max(tb.height + 34, 96)
             row = Image.new('RGBA', (CW, rh), (0, 0, 0, 0)); rd = ImageDraw.Draw(row)
-            rd.rounded_rectangle([0, 0, CW - 1, rh - 1], radius=24, fill=PANEL + (255,), outline=(52, 60, 72), width=2)
+            rd.rounded_rectangle([0, 0, CW - 1, rh - 1], radius=24, fill=PANEL + (255,), outline=LINE, width=2)
             badge = Image.new('RGBA', (76, 76), (0, 0, 0, 0)); bd = ImageDraw.Draw(badge)
-            bd.ellipse([0, 0, 75, 75], fill=COLORS['mandatory'])
-            bd.text((38, 40), LETTERS[i], font=ty.font(30 if len(LETTERS[i]) > 1 else 36, True), fill=FG, anchor='mm', **ty.kw)
+            bd.ellipse([0, 0, 75, 75], fill=acc)
+            bd.text((38, 40), LETTERS[i], font=ty.font(30 if len(LETTERS[i]) > 1 else 36, True), fill=on(acc), anchor='mm', **ty.kw)
             row.alpha_composite(badge, (CW - 76 - 18, (rh - 76) // 2))
             row.alpha_composite(tb, (CW - 76 - 40 - tb.width, (rh - tb.height) // 2 + 4))
             items.append((row, 16))

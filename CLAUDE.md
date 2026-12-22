@@ -15,3 +15,5 @@ Content factory for the Bale bot @aiXhsebot and the site aiXhse.ir: twice-daily 
 - Brand spelling, everywhere in visible text: `aiXhse` (only the X is capital). Write the site as the URL
   `https://aiXhse.ir`, introduced as «☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟» (texts live in `config/brand.json`).
   The repo name `aixhse-daily` and skill names are identifiers and stay as they are.
+- Owner's standing requests (2026-12-22): write every card/reel line as a clear full sentence (never cryptic);
+  colours follow the content (`palette`), and day/night themes alternate per content type. See RUNBOOK 1.8 and 1b.
