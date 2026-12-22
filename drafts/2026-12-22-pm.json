@@ -1,0 +1,123 @@
+{
+ "type": "reel",
+ "date": "2026-12-22",
+ "slot": "pm",
+ "topic_id": "f-bleve",
+ "topic": "BLEVE: چرا مخزن گاز مایع در آتش می‌ترکد، حتی وقتی شیر اطمینان باز است",
+ "series": "آتش و انفجار",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "BLEVE: ترکیدن مخزن گاز مایع در آتش",
+    "title": "شیر اطمینان باز بود، اما مخزن باز هم ترکید",
+    "icon": "warning",
+    "dur": 6.0
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "مایع، فقط دیوارهٔ در تماس با خودش را خنک می‌کند",
+    "body": "بخش بالای مخزن که فقط بخار دارد خنک نمی‌شود؛ فلزش در آتش داغ و سست می‌شود.",
+    "dur": 9.2
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "مخزن حتی زیر فشار طراحی پاره می‌شود",
+    "body": "وقتی شعله به بخش بخار برسد، فلزِ ضعیف‌شده پیش از رسیدن به فشار طراحی می‌شکند.",
+    "dur": 7.9
+   },
+   {
+    "type": "stat",
+    "value": "۱۰ تا ۳۰ دقیقه",
+    "label": "زمان معمولِ ترکیدن مخزن در آتش، اگر خنک‌کاری نشود",
+    "source": "API 2510A به نقل از CSB · آمریکا",
+    "dur": 4.0
+   },
+   {
+    "type": "stat",
+    "value": "۳۶ تکه",
+    "label": "مخزن پروپان در یک حادثهٔ واقعی؛ برخی تکه‌ها ۳۰ متر و بیشتر پرت شدند",
+    "source": "CSB · آمریکا ۱۹۹۸",
+    "color": "prohibition",
+    "dur": 5.3
+   },
+   {
+    "type": "dodont",
+    "dont": "خیال کنی شیر اطمینانِ باز یعنی مخزن امن است",
+    "do": "روی بخش بالای مخزن پیوسته آب بپاش؛ آب کافی نیست؟ عقب‌نشینی کن",
+    "dur": 7.6
+   },
+   {
+    "type": "checklist",
+    "title": "مخزن گاز در آتش است؟",
+    "items": [
+     "آب پیوسته نداری؟ فوراً عقب‌نشینی کن",
+     "از مانیتور آب بدون اپراتور استفاده کن",
+     "ترکش از هر سمتی می‌آید؛ کنار مخزن هم امن نیست"
+    ],
+    "color": "mandatory",
+    "dur": 9.8
+   },
+   {
+    "type": "cta",
+    "title": "آب‌پاش ثابت مخازن LPG را همین امروز آزمایش کن",
+    "subtitle": "این را برای همکار آتش‌نشانت بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 5.6
+   }
+  ]
+ },
+ "caption": {
+  "hook": "شیر اطمینان باز بود، اما مخزن باز هم ترکید. این پدیده BLEVE است: ترکیدن مخزن گاز مایع در آتش.",
+  "lines": [
+   "مایع فقط دیوارهٔ در تماس با خودش را خنک می‌کند؛ بخش بالای مخزن که بخار دارد در آتش ضعیف می‌شود و حتی زیر فشار طراحی می‌شکند (CSB، CCPS).",
+   "بدون آب‌پاشی، چنین مخزنی معمولاً ۱۰ تا ۳۰ دقیقه پس از تماس با شعله می‌ترکد (API 2510A). در حادثهٔ ۱۹۹۸ آمریکا، مخزن پروپان دست‌کم ۳۶ تکه شد و دو آتش‌نشان جان باختند.",
+   "شیر اطمینانِ باز جلوی ترکیدن را نمی‌گیرد. اگر آب پیوسته ندارید، عقب‌نشینی کنید؛ ترکش از هر سمت مخزن می‌آید، نه فقط از دو سرش."
+  ],
+  "cta": "سامانهٔ آب‌پاش ثابت مخازن LPG را همین امروز آزمایش کنید."
+ },
+ "sources": [
+  {
+   "t": "CCPS Process Safety Beacon, November 2009: BLEVE",
+   "u": "https://www.aiche.org/sites/default/files/2009-11-Beacon-English.pdf",
+   "ok": true,
+   "note": "BLEVE definition; vessel may fail below design pressure if vapor space exposed to flames; fixed water spray systems protect against BLEVE"
+  },
+  {
+   "t": "CSB: Herrig Brothers Farm Propane Tank Explosion (Albert City, Iowa, 1998)",
+   "u": "https://www.csb.gov/herrig-brothers-farm-propane-tank-explosion/",
+   "ok": true,
+   "note": "April 9 1998; 18,000-gallon propane tank; 2 volunteer firefighters killed, 7 responders injured; recommendations incl. NFPA 58 compliance and BLEVE training"
+  },
+  {
+   "t": "CSB Investigation Digest: Herrig Brothers propane tank explosion",
+   "u": "https://www.csb.gov/assets/1/20/csb_herrigfinaldigest.pdf",
+   "ok": true,
+   "note": "BLEVE: fire heats and weakens walls above stored liquid; relief valves venting 'like a jet'; at least 36 pieces, some flew 100 feet or more; firefighters too close to the sides; rely on unmanned equipment / retreat; firefighters unaware debris can fly from any part of the tank, not just the ends"
+  },
+  {
+   "t": "CSB Final Investigation Report: Herrig Brothers Farm",
+   "u": "https://www.csb.gov/assets/1/20/Final_Herrig.pdf",
+   "ok": true,
+   "note": "3.3.1 Lees: liquid cools wetted wall, vapour does not; 4.5.1 API 2510A: usually ruptures after 10-30 min of direct flame exposure without water; 4.5 IFSTA: relief venting does not prevent rupture, >=500 gpm for large tanks, withdraw 1/2 mile without continuous water"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Re-opened in this run (2026-12-22): CSB digest (36 pieces, 100 ft+, debris from any part of tank, retreat + unmanned equipment), CSB final report (Lees quote; API 2510A 10-30 min; IFSTA relief venting, >=500 gpm, 1/2 mile, unmanned hose), CCPS Beacon Nov 2009 (failure below design pressure when flames reach vapour space; fixed water spray). 100 ft converted to ~30 m. Rewritten in clear full sentences at owner's request; same verified facts as 2026-12-21-pm."
+ },
+ "tags": [
+  "#BLEVE",
+  "#ایمنی_فرایند",
+  "#LPG",
+  "#آتش_نشانی",
+  "#CSB",
+  "#CCPS",
+  "#HSE"
+ ],
+ "palette": "fire"
+}
