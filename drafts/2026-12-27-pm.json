@@ -1,0 +1,112 @@
+{
+ "type": "reel",
+ "date": "2026-12-27",
+ "slot": "pm",
+ "topic_id": "e-ppe-cat",
+ "palette": "electrical",
+ "topic": "دسته های PPE قوس الکتریکی: حداقل رتبهٔ قوس و شرط استفاده از جدول",
+ "series": "یکشنبه های برق",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "PPE قوس الکتریکی · NFPA 70E (آمریکا)",
+    "title": "دستهٔ PPE جدول، فقط در شرایط همان جدول معتبر است",
+    "icon": "warning",
+    "dur": 6.0
+   },
+   {
+    "type": "stat",
+    "value": "۴، ۸، ۲۵، ۴۰",
+    "label": "حداقل رتبهٔ قوس لباس، به کالری بر سانتی متر مربع، برای دسته های ۱ تا ۴",
+    "source": "⁦NFPA 70E Table 130.7(C)(15)(c)⁩ · آمریکا",
+    "dur": 6.2
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "در دستهٔ ۳ و ۴، رتبهٔ کل لایه ها ملاک است",
+    "body": "لایه های روی هم باید با هم به ۲۵ یا ۴۰ کالری برسند.",
+    "dur": 8.2
+   },
+   {
+    "type": "stat",
+    "value": "۲۵ کیلوآمپر",
+    "label": "دستهٔ ۱ برای تابلوی ۲۴۰ ولت و کمتر فقط تا این جریان خطا و ۲ سیکل زمان قطع معتبر است",
+    "source": "NFPA 70E-2024 · آمریکا",
+    "dur": 7.0
+   },
+   {
+    "type": "stat",
+    "value": "۶ متر",
+    "label": "مرز قوس سوئیچگیر ۶۰۰ ولت (دستهٔ ۴)، تا ۳۵ کیلوآمپر و ۰٫۵ ثانیه زمان قطع",
+    "source": "NFPA 70E-2024 · آمریکا",
+    "color": "warning",
+    "dur": 7.4
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "خارج از شرایط جدول، از جدول دسته ها استفاده نکن",
+    "body": "جریان خطای بیشتر یا قطع کندتر یعنی باید انرژی حادثه را محاسبه کنی.",
+    "dur": 8.0
+   },
+   {
+    "type": "dodont",
+    "dont": "برای یک تجهیز، روش جدول و روش محاسبه را قاطی کنی",
+    "do": "برای هر تجهیز فقط یکی از دو روش را به کار ببر",
+    "dur": 8.0
+   },
+   {
+    "type": "cta",
+    "title": "پیش از کار، جریان خطا و زمان قطع تابلو را بپرس",
+    "subtitle": "این را برای همکار برقکارت بفرست",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 6.0
+   }
+  ]
+ },
+ "caption": {
+  "hook": "دستهٔ PPE قوس الکتریکی که از جدول NFPA 70E (آمریکا) برمی داری، فقط در شرایط همان جدول درست است.",
+  "lines": [
+   "حداقل رتبهٔ قوس لباس برای دسته های ۱ تا ۴ به ترتیب ۴، ۸، ۲۵ و ۴۰ کالری بر سانتی متر مربع است؛ در دستهٔ ۳ و ۴ رتبهٔ مجموعهٔ لایه ها با هم باید به این حداقل برسد.",
+   "هر ردیف جدول تجهیزات شرط دارد: مثلاً دستهٔ ۱ برای تابلوی ۲۴۰ ولت و کمتر فقط تا ۲۵ کیلوآمپر جریان خطا و ۲ سیکل زمان قطع معتبر است؛ سوئیچگیر ۶۰۰ ولت در دستهٔ ۴ (تا ۳۵ کیلوآمپر و ۰٫۵ ثانیه) مرز قوس ۶ متری دارد.",
+   "اگر جریان خطا بیشتر یا زمان قطع طولانی تر باشد، جدول معتبر نیست و باید انرژی حادثه محاسبه شود. برای یک تجهیز هم فقط یکی از دو روش به کار می رود، نه هر دو."
+  ],
+  "cta": "پیش از کار روی هر تابلو، جریان خطای در دسترس و زمان قطع حفاظت آن را بپرسید."
+ },
+ "sources": [
+  {
+   "t": "UConn EHS: 2024 NFPA 70E Tables (accessible)",
+   "u": "https://ehs.media.uconn.edu/wp-content/uploads/sites/3238/2025/04/2024-NFPA-70E-Tables-Accessible-1.pdf",
+   "ok": true,
+   "note": "Adapted from NFPA 70E-2024. Cat 1 min 4 cal/cm2, Cat 2 8, Cat 3/4 system arc rating 25/40. AC equipment table: panelboards <=240 V Cat 1 at max 25 kA, 0.03 s (2 cycles), 455 mm; 600 V-class switchgear Cat 4 at max 35 kA, up to 0.5 s, AFB 6 m (20 ft)"
+  },
+  {
+   "t": "e-Hazard: How to select the right arc flash PPE",
+   "u": "https://e-hazard.com/how-to-select-the-right-arc-flash-ppe/",
+   "ok": true,
+   "note": "Table 130.7(C)(15)(c) minimum arc ratings 4/8/25/40; the two methods cannot be mixed for the same equipment; table method invalid if fault current/clearing time outside listed parameters -> incident energy analysis"
+  },
+  {
+   "t": "Safety+Health (NSC): Incident energy analysis",
+   "u": "https://safetyandhealthmagazine.com/articles/15198-incident-energy-analysis",
+   "ok": true,
+   "note": "130.5: either of two methods but not both; incident energy analysis required for systems above the table's max short-circuit current or longer clearing times"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Opened in this run (2026-12-27). NFPA 70E text itself is paywalled; ratings 4/8/25/40 confirmed by two independent sources (UConn 2024 tables, e-Hazard; older TTU/SUU tables agree). Table conditions (25 kA/2 cycles; 35 kA/0.5 s/6 m) from UConn 2024 tables. 'Not both methods' and table limits confirmed by e-Hazard and NSC Safety+Health. Dropped: Category 0 history and layering arithmetic (not verified). Jurisdiction labelled as USA."
+ },
+ "tags": [
+  "#قوس_الکتریکی",
+  "#ایمنی_برق",
+  "#NFPA70E",
+  "#ArcFlash",
+  "#PPE",
+  "#HSE"
+ ]
+}
