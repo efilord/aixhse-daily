@@ -181,18 +181,34 @@ def scene_layout(sc, ty, lang, digits):
             se = sc.get('site_intro_emoji') or ['', '']
             stack += [(ends(si, se[0], se[1], 60, rtl=bool(ty.kw)), 0.95)]
         stack += [(pill(ty, sc.get('site', 'https://aiXhse.ir'), 62, WHITE, COLORS['safe'], None), 1.1)]
+        sg = slogan(sc.get('slogan', ''), 42, ink(COLORS['warning']))
+        if sg is not None:
+            if sg.width > SAFE['x1'] - SAFE['x0']: sg = sg.resize((SAFE['x1'] - SAFE['x0'], int(sg.height * (SAFE['x1'] - SAFE['x0']) / sg.width)), Image.LANCZOS)
+            stack += [(sg, 1.3)]
     elif t == 'cta':
         stack += [(icon(sc.get('icon', 'safe'), 170), 0.0), (ty.block(fx(sc['title']), 92, True, FG), 0.2)]
         if sc.get('subtitle'): stack += [(ty.block(fx(sc['subtitle']), 52, False, MUTED), 0.5)]
     else:
         sys.exit(f"Unknown scene type: {t}")
-    gap = 46; total = sum(im.height for im, _ in stack) + gap * (len(stack) - 1)
+    gap = 34 if t == 'brand' else 46; total = sum(im.height for im, _ in stack) + gap * (len(stack) - 1)
     y = SAFE['y0'] + max(0, (SAFE['y1'] - SAFE['y0'] - total) // 2)
     if total > SAFE['y1'] - SAFE['y0']:
         print(f"WARNING: scene '{t}' text is too tall ({total}px > {SAFE['y1'] - SAFE['y0']}px); shorten it.", file=sys.stderr)
     for im, ap in stack:
         L.append([im, cx(im), y, ap]); y += im.height + gap
     return acc, kind, L
+
+
+def slogan(text, size, color):
+    """Brand slogan in Old Persian cuneiform (fonts/NotoSansOldPersian, OFL). None if the font is missing."""
+    fp = os.path.join(_REPO_FONTS, 'NotoSansOldPersian-Regular.ttf')
+    if not text or not os.path.exists(fp):
+        return None
+    f = ImageFont.truetype(fp, size)
+    x0, y0, x1, y1 = f.getbbox(text)
+    im = Image.new('RGBA', (x1 - x0 + 8, y1 - y0 + 8), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((4 - x0, 4 - y0), text, font=f, fill=color)
+    return im
 
 
 EMOJI_FONT = '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'

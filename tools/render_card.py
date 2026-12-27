@@ -62,14 +62,20 @@ def footer(ty, b):
                 else: bot = im2
         cols.append((top, bot))
     toph = max(c[0].height for c in cols); both = max(c[1].height for c in cols)
+    sg = rr.slogan(b.get('slogan', {}).get('text', ''), 28, COLORS['warning'])   # owner slogan, sits on the frame like a legend
+    top0 = (sg.height // 2) if sg is not None else 0
     ph = pad + toph + 18 + both + pad
-    p = Image.new('RGBA', (pw, ph), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
-    d.rounded_rectangle([0, 0, pw - 1, ph - 1], radius=34, fill=(12, 12, 12, 245), outline=COLORS['warning'], width=5)
-    d.line([(pw // 2, pad), (pw // 2, ph - pad)], fill=(60, 60, 60), width=2)
+    p = Image.new('RGBA', (pw, ph + top0), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
+    d.rounded_rectangle([0, top0, pw - 1, top0 + ph - 1], radius=34, fill=(12, 12, 12, 245), outline=COLORS['warning'], width=5)
+    d.line([(pw // 2, top0 + pad), (pw // 2, top0 + ph - pad)], fill=(60, 60, 60), width=2)
+    if sg is not None:
+        lx = (pw - sg.width) // 2
+        d.rounded_rectangle([lx - 18, 0, lx + sg.width + 18, sg.height], radius=sg.height // 2, fill=(12, 12, 12, 255))
+        p.alpha_composite(sg, (lx, 0))
     for k, (top, bot) in enumerate(cols):
         x0 = pw - pad - colw if k == 0 else pad
-        p.alpha_composite(top, (x0 + (colw - top.width) // 2, pad + (toph - top.height) // 2))
-        p.alpha_composite(bot, (x0 + (colw - bot.width) // 2, pad + toph + 18 + (both - bot.height) // 2))
+        p.alpha_composite(top, (x0 + (colw - top.width) // 2, top0 + pad + (toph - top.height) // 2))
+        p.alpha_composite(bot, (x0 + (colw - bot.width) // 2, top0 + pad + toph + 18 + (both - bot.height) // 2))
     return p
 
 

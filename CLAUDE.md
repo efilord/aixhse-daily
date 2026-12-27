@@ -11,7 +11,9 @@ Content factory for the Bale bot @aiXhsebot and the site aiXhse.ir: twice-daily 
 - Media never goes into `main`: `tools/publish.py` force-pushes a rolling orphan `outbox` branch (last 3 days).
   The git proxy refuses tags and branch deletion — do not try them.
 - `tools/render_reel.py` is a fork of the hse-reel-maker renderer (branded footer, `brand` end scene).
-- Fonts: Vazirmatn (SIL OFL 1.1) in `fonts/`.
+- Fonts: Vazirmatn (SIL OFL 1.1) in `fonts/`; Noto Sans Old Persian (OFL) for the slogan.
+- Brand slogan (owner, 2026-12-27): Ferdowsi line «میاسای ز آموختن یک زمان» written only in Old Persian cuneiform
+  (`config/brand.json` -> `slogan`, font `fonts/NotoSansOldPersian-Regular.ttf`). Show it alone, never translated.
 - Brand spelling, everywhere in visible text: `aiXhse` (only the X is capital). Write the site as the URL
   `https://aiXhse.ir`, introduced as «☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟» (texts live in `config/brand.json`).
   The repo name `aixhse-daily` and skill names are identifiers and stay as they are.

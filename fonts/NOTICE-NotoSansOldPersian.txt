@@ -1,0 +1,4 @@
+Noto Sans Old Persian
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/old-persian)
+Licensed under the SIL Open Font License, Version 1.1 (full text in OFL.txt in this folder).
+Used for the brand slogan in Old Persian cuneiform (config/brand.json -> slogan).

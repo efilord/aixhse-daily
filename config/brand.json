@@ -33,6 +33,7 @@
     "━━━━━━━━━━━━",
     "☝🏾اولین وب هوشمندِ مهندسی HSE در ایران 🌟",
     "https://aiXhse.ir",
+    "𐎶𐎹𐎠𐎿𐎠𐎹𐏐𐏀𐎡𐏐𐎠𐎸𐎢𐎧𐎫𐎴𐏐𐎹𐎡𐎣𐏐𐏀𐎶𐎠𐎴",
     "📤 این پیام را برای همکار ایمنی‌ات بفرست"
   ],
   "on_image": {
@@ -67,5 +68,10 @@
   "caption_signature": [
     "🎖️@aiXhsebot🎖️",
     "🥇 *اولین* و *قویترین* دستیار هوشمند HSE در کشور."
-  ]
+  ],
+  "slogan": {
+    "text": "𐎶𐎹𐎠𐎿𐎠𐎹𐏐𐏀𐎡𐏐𐎠𐎸𐎢𐎧𐎫𐎴𐏐𐎹𐎡𐎣𐏐𐏀𐎶𐎠𐎴",
+    "font": "NotoSansOldPersian-Regular.ttf",
+    "note": "Owner slogan 2026-12-27: Ferdowsi line in Old Persian cuneiform; shown alone, no translation."
+  }
 }
