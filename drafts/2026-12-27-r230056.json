@@ -1,0 +1,105 @@
+{
+ "type": "reel",
+ "date": "2026-12-27",
+ "slot": "od",
+ "topic_id": "e-overhead-lines",
+ "palette": "electrical",
+ "topic": "فاصله ایمن جرثقیل و تجهیزات از خطوط برق هوایی",
+ "series": "یکشنبه های برق",
+ "spec": {
+  "sfx": false,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "یکشنبه های برق",
+    "title": "جرثقیل زیر خط برق: چقدر باید فاصله بگیرد؟",
+    "subtitle": "عددها از استاندارد OSHA آمریکاست.",
+    "icon": "warning",
+    "dur": 5.8
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "هر خط برق را برق دار فرض کن.",
+    "body": "مگر اینکه مالک شبکه بی برق بودن و اتصال زمین آن را تأیید کند.",
+    "dur": 7.7
+   },
+   {
+    "type": "stat",
+    "value": "۱۰ فوت (۳ متر)",
+    "label": "حداقل فاصله از خط تا ۵۰ کیلوولت",
+    "source": "OSHA 1926.1408 جدول A",
+    "dur": 4.5
+   },
+   {
+    "type": "checklist",
+    "title": "ولتاژ بالاتر، فاصله بیشتر:",
+    "items": [
+     "۵۰ تا ۲۰۰ کیلوولت: ۱۵ فوت (۴٫۶ متر)",
+     "۲۰۰ تا ۳۵۰ کیلوولت: ۲۰ فوت (۶٫۱ متر)",
+     "۳۵۰ تا ۵۰۰ کیلوولت: ۲۵ فوت (۷٫۶ متر)"
+    ],
+    "dur": 9.6
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "فاصله را از همه قسمت ها بسنج.",
+    "body": "بوم، سیم بکسل، بار، اسلینگ و قلاب نباید از این حد نزدیک تر شوند.",
+    "dur": 7.4
+   },
+   {
+    "type": "point",
+    "index": 3,
+    "title": "ولتاژ را نمی دانی؟ ۲۰ فوت فاصله بگیر.",
+    "body": "برای خطوط تا ۳۵۰ کیلوولت، همراه با اقدامات پیشگیری از نزدیک شدن.",
+    "dur": 7.1
+   },
+   {
+    "type": "dodont",
+    "dont": "طناب هدایت بار رسانا به کار ببری.",
+    "do": "طناب نارسانا به کار ببر و دیده بان اختصاصی در تماس دائم با اپراتور بگذار.",
+    "dur": 7.7
+   },
+   {
+    "type": "cta",
+    "title": "پیش از بالا بردن بوم، فاصله تا خط برق را بسنج.",
+    "subtitle": "این ریلز را برای اپراتور و ریگر کارگاهت بفرست.",
+    "dur": 7.1
+   }
+  ]
+ },
+ "caption": {
+  "hook": "جرثقیل زیر خط برق هوایی چقدر باید فاصله بگیرد؟",
+  "lines": [
+   "طبق OSHA، برای خط تا ۵۰ کیلوولت حداقل ۱۰ فوت (حدود ۳ متر) فاصله لازم است و با بالا رفتن ولتاژ این فاصله بیشتر می شود.",
+   "این فاصله برای بوم، سیم بکسل، بار و اسلینگ هم صدق می کند.",
+   "اگر ولتاژ خط را نمی دانید، برای خطوط تا ۳۵۰ کیلوولت ۲۰ فوت (حدود ۶ متر) فاصله بگیرید."
+  ],
+  "cta": "پیش از بالا بردن بوم، خط را پیدا کنید و فاصله را بسنجید."
+ },
+ "sources": [
+  {
+   "t": "OSHA 1926.1408 Power line safety (up to 350 kV), Table A",
+   "u": "https://www.osha.gov/index%2Ephp/laws-regs/regulations/standardnumber/1926/1926.1408",
+   "ok": true
+  },
+  {
+   "t": "OSHA 1926.1411 Power line safety while traveling, Table T",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1411",
+   "ok": true
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Table A rows (10/15/20/25 ft), 1926.1408(e) lines presumed energized, Option 2 20 ft clearance incl. rigging, (b)(2) non-conductive tag lines, (b)(4) dedicated spotter in continuous contact — checked on osha.gov 2026-12-27. Metric conversions computed (1 ft = 0.3048 m). Iranian distribution-company limits not verified, so left out."
+ },
+ "tags": [
+  "#ایمنی_برق",
+  "#جرثقیل",
+  "#خطوط_هوایی",
+  "#OSHA",
+  "#HSE"
+ ],
+ "key": "2026-12-27-r230056"
+}
