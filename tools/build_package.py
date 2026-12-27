@@ -79,9 +79,9 @@ def build_news(dr, d, out):
     render_news(dr, os.path.join(out, 'card.png'), dr['_theme'])
     kicker = dr.get('kicker', 'خبر روز HSE')
     main_src = dr['sources'][0]['u']
-    parts = [(f'📰 {kicker} | {fa_date(d)}', False), ('', False), (fa(dr['title']), False), ('', False)]
+    parts = [(f'❒ {kicker} | {fa_date(d)}', False), ('', False), (fa(dr['title']), False), ('', False)]
     parts += [(f'▫️ {fa(p)}', False) for p in dr['points']]
-    parts += [('', False), (f'🔎 منبع: {fa(dr["source_label"])}', False), (main_src, True)]
+    parts += [('', False), (f'⌕ منبع: {fa(dr["source_label"])}', False), (main_src, True)]
     cap = fit_caption(parts, caption_footer('news', dr.get('tags', [])))
     media = {'kind': 'photo', 'file': 'card.png'}
     return cap, media, None
@@ -121,11 +121,11 @@ def build_reel(dr, d, out):
     size = os.path.getsize(os.path.join(out, 'reel.mp4'))
     need(size < 19 * 1024 * 1024, f'reel is {size / 1e6:.1f} MB; keep under 19 MB for Bale')
     c = dr['caption']
-    parts = [(f'🎬 آموزش تخصصی HSE | {fa(dr.get("series", ""))}'.rstrip(' |'), False), ('', False), (fa(c['hook']), False), ('', False)]
-    parts += [(f'✅ {fa(x)}', False) for x in c['lines'][:4]]
+    parts = [(f'▷ آموزش تخصصی HSE | {fa(dr.get("series", ""))}'.rstrip(' |'), False), ('', False), (fa(c['hook']), False), ('', False)]
+    parts += [(f'✓ {fa(x)}', False) for x in c['lines'][:4]]
     if c.get('cta'):
         parts += [('', False), (fa(c['cta']), False)]
-    parts += [('', False), ('📚 منبع: ' + '؛ '.join(fa(s['t']) for s in dr['sources'][:3]), True)]
+    parts += [('', False), ('❒ منبع: ' + '؛ '.join(fa(s['t']) for s in dr['sources'][:3]), True)]
     cap = fit_caption(parts, caption_footer('reel', dr.get('tags', [])))
     media = {'kind': 'video', 'file': 'reel.mp4', 'cover': 'cover.png', 'thumb': 'thumb.jpg',
              'duration': int(round(float(pr['format']['duration']))), 'width': 1080, 'height': 1920}
@@ -145,14 +145,14 @@ def build_quiz(dr, d, out):
     need(re.fullmatch(r'[a-z0-9]{4,16}', qid), 'qid must be 4-16 lowercase letters/digits')
     render_quiz(dr, os.path.join(out, 'card.png'), dr['_theme'])
     kicker = dr.get('kicker') or ('آزمونک جمعه' if d.weekday() == 4 else 'آزمونک HSE')
-    parts = [(f'🧠 {kicker} | {fa_date(d)}', False), ('', False), (fa(dr['question']), False), ('', False)]
+    parts = [(f'◎ {kicker} | {fa_date(d)}', False), ('', False), (fa(dr['question']), False), ('', False)]
     parts += [(f'{LETTERS[i]}) {fa(o)}', False) for i, o in enumerate(ops)]
-    parts += [('', False), ('👇 گزینهٔ درست را با دکمه‌های زیر انتخاب کن؛ پاسخ و توضیح کامل همان لحظه برایت می‌آید.', False)]
+    parts += [('', False), ('▾ گزینهٔ درست را با دکمه های زیر انتخاب کن؛ پاسخ و توضیح کامل همان لحظه برایت می‌آید.', False)]
     cap = fit_caption(parts, caption_footer('quiz', dr.get('tags', [])))
     right = LETTERS[dr['correct']]
     quiz = {'qid': qid, 'correct': dr['correct'], 'n': len(ops),
-            'ok': fa(f'✅ آفرین! پاسخ درست: گزینهٔ «{right}»\n\n{dr["explain"]}\n\n🔎 منبع: {dr["source_label"]}'),
-            'bad': fa(f'❌ این گزینه درست نیست. پاسخ درست: گزینهٔ «{right}» — {ops[dr["correct"]]}\n\n{dr["explain"]}\n\n🔎 منبع: {dr["source_label"]}')}
+            'ok': fa(f'✓ آفرین! پاسخ درست: گزینهٔ «{right}»\n\n{dr["explain"]}\n\n⌕ منبع: {dr["source_label"]}'),
+            'bad': fa(f'× این گزینه درست نیست. پاسخ درست: گزینهٔ «{right}» — {ops[dr["correct"]]}\n\n{dr["explain"]}\n\n⌕ منبع: {dr["source_label"]}')}
     for k in ('ok', 'bad'):
         need(len(quiz[k]) <= 1500, f'quiz {k} reply too long')
     media = {'kind': 'photo', 'file': 'card.png'}
