@@ -51,7 +51,8 @@ def footer(ty, b):
     tag = rr.lead(ty.block(oi['cta_line'], 30, True, COLORS['warning'], maxw=colw - 50), oi.get('tagline_emoji', ''), 38, rtl=True)
     hp = rr.flank(rr.pill(ty, b['bot_handle'], 44, WHITE, COLORS['mandatory'], COLORS['warning'], padx=28, pady=10), oi.get('handle_emoji', ''), 50, gap=10)
     se = oi.get('site_intro_emoji') or ['', '']
-    intro = rr.ends(ty.block(oi.get('site_intro', ''), 30, True, WHITE, maxw=colw - 90), se[0], se[1], 38, rtl=True)
+    intro = (rr.symline(ty, oi['site_intro'], 34, WHITE, COLORS['warning']) if rr.has_symbols(oi.get('site_intro', ''))
+             else rr.ends(ty.block(oi.get('site_intro', ''), 30, True, WHITE, maxw=colw - 90), se[0], se[1], 38, rtl=True))
     sp = rr.pill(ty, b['site'], 38, WHITE, COLORS['safe'], None, padx=26, pady=10)
     cols = []
     for top, bot in ((tag, hp), (intro, sp)):

@@ -177,9 +177,12 @@ def scene_layout(sc, ty, lang, digits):
             sub = ty.block(fx(sc['subtitle']), 54, True, ink(COLORS['warning']), maxw=SAFE['x1'] - SAFE['x0'] - 120)
             stack += [(lead(sub, sc.get('subtitle_emoji', ''), 64, rtl=bool(ty.kw)), 0.75)]
         if sc.get('site_intro'):
-            si = ty.block(fx(sc['site_intro']), 50, True, FG, maxw=SAFE['x1'] - SAFE['x0'] - 160)
-            se = sc.get('site_intro_emoji') or ['', '']
-            stack += [(ends(si, se[0], se[1], 60, rtl=bool(ty.kw)), 0.95)]
+            if has_symbols(sc['site_intro']):
+                stack += [(symline(ty, sc['site_intro'], 56, FG, ink(COLORS['warning'])), 0.95)]
+            else:
+                si = ty.block(fx(sc['site_intro']), 50, True, FG, maxw=SAFE['x1'] - SAFE['x0'] - 160)
+                se = sc.get('site_intro_emoji') or ['', '']
+                stack += [(ends(si, se[0], se[1], 60, rtl=bool(ty.kw)), 0.95)]
         stack += [(pill(ty, sc.get('site', 'https://aiXhse.ir'), 62, WHITE, COLORS['safe'], None), 1.1)]
         sg = slogan(sc.get('slogan', ''), 42, ink(COLORS['warning']))
         if sg is not None:
@@ -214,8 +217,84 @@ def slogan(text, size, color):
 EMOJI_FONT = '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'
 
 
+_SYM_FONTS = ('NotoSansSymbols2-Regular.ttf', 'NotoSansSymbols-Regular.ttf')
+_SYM_STATIC = {'✰': 0, '⛑': 0, '✦': 0, '✧': 0, '★': 0, '◎': 0, '✓': 0, '⚕': 1, '⚘': 1}
+_CMAPS = {}
+
+
+def _sym_font(ch):
+    """Path of the repo symbol font that has `ch` (monochrome brand symbols), else None."""
+    for k, name in enumerate(_SYM_FONTS):
+        p = os.path.join(_REPO_FONTS, name)
+        if not os.path.exists(p):
+            continue
+        if p not in _CMAPS:
+            try:
+                from fontTools.ttLib import TTFont
+                _CMAPS[p] = set(TTFont(p).getBestCmap())
+            except Exception:
+                _CMAPS[p] = {ord(c) for c, i in _SYM_STATIC.items() if i == k}
+        if ord(ch) in _CMAPS[p]:
+            return p
+    return None
+
+
+def symbol(ch, size, color=None):
+    """A monochrome text symbol (✰ ⚕ ⛑ ⚘ …) as an RGBA image, drawn in the accent colour. None if no font has it."""
+    ch = (ch or '').replace('\ufe0e', '').replace('\ufe0f', '')
+    if len(ch) != 1 or ord(ch) < 0x2000:
+        return None
+    p = _sym_font(ch)
+    if not p:
+        return None
+    f = ImageFont.truetype(p, int(size * 1.15))
+    x0, y0, x1, y1 = f.getbbox(ch)
+    im = Image.new('RGBA', (x1 - x0 + 6, y1 - y0 + 6), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((3 - x0, 3 - y0), ch, font=f, fill=color or ACCENT)
+    r = size / max(im.size)
+    return im.resize((max(1, int(im.width * r)), max(1, int(im.height * r))), Image.LANCZOS)
+
+
+def symline(ty, text, size, color, sym_color=None, gap=None):
+    """One left-to-right line that mixes Vazirmatn text and repo symbol-font glyphs (e.g. «aiXhse | ⚕︎ ⛑︎ ⚘»)."""
+    text = text.replace('\ufe0e', '').replace('\ufe0f', '').replace('\u200f', '')
+    f = ty.font(size, True); gap = gap if gap is not None else max(4, size // 6)
+    parts, buf = [], ''
+    def flush():
+        nonlocal buf
+        if buf.strip():
+            x0, y0, x1, y1 = f.getbbox(buf.strip())
+            im = Image.new('RGBA', (x1 - x0 + 6, int(size * 1.5)), (0, 0, 0, 0))
+            ImageDraw.Draw(im).text((3 - x0, int(size * 0.2)), buf.strip(), font=f, fill=color)
+            parts.append(im)
+        buf = ''
+    for ch in text:
+        s = symbol(ch, int(size * 1.2), sym_color or color) if ord(ch) >= 0x2000 else None
+        if s is not None:
+            flush(); parts.append(s)
+        elif ch == ' ':
+            flush()
+        else:
+            buf += ch
+    flush()
+    if not parts:
+        return Image.new('RGBA', (1, 1), (0, 0, 0, 0))
+    h = max(p.height for p in parts)
+    out = Image.new('RGBA', (sum(p.width for p in parts) + gap * (len(parts) - 1), h), (0, 0, 0, 0))
+    x = 0
+    for p in parts:
+        out.alpha_composite(p, (x, (h - p.height) // 2)); x += p.width + gap
+    return out
+
+
+def has_symbols(text):
+    return any(ord(c) >= 0x2000 and _sym_font(c) for c in (text or '').replace('\ufe0e', '').replace('\ufe0f', ''))
+
 def emoji(ch, size):
     """Colour emoji as an RGBA image (Noto Color Emoji is a 109 px bitmap font, so draw then scale). None if unavailable."""
+    sym = symbol(ch, size)
+    if sym is not None:
+        return sym
     if not ch or not os.path.exists(EMOJI_FONT):
         return None
     try:
