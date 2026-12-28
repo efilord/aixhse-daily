@@ -1,0 +1,38 @@
+{
+ "type": "news",
+ "date": "2026-12-28",
+ "slot": "am",
+ "category": "enforcement",
+ "palette": "height",
+ "chip": "اجرای قانون · HSE (بریتانیا)",
+ "title": "جریمهٔ ۶۰۰ هزار پوندی پس از سقوط پیمانکار از گریتینگ معیوب سکو به درون مخزن خالی",
+ "stat": {
+  "value": "۶۰۰٬۰۰۰ £",
+  "label": "جریمه، به‌اضافهٔ ۸٬۴۷۲ پوند هزینهٔ دادرسی"
+ },
+ "points": [
+  "یک پیمانکار نظافت مخزن از گریتینگِ معیوبِ سکو حدود ۱۳ فوت (نزدیک ۴ متر) به کف بتنی مخزن افتاد و چند جای بدنش آسیب دید.",
+  "گیره‌های گوشهٔ گریتینگ نبود، دستور تعمیرِ ثبت‌شده از دسامبر ۲۰۲۳ انجام نشده بود و محل خراب هم محصور نشده بود.",
+  "درس عملی: هر عیبِ ثبت‌شده در کف‌پوش سکو را تا تعمیرِ کامل محصور کنید و بستن همهٔ گیره‌ها را در بازدیدهای دوره‌ای کنترل کنید."
+ ],
+ "source_label": "HSE بریتانیا · ۲۳ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE press release — United Utilities fined £600,000 after man fell into storage tank and raised alarm with smart watch",
+   "u": "https://press.hse.gov.uk/2026/12/23/united-utilities-fined-600000-after-man-fell-into-storage-tank-and-raised-alarm-with-smart-watch/",
+   "date": "2026-12-23",
+   "ok": true,
+   "note": "Incident 20 Sep 2024, wastewater treatment works, Widnes; contractor cleaning tanks fell ~13 ft through defective walkway grate into empty tank onto concrete; corner clips missing; work order raised Dec 2023 with no evidence of repair; area not cordoned; no quarterly checks; HSWA s.3(1); Warrington Magistrates 22 Dec 2026; fine £600,000 + costs £8,472."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Opened the HSE primary press release in this run; fine, costs, fall height, missing clips, Dec 2023 work order, no cordon and sentencing date checked against it. 13 ft ≈ 3.96 m. Company and person names omitted (house rule). Iranian searches (Persian) found no dated item within the 30-day window from an official source or two agencies, so none used."
+ },
+ "tags": [
+  "#کار_در_ارتفاع",
+  "#HSE_UK",
+  "#گریتینگ",
+  "#نگهداری_و_تعمیرات"
+ ]
+}
