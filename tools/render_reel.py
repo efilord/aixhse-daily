@@ -168,23 +168,23 @@ def scene_layout(sc, ty, lang, digits):
             else: row.alpha_composite(ck, (0, 8)); row.alpha_composite(tb, (110, 10))
             stack += [(row, 0.45 + i * 0.55)]
     elif t == 'brand':
-        q = icon('badge', 190, COLORS['mandatory']); qd = ImageDraw.Draw(q)
-        qd.text((95, 92), '؟' if ty.kw else '?', font=ty.font(130, True), fill=WHITE, anchor='mm', **ty.kw)
+        q = icon('badge', 160, COLORS['mandatory']); qd = ImageDraw.Draw(q)
+        qd.text((80, 78), '؟' if ty.kw else '?', font=ty.font(110, True), fill=WHITE, anchor='mm', **ty.kw)
         stack += [(q, 0.0), (ty.block(fx(sc.get('title', 'سؤال ایمنی داری؟')), 96, True, FG), 0.15)]
-        hp = pill(ty, sc.get('handle', '@aiXhsebot'), 76, WHITE, COLORS['mandatory'], COLORS['warning'])
-        stack += [(flank(hp, sc.get('handle_emoji', ''), 96), 0.45)]
+        hp = pill(ty, sc.get('handle', '@aiXhsebot'), 88, WHITE, COLORS['mandatory'], COLORS['warning'])
+        stack += [(flank(hp, sc.get('handle_emoji', ''), 108), 0.45)]
         if sc.get('subtitle'):
-            sub = ty.block(fx(sc['subtitle']), 54, True, ink(COLORS['warning']), maxw=SAFE['x1'] - SAFE['x0'] - 120)
+            sub = ty.block(fx(sc['subtitle']), 64, True, ink(COLORS['warning']), maxw=SAFE['x1'] - SAFE['x0'] - 60)
             stack += [(lead(sub, sc.get('subtitle_emoji', ''), 64, rtl=bool(ty.kw)), 0.75)]
         if sc.get('site_intro'):
             if has_symbols(sc['site_intro']):
-                stack += [(symline(ty, sc['site_intro'], 56, FG, ink(COLORS['warning'])), 0.95)]
+                stack += [(symline(ty, sc['site_intro'], 76, FG, ink(COLORS['warning'])), 0.95)]
             else:
                 si = ty.block(fx(sc['site_intro']), 50, True, FG, maxw=SAFE['x1'] - SAFE['x0'] - 160)
                 se = sc.get('site_intro_emoji') or ['', '']
                 stack += [(ends(si, se[0], se[1], 60, rtl=bool(ty.kw)), 0.95)]
         stack += [(pill(ty, sc.get('site', 'https://aiXhse.ir'), 62, WHITE, COLORS['safe'], None), 1.1)]
-        sg = slogan(sc.get('slogan', ''), 42, ink(COLORS['warning']))
+        sg = slogan(sc.get('slogan', ''), 48, ink(COLORS['warning']))
         if sg is not None:
             if sg.width > SAFE['x1'] - SAFE['x0']: sg = sg.resize((SAFE['x1'] - SAFE['x0'], int(sg.height * (SAFE['x1'] - SAFE['x0']) / sg.width)), Image.LANCZOS)
             stack += [(sg, 1.3)]

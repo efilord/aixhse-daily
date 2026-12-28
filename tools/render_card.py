@@ -47,11 +47,11 @@ def base(acc):
 
 def footer(ty, b):
     """CTA panel, two columns: bot (tagline + 🎖️handle🎖️) on the right, site (intro + URL) on the left."""
-    oi = b['on_image']; pw = CW; pad = 26; colw = (pw - 3 * pad) // 2
-    tag = rr.lead(ty.block(oi['cta_line'], 30, True, COLORS['warning'], maxw=colw - 50), oi.get('tagline_emoji', ''), 38, rtl=True)
-    hp = rr.flank(rr.pill(ty, b['bot_handle'], 44, WHITE, COLORS['mandatory'], COLORS['warning'], padx=28, pady=10), oi.get('handle_emoji', ''), 50, gap=10)
+    oi = b['on_image']; pw = CW; pad = 18; colw = (pw - 3 * pad) // 2
+    tag = rr.lead(ty.block(oi['cta_line'], 34, True, COLORS['warning'], maxw=colw - 20), oi.get('tagline_emoji', ''), 38, rtl=True)
+    hp = rr.flank(rr.pill(ty, b['bot_handle'], 48, WHITE, COLORS['mandatory'], COLORS['warning'], padx=26, pady=10), oi.get('handle_emoji', ''), 58, gap=10)
     se = oi.get('site_intro_emoji') or ['', '']
-    intro = (rr.symline(ty, oi['site_intro'], 34, WHITE, COLORS['warning']) if rr.has_symbols(oi.get('site_intro', ''))
+    intro = (rr.symline(ty, oi['site_intro'], 46, WHITE, COLORS['warning']) if rr.has_symbols(oi.get('site_intro', ''))
              else rr.ends(ty.block(oi.get('site_intro', ''), 30, True, WHITE, maxw=colw - 90), se[0], se[1], 38, rtl=True))
     sp = rr.pill(ty, b['site'], 38, WHITE, COLORS['safe'], None, padx=26, pady=10)
     cols = []
@@ -63,9 +63,9 @@ def footer(ty, b):
                 else: bot = im2
         cols.append((top, bot))
     toph = max(c[0].height for c in cols); both = max(c[1].height for c in cols)
-    sg = rr.slogan(b.get('slogan', {}).get('text', ''), 28, COLORS['warning'])   # owner slogan, sits on the frame like a legend
+    sg = rr.slogan(b.get('slogan', {}).get('text', ''), 30, COLORS['warning'])   # owner slogan, sits on the frame like a legend
     top0 = (sg.height // 2) if sg is not None else 0
-    ph = pad + toph + 18 + both + pad
+    ph = pad + toph + 12 + both + pad
     p = Image.new('RGBA', (pw, ph + top0), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
     d.rounded_rectangle([0, top0, pw - 1, top0 + ph - 1], radius=34, fill=(12, 12, 12, 245), outline=COLORS['warning'], width=5)
     d.line([(pw // 2, top0 + pad), (pw // 2, top0 + ph - pad)], fill=(60, 60, 60), width=2)
@@ -76,7 +76,7 @@ def footer(ty, b):
     for k, (top, bot) in enumerate(cols):
         x0 = pw - pad - colw if k == 0 else pad
         p.alpha_composite(top, (x0 + (colw - top.width) // 2, top0 + pad + (toph - top.height) // 2))
-        p.alpha_composite(bot, (x0 + (colw - bot.width) // 2, top0 + pad + toph + 18 + (both - bot.height) // 2))
+        p.alpha_composite(bot, (x0 + (colw - bot.width) // 2, top0 + pad + toph + 12 + (both - bot.height) // 2))
     return p
 
 
@@ -108,9 +108,9 @@ def render_news(draft, out, theme=None):
     d = dt.date.fromisoformat(draft['date'])
     im = base(acc)
     im.paste(hd := header(ty, draft.get('kicker') or 'خبر روز HSE', acc, on(acc), fa_date(d)), (M, 46), hd)
-    foot = footer(ty, b); fy = H - 22 - 26 - foot.height
+    foot = footer(ty, b); fy = H - 22 - 18 - foot.height
     im.paste(foot, (M, fy), foot)
-    top, bottom = 160, fy - 26
+    top, bottom = 160, fy - 18
     for tsize, bsize in [(66, 40), (60, 38), (56, 36), (52, 34), (48, 32)]:
         items = []
         chip = side_block(ty, fa(draft['chip']), 34, True, ink, CW)
@@ -156,9 +156,9 @@ def render_quiz(draft, out, theme=None):
     d = dt.date.fromisoformat(draft['date'])
     im = base(acc)
     im.paste(hd := header(ty, draft.get('kicker') or ('آزمونک جمعه' if d.weekday() == 4 else 'آزمونک HSE'), acc, on(acc), fa_date(d)), (M, 46), hd)
-    foot = footer(ty, b); fy = H - 22 - 26 - foot.height
+    foot = footer(ty, b); fy = H - 22 - 18 - foot.height
     im.paste(foot, (M, fy), foot)
-    top, bottom = 160, fy - 26
+    top, bottom = 160, fy - 18
     for qsize, osize in [(58, 40), (54, 38), (50, 36), (46, 34)]:
         items = [(side_block(ty, fa(draft.get('chip', 'سؤال تخصصی این هفته')), 34, True, rr.ink(acc), CW), 14),
                  (side_block(ty, fa(draft['question']), qsize, True, FG, CW), 30)]
