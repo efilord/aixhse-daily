@@ -1,0 +1,128 @@
+{
+ "type": "reel",
+ "date": "2026-12-28",
+ "slot": "pm",
+ "topic_id": "f-bonding",
+ "palette": "fire",
+ "topic": "اتصال هم پتانسیل و زمین هنگام انتقال مایعات قابل اشتعال",
+ "series": "دوشنبه های آتش و انفجار",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "الکتریسیتهٔ ساکن",
+    "title": "ریختن مایع قابل اشتعال، بار ساکن الکتریکی می سازد.",
+    "subtitle": "بدون اتصال فلزی، این بار جرقه می زند.",
+    "icon": "warning",
+    "color": "warning",
+    "dur": 6.8
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "در اتصال هم پتانسیل (Bonding)، دو ظرف با سیم فلزی به هم وصل می شوند.",
+    "body": "در اتصال به زمین (Grounding)، ظرف به زمین وصل می شود.",
+    "dur": 8.8
+   },
+   {
+    "type": "stat",
+    "value": "۳۷٫۸ درجه",
+    "label": "OSHA اتصال نازل و ظرف را برای مایعات با نقطهٔ اشتعال زیر این دمای سلسیوس الزامی کرده است.",
+    "source": "OSHA 1910.106(e)(6)(ii) · آمریکا",
+    "dur": 7.6
+   },
+   {
+    "type": "point",
+    "index": 2,
+    "title": "سیم اتصال تانکر پیش از باز کردن درپوش وصل می شود.",
+    "body": "سیم تا بسته شدن درپوش ها وصل می ماند.",
+    "color": "mandatory",
+    "dur": 7.4
+   },
+   {
+    "type": "point",
+    "index": 3,
+    "title": "تانکری که بخار محمولهٔ فرار قبلی را دارد، باید متصل شود.",
+    "body": "این قاعده برای بار کم فرار هم برقرار است.",
+    "color": "warning",
+    "dur": 7.4
+   },
+   {
+    "type": "stat",
+    "value": "۱۰ اهم",
+    "label": "مقاومت معمول یک اتصال سالم با سیم مسی است؛ برای فولاد ضدزنگ تا ۲۵ اهم.",
+    "source": "NFPA 77 A.3.3.2 · آمریکا",
+    "dur": 6.4
+   },
+   {
+    "type": "dodont",
+    "dont": "مایع را از بالای دریچهٔ باز آزادانه در مخزن نریز.",
+    "do": "لولهٔ پرکن را تا نزدیک کف مخزن ببر.",
+    "dur": 6.4
+   },
+   {
+    "type": "cta",
+    "title": "پیش از هر انتقال، سیم و گیرهٔ اتصال را بررسی کن.",
+    "subtitle": "برای همکار انباردار بفرست.",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 6.2
+   }
+  ]
+ },
+ "caption": {
+  "hook": "ریختن مایع قابل اشتعال بار الکتریسیتهٔ ساکن می سازد؛ اتصال هم پتانسیل و زمین جلوی جرقه را می گیرد.",
+  "lines": [
+   "OSHA 1910.106(e)(6)(ii) (آمریکا): مایعات دستهٔ ۱ و ۲، و دستهٔ ۳ با نقطهٔ اشتعال زیر ۳۷٫۸ °C، فقط وقتی در ظرف ریخته می شوند که نازل و ظرف به هم متصل الکتریکی باشند.",
+   "OSHA 1910.106(f)(3)(iv): در بارگیری تانکر از دریچهٔ باز، سیم اتصال پیش از باز کردن درپوش وصل و تا بستن آن وصل می ماند؛ مخزن دارای بخار محمولهٔ فرار قبلی هم مشمول است؛ لولهٔ پرکن تا نزدیک کف می رود.",
+   "NFPA 77 (بند A.3.3.2): مقاومت معمول اتصال تا ۱۰ اهم برای سیم مسی و ۲۵ اهم برای فولاد ضدزنگ است؛ مقاومت بیشتر نشانهٔ ناپیوستگی مسیر فلزی است."
+  ],
+  "cta": "پیش از هر انتقال، سیم و گیرهٔ اتصال را بررسی کن."
+ },
+ "sources": [
+  {
+   "t": "OSHA 29 CFR 1910.106 Flammable liquids (page 1)",
+   "u": "https://osha.gov/laws-regs/regulations/standardnumber/1910/1910.106",
+   "ok": true,
+   "note": "(a)(19) categories; (e)(6)(ii) nozzle and container electrically interconnected for Cat 1/2 and Cat 3 <100F, floorplate or bond wire complies; (f)(3)(iv)(a)-(e) bonding at open-dome tank vehicle loading, attach before domes raised, previous volatile cargo, downspout near bottom; (f)(3)(v) stray currents, bond pipe to rail"
+  },
+  {
+   "t": "OSHA 29 CFR 1910.106 Flammable liquids (page 2)",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.106_2",
+   "ok": true,
+   "note": "(h)(7)(i)(b) same interconnection rule in processing plants"
+  },
+  {
+   "t": "Newson Gale: Industry standards and guidelines (NFPA 77 2024, IEC TS 60079-32-1)",
+   "u": "https://newson-gale.com/static-electricity/industry-standards-guidelines/",
+   "ok": true,
+   "note": "NFPA 77 A.3.3.2: resistance not exceeding 10 ohms copper / 25 ohms stainless or other metals typical; higher could indicate lack of mechanical integrity; IEC TS 60079-32-1 13.4.1 <10 ohm"
+  },
+  {
+   "t": "Safety Engineering: 1 megohm vs 10 or 25 ohms",
+   "u": "https://safteng.net/tag/ohms/",
+   "ok": true,
+   "note": "second source: NFPA 77 10 or 25 ohms or less depending on metal"
+  },
+  {
+   "t": "University of Minnesota HSRM: Grounding and Bonding - Flammables",
+   "u": "https://hsrm.umn.edu/sites/hsrm.umn.edu/files/2021-10/fs_grounding_bonding_-_flammables_dec_19_2019_as_new_wpslrs.pdf",
+   "ok": true,
+   "note": "bonding = connect two containers with metal wire; grounding = connect source container to ground"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "OSHA text opened in this run (both pages, current Category wording). NFPA 77 primary text is paywalled: the 10/25 ohm value is confirmed by two independent sources (Newson Gale quoting A.3.3.2 of the 2024 edition, Safety Engineering), and labelled US. Dropped: 1 megohm figure (not attributed to NFPA 77 clause in sources), minimum ignition energies, paint/rust clamp advice and relaxation times (not verified in this run). Jurisdiction labelled US."
+ },
+ "tags": [
+  "#الکتریسیته_ساکن",
+  "#Bonding",
+  "#Grounding",
+  "#مایعات_قابل_اشتعال",
+  "#OSHA",
+  "#NFPA77",
+  "#HSE"
+ ]
+}
