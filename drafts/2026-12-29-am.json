@@ -1,0 +1,35 @@
+{
+ "type": "news",
+ "date": "2026-12-29",
+ "slot": "am",
+ "category": "regulation",
+ "palette": "fire",
+ "chip": "مقررات · WorkSafeBC (کانادا)",
+ "title": "الزام‌های تازهٔ گرد و غبار قابل‌احتراق در بریتیش‌کلمبیای کانادا از ۴ ژانویهٔ ۲۰۲۷ اجرا می‌شود",
+ "points": [
+  "WorkSafeBC بخش ۶ آیین‌نامهٔ ایمنی و بهداشت کار را اصلاح کرد تا کارفرما خطر گرد و غبار قابل‌احتراق را شناسایی، ارزیابی و کنترل کند.",
+  "کارفرما باید ارزیابی کتبی ریسک احتراق را با یک فرد صلاحیت‌دار و برنامهٔ کتبی بازرسی، کنترل ریسک و واکنش اضطراری تهیه کند.",
+  "گام اول این است که معلوم کنید گرد و غبار کارگاه قابل‌احتراق است یا نه؛ سپس کارگران و سرپرستانِ در معرض خطر را آموزش دهید."
+ ],
+ "source_label": "WorkSafeBC · ۱۵ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "WorkSafeBC news release — New safety requirements for combustible dusts take effect Jan. 4, 2027",
+   "u": "https://www.worksafebc.com/en/about-us/news-events/news-releases/2026/December/new-safety-requirements-for-combustible-dusts-take-effect-jan-4-2027",
+   "date": "2026-12-15",
+   "ok": true,
+   "note": "Published Dec 15, 2026; amendments to OHS Regulation take effect Jan 4, 2027; three requirements: written combustion risk assessment developed with a qualified person; written combustible dusts management program covering inspection, risk control and emergency response; instruction and training for workers and supervisors. Employers first determine whether dust is combustible and poses a foreseeable risk."
+  },
+  {
+   "t": "WorkSafeBC — Regulatory changes backgrounder: combustible dusts",
+   "u": "https://www.worksafebc.com/resources/law-policy/act-amendments/regulatory-changes-backgrounder-combustible-dusts?lang=en",
+   "ok": true,
+   "note": "Confirms amendments are to Part 6 of the OHS Regulation, effective January 4, 2027."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Opened both WorkSafeBC primary pages in this run; publication date, effective date, Part 6 and the three requirements checked. No numeric thresholds stated on the pages, so no stat used. Iranian searches (Persian): results were news agencies/secondary outlets; mehrnews.com and jamejamonline.ir could not be opened from the cloud (robots unreachable), so no Iranian item could be verified."
+ },
+ "tags": ["#گرد_و_غبار_قابل_احتراق", "#WorkSafeBC", "#انفجار_غبار", "#مقررات"]
+}
