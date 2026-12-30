@@ -1,0 +1,38 @@
+{
+ "type": "news",
+ "date": "2026-12-30",
+ "slot": "am",
+ "category": "enforcement",
+ "palette": "transport",
+ "chip": "اجرای قانون · HSE (بریتانیا)",
+ "title": "واژگونی مرگبار کامیون در پروژهٔ جاده‌ای انگلستان: کارفرما به‌خاطر نبودِ مدیریت ترافیک جریمه شد",
+ "stat": {
+  "value": "۱۲۰٬۰۰۰ پوند",
+  "label": "جریمهٔ نقدی که دادگاه تعیین کرد"
+ },
+ "points": [
+  "کامیون مصالح در جادهٔ باریک دنده‌عقب می‌رفت؛ چرخ عقب از لبه بیرون رفت و کامیون روی راننده واژگون شد.",
+  "به گفتهٔ HSE، خطر مانور خودروها ارزیابی نشده بود و برای تحویل مصالح برنامهٔ مدیریت ترافیک وجود نداشت.",
+  "پیش از هر تحویل مصالح، مسیر ورود، محل تخلیه و دنده‌عقب را برنامه‌ریزی و کنترل کنید."
+ ],
+ "source_label": "HSE · ۲۲ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "HSE press release — Lancashire County Council fined after tipper truck overturns and kills driver",
+   "u": "https://press.hse.gov.uk/2026/12/22/lancashire-county-council-fined-after-tipper-truck-overturns-and-kills-driver/",
+   "date": "2026-12-22",
+   "ok": true,
+   "note": "Published 22 Dec 2026. Incident 26 Jul 2022, narrow rural road; tipper reversing, rear wheel left road edge, driver got out, truck overturned onto him. HSE: no suitable arrangements to manage vehicle movements, risks of manoeuvres not adequately assessed, no traffic management. HSWA 1974 s2(1), s3(1); guilty plea; Warrington Magistrates' Court 22 Dec 2026; fine £120,000 plus £10,165 costs. Inspector: traffic management cannot be treated as an afterthought."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Opened the HSE primary press release in this run; dates, mechanism, findings, legal sections and the £120,000 fine checked. Organisation and person names left out of the card (no blame). HSG136 PDF could not be opened this run, so no extra guidance claims were added. Iranian search: results were news agencies only; mehrnews.com could not be opened from the cloud (robots unreachable)."
+ },
+ "tags": [
+  "#ایمنی_حمل_و_نقل_کارگاهی",
+  "#مدیریت_ترافیک",
+  "#دنده_عقب",
+  "#HSE"
+ ]
+}
