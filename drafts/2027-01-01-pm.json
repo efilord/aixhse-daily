@@ -1,0 +1,48 @@
+{
+ "type": "quiz",
+ "date": "2027-01-01",
+ "slot": "pm",
+ "qid": "20270101",
+ "topic_id": "quiz-20270101",
+ "palette": "chemical",
+ "question": "کارگری در ورود به چاهک فاضلاب بوی تخم‌مرغ گندیده (گاز H2S) را حس کرد و چند دقیقه بعد بو قطع شد. درست‌ترین برداشت کدام است؟",
+ "options": [
+  "گاز پراکنده شده و غلظت آن به زیر آستانهٔ بو رسیده است.",
+  "گاز H2S از هوا سبک‌تر است و به بالای فضا رفته است.",
+  "شاید خستگی بویایی رخ داده و غلظت بالاست؛ فوراً با گازسنج بسنجید.",
+  "بدن به گاز عادت کرده و ادامهٔ کار بی‌خطر است."
+ ],
+ "correct": 2,
+ "explain": "پاسخ: گزینهٔ «ج». طبق OSHA آمریکا، در غلظت ۱۰۰ ppm حس بویایی پس از ۲ تا ۱۵ دقیقه از کار می‌افتد (خستگی بویایی) و در غلظت‌های بالاتر این اتفاق می‌تواند فوری باشد؛ یعنی گاز هنوز هست ولی شما بوی آن را حس نمی‌کنید. NIOSH همین ۱۰۰ ppm را IDLH (فوراً خطرناک برای جان و سلامت) می‌داند. گزینهٔ «الف» وسوسه‌انگیز است، اما قطع شدن بو هیچ چیزی دربارهٔ غلظت نمی‌گوید. گزینهٔ «ب» غلط است: چگالی نسبی H2S برابر ۱٫۱۹ است و گاز در نقاط پایین جمع می‌شود. توصیهٔ OSHA: به بویایی تکیه نکنید؛ هوا را پیش از ورود از بیرون و در طول کار پیوسته بسنجید.",
+ "source_label": "OSHA · NIOSH Pocket Guide (آمریکا)",
+ "sources": [
+  {
+   "t": "OSHA Safety and Health Topics: Hydrogen Sulfide — Hazards",
+   "u": "https://www.osha.gov/hydrogen-sulfide/hazards",
+   "ok": true,
+   "note": "100 ppm: loss of smell after 2-15 minutes (olfactory fatigue); 100-150 ppm: olfactory fatigue or paralysis"
+  },
+  {
+   "t": "OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure",
+   "u": "https://osha.gov/hydrogen-sulfide/evaluating-controlling-exposure",
+   "ok": true,
+   "note": "DO NOT rely on your sense of smell; at high concentrations loss of smell can be instant; test from outside before entering and continuously during work"
+  },
+  {
+   "t": "NIOSH Pocket Guide: Hydrogen sulfide",
+   "u": "https://www.cdc.gov/niosh/npg/npgd0337.html",
+   "ok": true,
+   "note": "IDLH 100 ppm; RgasD 1.19"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Built on the 2026-12-29 reel topic (c-h2s). All three sources re-opened in this run (WebSearch then WebFetch); numbers verbatim. 'Collects in low points' stated as practice from RgasD 1.19. Jurisdiction labelled US."
+ },
+ "tags": [
+  "#آزمونک_جمعه",
+  "#H2S",
+  "#فضای_بسته",
+  "#خستگی_بویایی"
+ ]
+}
