@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "key": "2026-12-30-pm",
+ "date": "2026-12-30",
+ "slot": "pm",
+ "type": "reel",
+ "media": {
+  "kind": "video",
+  "file": "reel.mp4",
+  "cover": "cover.png",
+  "thumb": "thumb.jpg",
+  "duration": 62,
+  "width": 1080,
+  "height": 1920
+ },
+ "caption": "▷ آموزش تخصصی HSE | چهارشنبه های بالابری\n\nظرفیت جرثقیل با شعاع بار عوض می شود؛ وزن بار به تنهایی کافی نیست.\n\n✓ شعاع بار یعنی فاصلهٔ افقی محور چرخش تا مرکز ثقل بار آزادانه آویزان. در جدول بار نمونهٔ Manitowoc ۱۲۰۰۰، ظرفیت ها از ۷۵ درصد بار واژگونی بیشتر نیستند و جرثقیل باید روی زمین سفت تا ۱ درصد تراز باشد.\n✓ وزن قلاب، بلوک قلاب، اسلینگ ها و دیگر وسایل زیر قرقرهٔ سر بوم جزو بار است و از ظرفیت جدول کم می شود. در شعاعی که در جدول نیامده لیفت نکنید.\n✓ OSHA 1926.1417 (آمریکا): کار بیش از ظرفیت مجاز ممنوع است؛ اپراتور وزن بار را از منبع معتبر یا با نشانگر بار کنترل می کند و اگر بار بیش از ۷۵٪ ظرفیت در دورترین شعاع لیفت باشد، تا تأیید وزن ادامه نمی دهد. جدول بار باید در کابین باشد.\n\nپیش از هر لیفت، ظرفیت را در دورترین شعاع مسیر بار از جدول بخوانید.\n\n━━━━━━━━━━━━\nhttps://aiXhse.ir\nhttps://ble.ir/aiXhsebot\n𐎶𐎹𐎠𐎿𐎠𐎹𐏐𐏀𐎡𐏐𐎠𐎸𐎢𐎧𐎫𐎴𐏐𐎹𐎡𐎣𐏐𐏀𐎶𐎠𐎴\n↑ این پیام را برای همکار ایمنی خودت بفرست\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #آموزش_ایمنی #جرثقیل\n\n✰ @aiXhsebot ✰\nاولین و قویترین دستیار هوشمند HSE در ایران.\n‏aiXhse | ⚕︎ ⛑︎ ⚘",
+ "buttons": [
+  [
+   {
+    "text": "◎ سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/aiXhsebot?start=reel_20261230pm"
+   }
+  ],
+  [
+   {
+    "text": "⊕ aiXhse.ir | ⚕︎ ⛑︎ ⚘",
+    "url": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261230_pm&utm_content=reel"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261230_pm&utm_content=reel",
+  "bot": "https://ble.ir/aiXhsebot?start=reel_20261230pm",
+  "start_param": "reel_20261230pm"
+ },
+ "admin_summary": "خواندن جدول بار جرثقیل: شعاع، نه وزن",
+ "sources": [
+  {
+   "t": "OSHA 29 CFR 1926.1417 — Operation (cranes and derricks in construction)",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417"
+  },
+  {
+   "t": "Manitowoc 12000-1 crawler crane load chart (14S9341R03)",
+   "u": "https://www.manitowoc.com/media/1679/download"
+  }
+ ],
+ "theme": {
+  "mode": "light",
+  "palette": "machinery"
+ },
+ "generated_at": "2026-12-30T13:22:50+00:00"
+}

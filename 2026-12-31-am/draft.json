@@ -1,0 +1,45 @@
+{
+ "type": "news",
+ "date": "2026-12-31",
+ "slot": "am",
+ "category": "regulation",
+ "palette": "health",
+ "chip": "مقررات · OSHA (آمریکا)",
+ "title": "OSHA آزمون فیت کوتاه‌تری را برای ماسک‌های تنفسی الاستومری پیشنهاد داد",
+ "stat": {
+  "value": "۲۶ فوریهٔ ۲۰۲۷",
+  "label": "آخرین مهلت ارسال نظر دربارهٔ این پیشنهاد"
+ },
+ "points": [
+  "روش پیشنهادی آزمون فیت کمّی با فشار منفی کنترل‌شده (CNP) است و دو انتظار ۳۰ ثانیه‌ای اول آزمون را حذف می‌کند.",
+  "این روش جایگزین روش‌های فعلی نمی‌شود و حد قبولی همان است: ضریب فیت ۱۰۰ برای نیم‌صورت و ۵۰۰ برای تمام‌صورت.",
+  "این فقط پیش‌نویس است؛ تا تصویب نهایی، آزمون فیت را با روش‌های فعلی پیوست A انجام دهید."
+ ],
+ "source_label": "OSHA · Federal Register · ۲۸ دسامبر ۲۰۲۶",
+ "sources": [
+  {
+   "t": "Federal Register 91 FR 86093 — Additional Controlled Negative Pressure REDON Fit Testing Protocol for the Respiratory Protection Standard (proposed rule)",
+   "u": "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard",
+   "date": "2026-12-28",
+   "ok": true,
+   "note": "Proposed rule; request for comments, published 28 Dec 2026, 91 FR 86093, docket OSHA-2026-0199, RIN 1218-AD46. Adds an optional shortened CNP REDON quantitative fit test protocol to Appendix A of 29 CFR 1910.134, not replacing existing protocols. Removes the 30-second wait periods before the first two exercises (facing forward, bending over); second redonning optional (brief-REDON). Studies on elastomeric half-mask and full-facepiece respirators. Pass: fit factor 100 half-mask, 500 full-facepiece. Comments due 26 Feb 2027 via regulations.gov. Requested by an applicant in 2022 based on two peer-reviewed studies."
+  },
+  {
+   "t": "OSHA — Federal Registers, publication date current year",
+   "u": "https://www.osha.gov/laws-regs%2Ffederalregister%2Fpublicationdate%2Fcurrentyear",
+   "date": "2026-12-28",
+   "ok": true,
+   "note": "OSHA's own list shows the 12/28/2026 entry 91 FR 86093-86109 for this fit testing protocol."
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Opened the Federal Register primary document twice in this run and OSHA's own Federal Register list; status (proposed, not final), dates, comment deadline, docket, scope, removed waits and pass fit factors checked. Applicant company name left out. Iranian search ran: results were news agencies (mehrnews, jamejamonline) that could not be opened from the cloud (robots unreachable), so no Iranian item could be verified."
+ },
+ "tags": [
+  "#حفاظت_تنفسی",
+  "#آزمون_فیت",
+  "#OSHA",
+  "#1910_134"
+ ]
+}

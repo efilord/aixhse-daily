@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "key": "2026-12-31-pm",
+ "date": "2026-12-31",
+ "slot": "pm",
+ "type": "reel",
+ "media": {
+  "kind": "video",
+  "file": "reel.mp4",
+  "cover": "cover.png",
+  "thumb": "thumb.jpg",
+  "duration": 60,
+  "width": 1080,
+  "height": 1920
+ },
+ "caption": "▷ آموزش تخصصی HSE | پنجشنبه های بهداشت حرفه ای\n\nمعادلهٔ بلند کردن NIOSH (آمریکا): حد وزن توصیه شده از ۲۳ کیلوگرم شروع می شود و با هر شرایط نامطلوب کم می شود.\n\n✓ حد وزن توصیه شده (RWL) = ۲۳ کیلوگرم × شش ضریب (افقی، عمودی، جابه جایی، چرخش، تکرار، گرفتن). ضریب افقی = ۲۵ ÷ فاصلهٔ افقی به سانتی متر، از وسط خط بین قوزک های داخلی پا تا زیر دست ها.\n✓ در ۵۰ سانتی متر ضریب افقی ۰٫۵ است. بالای ۶۳ سانتی متر، یا چرخش بیش از ۱۳۵ درجه، حد وزن صفر می شود.\n✓ شاخص بلند کردن (LI) = وزن بار ÷ RWL. بالای ۱ خطر کمردرد برای بخشی از کارگران بیشتر است؛ بالای ۳ تقریباً همه در خطر بیشترند. با جاگذاری دقیق در مقصد، RWL را در مبدأ و مقصد حساب کنید و عدد کمتر را بگیرید.\n\nدر ارزیابی کار دستی، هدف را LI یک یا کمتر بگذارید.\n\n━━━━━━━━━━━━\nhttps://aiXhse.ir\nhttps://ble.ir/aiXhsebot\n𐎶𐎹𐎠𐎿𐎠𐎹𐏐𐏀𐎡𐏐𐎠𐎸𐎢𐎧𐎫𐎴𐏐𐎹𐎡𐎣𐏐𐏀𐎶𐎠𐎴\n↑ این پیام را برای همکار ایمنی خودت بفرست\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #آموزش_ایمنی #ارگونومی #حمل_دستی_بار #NIOSH\n\n✰ @aiXhsebot ✰\nاولین و قویترین دستیار هوشمند HSE در ایران.\n‏aiXhse | ⚕︎ ⛑︎ ⚘",
+ "buttons": [
+  [
+   {
+    "text": "◎ سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/aiXhsebot?start=reel_20261231pm"
+   }
+  ],
+  [
+   {
+    "text": "⊕ aiXhse.ir | ⚕︎ ⛑︎ ⚘",
+    "url": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261231_pm&utm_content=reel"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261231_pm&utm_content=reel",
+  "bot": "https://ble.ir/aiXhsebot?start=reel_20261231pm",
+  "start_param": "reel_20261231pm"
+ },
+ "admin_summary": "معادلهٔ بلند کردن NIOSH و حد وزن توصیه شده",
+ "sources": [
+  {
+   "t": "NIOSH Applications Manual for the Revised NIOSH Lifting Equation, Pub. 94-110 (revised September 2021)",
+   "u": "https://stacks.cdc.gov/view/cdc/110725/cdc_110725_DS1.pdf"
+  },
+  {
+   "t": "CDC/NIOSH publication page 94-110 (Revised September 2021)",
+   "u": "https://cdc.gov/niosh/publications/numbered/94-110.html"
+  }
+ ],
+ "theme": {
+  "mode": "dark",
+  "palette": "health"
+ },
+ "generated_at": "2026-12-31T13:22:32+00:00"
+}

@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "key": "2026-12-30-am",
+ "date": "2026-12-30",
+ "slot": "am",
+ "type": "news",
+ "media": {
+  "kind": "photo",
+  "file": "card.png"
+ },
+ "caption": "❒ خبر روز HSE | چهارشنبه ۹ دی ۱۴۰۵\n\nواژگونی مرگبار کامیون در پروژهٔ جاده‌ای انگلستان: کارفرما به‌خاطر نبودِ مدیریت ترافیک جریمه شد\n\n▫️ کامیون مصالح در جادهٔ باریک دنده‌عقب می‌رفت؛ چرخ عقب از لبه بیرون رفت و کامیون روی راننده واژگون شد.\n▫️ به گفتهٔ HSE، خطر مانور خودروها ارزیابی نشده بود و برای تحویل مصالح برنامهٔ مدیریت ترافیک وجود نداشت.\n▫️ پیش از هر تحویل مصالح، مسیر ورود، محل تخلیه و دنده‌عقب را برنامه‌ریزی و کنترل کنید.\n\n⌕ منبع: HSE · ۲۲ دسامبر ۲۰۲۶\nhttps://press.hse.gov.uk/2026/12/22/lancashire-county-council-fined-after-tipper-truck-overturns-and-kills-driver/\n━━━━━━━━━━━━\nhttps://aiXhse.ir\nhttps://ble.ir/aiXhsebot\n𐎶𐎹𐎠𐎿𐎠𐎹𐏐𐏀𐎡𐏐𐎠𐎸𐎢𐎧𐎫𐎴𐏐𐎹𐎡𐎣𐏐𐏀𐎶𐎠𐎴\n↑ این پیام را برای همکار ایمنی خودت بفرست\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #خبر_HSE #ایمنی_حمل_و_نقل_کارگاهی #مدیریت_ترافیک #دنده_عقب\n\n✰ @aiXhsebot ✰\nاولین و قویترین دستیار هوشمند HSE در ایران.\n‏aiXhse | ⚕︎ ⛑︎ ⚘",
+ "buttons": [
+  [
+   {
+    "text": "◎ سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/aiXhsebot?start=news_20261230am"
+   }
+  ],
+  [
+   {
+    "text": "⊕ aiXhse.ir | ⚕︎ ⛑︎ ⚘",
+    "url": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261230_am&utm_content=news"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261230_am&utm_content=news",
+  "bot": "https://ble.ir/aiXhsebot?start=news_20261230am",
+  "start_param": "news_20261230am"
+ },
+ "admin_summary": "واژگونی مرگبار کامیون در پروژهٔ جاده‌ای انگلستان: کارفرما به‌خاطر نبودِ مدیریت ترافیک جریمه شد",
+ "sources": [
+  {
+   "t": "HSE press release — Lancashire County Council fined after tipper truck overturns and kills driver",
+   "u": "https://press.hse.gov.uk/2026/12/22/lancashire-county-council-fined-after-tipper-truck-overturns-and-kills-driver/"
+  }
+ ],
+ "theme": {
+  "mode": "light",
+  "palette": "transport"
+ },
+ "generated_at": "2026-12-30T02:21:03+00:00"
+}

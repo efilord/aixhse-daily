@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "key": "2026-12-29-pm",
+ "date": "2026-12-29",
+ "slot": "pm",
+ "type": "reel",
+ "media": {
+  "kind": "video",
+  "file": "reel.mp4",
+  "cover": "cover.png",
+  "thumb": "thumb.jpg",
+  "duration": 60,
+  "width": 1080,
+  "height": 1920
+ },
+ "caption": "▷ آموزش تخصصی HSE | سه‌شنبه‌های فضای بسته\n\nقطع شدن بوی تخم‌مرغ گندیده یعنی خستگی بویایی، نه رفتن گاز H2S.\n\n✓ OSHA (آمریکا): در ۱۰۰ ppm، حس بویایی پس از ۲ تا ۱۵ دقیقه از بین می‌رود؛ OSHA تأکید می‌کند به حس بویایی برای تشخیص H2S اعتماد نکنید.\n✓ NIOSH (آمریکا): IDLH برابر ۱۰۰ ppm، REL سقف ۱۰ ppm (۱۰ دقیقه)، چگالی نسبی گاز ۱٫۱۹ و حد پایین انفجار ۴٪.\n✓ OSHA 1910.1000 جدول Z-2 (آمریکا): سقف ۲۰ ppm؛ اوج تا ۵۰ ppm فقط یک بار تا ۱۰ دقیقه، اگر مواجههٔ قابل‌اندازه‌گیری دیگری در شیفت نباشد. هوای فضای بسته را پیش از ورود از بیرون و در طول کار پیوسته بسنجید.\n\nامدادگر فقط با SCBA فشار مثبت و طناب نجات وارد می‌شود.\n\n━━━━━━━━━━━━\nhttps://aiXhse.ir\nhttps://ble.ir/aiXhsebot\n𐎶𐎹𐎠𐎿𐎠𐎹𐏐𐏀𐎡𐏐𐎠𐎸𐎢𐎧𐎫𐎴𐏐𐎹𐎡𐎣𐏐𐏀𐎶𐎠𐎴\n↑ این پیام را برای همکار ایمنی خودت بفرست\n#HSE #ایمنی_کار #بهداشت_حرفه_ای #aiXhse #آموزش_ایمنی #H2S #سولفید_هیدروژن #فضای_بسته\n\n✰ @aiXhsebot ✰\nاولین و قویترین دستیار هوشمند HSE در ایران.\n‏aiXhse | ⚕︎ ⛑︎ ⚘",
+ "buttons": [
+  [
+   {
+    "text": "◎ سؤال ایمنی داری؟ از دستیار HSE بپرس",
+    "url": "https://ble.ir/aiXhsebot?start=reel_20261229pm"
+   }
+  ],
+  [
+   {
+    "text": "⊕ aiXhse.ir | ⚕︎ ⛑︎ ⚘",
+    "url": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261229_pm&utm_content=reel"
+   }
+  ]
+ ],
+ "quiz": null,
+ "links": {
+  "site": "https://aiXhse.ir/?utm_source=bale&utm_medium=bot&utm_campaign=daily_20261229_pm&utm_content=reel",
+  "bot": "https://ble.ir/aiXhsebot?start=reel_20261229pm",
+  "start_param": "reel_20261229pm"
+ },
+ "admin_summary": "سولفید هیدروژن (H2S) و خستگی بویایی",
+ "sources": [
+  {
+   "t": "OSHA Safety and Health Topics: Hydrogen Sulfide — Hazards",
+   "u": "https://www.osha.gov/hydrogen-sulfide/hazards"
+  },
+  {
+   "t": "OSHA Hydrogen Sulfide — Standards",
+   "u": "https://osha.gov/hydrogen-sulfide/standards"
+  },
+  {
+   "t": "OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure",
+   "u": "https://osha.gov/hydrogen-sulfide/evaluating-controlling-exposure"
+  },
+  {
+   "t": "NIOSH Pocket Guide: Hydrogen sulfide",
+   "u": "https://www.cdc.gov/niosh/npg/npgd0337.html"
+  }
+ ],
+ "theme": {
+  "mode": "dark",
+  "palette": "chemical"
+ },
+ "generated_at": "2026-12-29T13:22:20+00:00"
+}

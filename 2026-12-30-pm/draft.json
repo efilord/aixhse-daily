@@ -1,0 +1,106 @@
+{
+ "type": "reel",
+ "date": "2026-12-30",
+ "slot": "pm",
+ "topic_id": "l-load-chart",
+ "palette": "machinery",
+ "topic": "خواندن جدول بار جرثقیل: شعاع، نه وزن",
+ "series": "چهارشنبه های بالابری",
+ "spec": {
+  "sfx": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "جدول بار جرثقیل",
+    "title": "ظرفیت جرثقیل را شعاع بار تعیین می کند، نه وزن بار.",
+    "subtitle": "بار دورتر یعنی ظرفیت کمتر.",
+    "icon": "warning",
+    "color": "warning",
+    "dur": 6.6
+   },
+   {
+    "type": "point",
+    "index": 1,
+    "title": "شعاع بار، فاصلهٔ افقی محور چرخش جرثقیل تا مرکز ثقل بار آویزان است.",
+    "body": "شعاع را از محور چرخش بسنجید، نه از لبهٔ شاسی.",
+    "dur": 7.8
+   },
+   {
+    "type": "stat",
+    "value": "۷۵٪",
+    "label": "در جدول این جرثقیل خزنده، ظرفیت از ۷۵ درصد بار واژگونی بیشتر نیست.",
+    "source": "جدول بار سازنده · Manitowoc 12000",
+    "dur": 7.2
+   },
+   {
+    "type": "stat",
+    "value": "۱٪",
+    "label": "ظرفیت جدول فقط وقتی معتبر است که جرثقیل روی زمین سفت تا ۱ درصد تراز باشد.",
+    "source": "جدول بار سازنده · Manitowoc 12000",
+    "dur": 7.4
+   },
+   {
+    "type": "point",
+    "index": 3,
+    "title": "وزن بار را پیش از لیفت از منبع معتبر بگیرید.",
+    "body": "طبق OSHA (آمریکا)، اگر نشانگر بار بیش از ۷۵٪ ظرفیت در دورترین شعاع را نشان داد، لیفت تا تأیید وزن متوقف می شود.",
+    "color": "warning",
+    "dur": 11.0
+   },
+   {
+    "type": "checklist",
+    "title": "پیش از هر لیفت:",
+    "items": [
+     "شعاع را در دورترین نقطهٔ مسیر بار تعیین کن.",
+     "وزن قلاب و اسلینگ را به وزن بار اضافه کن.",
+     "اگر آن شعاع در جدول نیست، لیفت نکن."
+    ],
+    "dur": 10.4
+   },
+   {
+    "type": "cta",
+    "title": "جدول بار باید همیشه در کابین و در دسترس اپراتور باشد.",
+    "subtitle": "این نکته را برای ریگر تیم بفرست.",
+    "icon": "mandatory",
+    "color": "mandatory",
+    "dur": 6.8
+   }
+  ]
+ },
+ "caption": {
+  "hook": "ظرفیت جرثقیل با شعاع بار عوض می شود؛ وزن بار به تنهایی کافی نیست.",
+  "lines": [
+   "شعاع بار یعنی فاصلهٔ افقی محور چرخش تا مرکز ثقل بار آزادانه آویزان. در جدول بار نمونهٔ Manitowoc 12000، ظرفیت ها از ۷۵ درصد بار واژگونی بیشتر نیستند و جرثقیل باید روی زمین سفت تا ۱ درصد تراز باشد.",
+   "وزن قلاب، بلوک قلاب، اسلینگ ها و دیگر وسایل زیر قرقرهٔ سر بوم جزو بار است و از ظرفیت جدول کم می شود. در شعاعی که در جدول نیامده لیفت نکنید.",
+   "OSHA 1926.1417 (آمریکا): کار بیش از ظرفیت مجاز ممنوع است؛ اپراتور وزن بار را از منبع معتبر یا با نشانگر بار کنترل می کند و اگر بار بیش از ۷۵٪ ظرفیت در دورترین شعاع لیفت باشد، تا تأیید وزن ادامه نمی دهد. جدول بار باید در کابین باشد."
+  ],
+  "cta": "پیش از هر لیفت، ظرفیت را در دورترین شعاع مسیر بار از جدول بخوانید."
+ },
+ "sources": [
+  {
+   "t": "OSHA 29 CFR 1926.1417 — Operation (cranes and derricks in construction)",
+   "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1417",
+   "ok": true,
+   "note": "(c)(1) load charts in cab; (o)(1) not in excess of rated capacity; (o)(3)(ii) load weighing device, >75% of max rated capacity at longest radius -> stop until weight verified"
+  },
+  {
+   "t": "Manitowoc 12000-1 crawler crane load chart (14S9341R03)",
+   "u": "https://www.manitowoc.com/media/1679/download",
+   "ok": true,
+   "note": "radius = horizontal distance axis of rotation to CG of freely suspended load; capacities do not exceed 75% of minimum tipping loads; hooks/blocks/slings part of load and deducted; level within 1% on firm surface; no lift where no radius listed"
+  }
+ ],
+ "verify": {
+  "status": "verified",
+  "notes": "Both pages opened in this run; numbers and wording taken from them. 75% of tipping and 1% level are stated for this one manufacturer chart and labelled as such on screen (mobile cranes on outriggers use other percentages - not stated). 'Measure from rotation axis, not chassis edge' follows from the radius definition. Dropped: boom deflection increasing radius (no source opened), wind limits (chart-specific)."
+ },
+ "tags": [
+  "#جرثقیل",
+  "#جدول_بار",
+  "#بالابری",
+  "#ریگینگ",
+  "#OSHA",
+  "#ایمنی_کار",
+  "#HSE"
+ ]
+}
